@@ -254,5 +254,21 @@
     "chapters_read": 10,
     "created_at": "2026-11-25T09:22:46+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "銀の栞とペーパーナイフの絡みが印象的で、街を機械とみなす九条の視点が面白い。ただ、心理描写がやや薄く、感情の揺れがもっと見たかった。",
+    "good": "銀の栞の描写が秀逸",
+    "bad": "心理描写が薄い",
+    "chapters_read": 9,
+    "created_at": "2026-11-28T12:50:07+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

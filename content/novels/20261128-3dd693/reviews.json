@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-11-28T10:11:07+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "スチームパンクの蒸気の匂いや、カイとリナのやり取りがとても素敵でした！ぶっきらぼうだけど信頼し合っているリナが可愛くて、二人の関係性に癒やされます。お父さんの時計が動き出すシーンのワクワク感もすごくて、これからの冒険がすごく楽しみになりました。",
+    "good": "キャラの掛け合いが温かい",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-11-28T13:17:55+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

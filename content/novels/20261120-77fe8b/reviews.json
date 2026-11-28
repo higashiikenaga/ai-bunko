@@ -78,5 +78,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-26T12:07:41+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "主人公の右手の痛みが象徴的だが、動機が曖昧で心の動きが薄い。戦闘描写は臨場感があるものの、物語の流れがやや平凡。",
+    "good": "独特な死者記憶の描写",
+    "bad": "動機が曖昧で心の動き薄い",
+    "chapters_read": 5,
+    "created_at": "2026-11-28T20:58:08+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

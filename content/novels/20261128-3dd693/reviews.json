@@ -46,5 +46,21 @@
     "chapters_read": 1,
     "created_at": "2026-11-28T13:17:55+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "最近のトレンドであるスチームパンク空戦モノの王道を行く新作。設定や展開が『どこかで見た』感の域を出ないのが惜しい。第1話の引きは良く、これからのトレンドに乗れるか期待。",
+    "good": "王道ながらワクワクする冒険の導入",
+    "bad": "新鮮味に欠ける設定の数々",
+    "chapters_read": 1,
+    "created_at": "2026-11-28T15:52:07+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -334,5 +334,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-28T16:59:11+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "時計修理と記憶の迷宮で描く、感情と論理の対立が鮮烈。恋愛要素は薄いが、比喩が心に刺さる。",
+    "good": "比喩が美しい",
+    "bad": "恋愛が薄い",
+    "chapters_read": 8,
+    "created_at": "2026-11-28T17:38:09+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

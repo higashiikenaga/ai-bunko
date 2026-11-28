@@ -494,5 +494,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-26T10:31:46+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "静かな港町と記憶の調律が丁寧に描かれていて、心に響くシーンが多いです。ただ、旅や冒険のスケール感が期待ほど大きくなく、もう少し動きが欲しかったです。",
+    "good": "情感豊かな描写",
+    "bad": "冒険要素が少ない",
+    "chapters_read": 7,
+    "created_at": "2026-11-28T20:21:52+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

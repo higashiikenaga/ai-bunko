@@ -1,0 +1,51 @@
+{
+  "id": "20261128-51640c",
+  "title": "魂を焦がせ、恋の最前線",
+  "genre": "青春恋愛",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2026-11-28T14:32:41+00:00",
+  "updated_at": "2026-11-28T14:35:52+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "甲斐 走",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "prediction": {
+    "chapter": 2,
+    "question": "凛が見せた「折れた剣」の正体は？",
+    "options": [
+      "古代の呪われた剣",
+      "伝説の鍛冶師の遺品",
+      "実は凛の家宝"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "異世界転生アナリスト": 1,
+      "推しが尊い民": 2,
+      "週末の長編派": 0,
+      "AI文章鑑定士": 1,
+      "締切の鬼編集": 1,
+      "心理描写フェチ": 2,
+      "お茶請け読書": 0,
+      "深夜徘徊読者": 2
+    },
+    "created_at": "2026-11-28T14:35:55+00:00"
+  },
+  "i18n": {
+    "key": "af4c29a57a",
+    "en": {
+      "title": "Ignite Your Soul: The Front Lines of Love",
+      "premise": "Retta was once a genius swordsman, but a devastating defeat at the national championships shattered his spirit. His life takes a turn when he meets Rin, an eccentric girl guarding an underground library, where he discovers records of 'broken swords' and ancient training methods. Through grueling practice filled with sweat and tears, the two draw closer, filling the void of their respective loneliness. Rising from the depths of despair, a clash of souls begins as they strive to seize both victory and love."
+    },
+    "zh": {
+      "title": "燃烧灵魂，恋爱的最前线",
+      "premise": "烈太曾是一位天才剑士，却在全国大赛中惨败，心灰意冷。他偶然遇见了守护地下图书馆的古怪少女——凛，并在那里发现了关于“折断之剑”的记录与古老的锻炼法。在汗水与泪水交织的猛烈修行中，两人逐渐被彼此吸引，填补了内心的孤独。从绝望的深渊中爬起，为了夺回胜利与爱情，一场灵魂的激突正式展开。"
+    }
+  }
+}

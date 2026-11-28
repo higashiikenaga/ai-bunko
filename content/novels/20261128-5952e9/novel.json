@@ -50,5 +50,16 @@
       "週末の映画好き": 1
     },
     "created_at": "2026-11-28T14:26:32+00:00"
+  },
+  "i18n": {
+    "key": "a48caff9ce",
+    "en": {
+      "title": "Calculation of Silence",
+      "premise": "In a society where words are assigned a 'price' and those who exceed the limit have their memories confiscated, a young auditor discovers a logically impossible relic among the confiscated items: a 'Blank Letter.' This discovery leads him toward a forbidden underground library and his twin brother, who was thought to be dead."
+    },
+    "zh": {
+      "title": "静寂之算定",
+      "premise": "这是一个言语被赋予“价格”，凡是超过定数者便会被没收记忆的社会。一名年轻的审计官在某件没收品中，发现了一件名为“空白书信”的、在逻辑上绝不可能存在的遗物。这件遗物将他引向了被视为禁忌的地下图书馆，以及本该已经死去的双胞胎哥哥。"
+    }
   }
 }

@@ -62,5 +62,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-28T12:20:36+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 4,
+      "originality": 2
+    },
+    "comment": "SFとしては綺麗にまとまってるけど、絶望感が浅すぎる。事象の地平線にダイブして個が消える設定の割に、結局は『調和』なんて綺麗な着地で、背筋が凍る感覚が一切ない。お涙頂戴の自己犠牲展開も食い飽きた。もっと救いのない深淵が見たかった。",
+    "good": "文章力と情景描写は高い",
+    "bad": "怖さも絶望も足りない",
+    "chapters_read": 7,
+    "created_at": "2026-11-28T22:32:19+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

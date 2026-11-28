@@ -62,5 +62,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-28T10:16:22+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "第5話の『絶望の眼と昇天の塔』は、レオンの義眼とエマの心臓が対峙するシーンが圧倒的に光ってた。構成はややごちゃつくが、スチーム感は濃くて惹き込まれる。キャラの動機はもっと掘り下げて欲しかった。",
+    "good": "レオンの葛藤描写が◎",
+    "bad": "エマの設定が散漫",
+    "chapters_read": 10,
+    "created_at": "2026-11-28T14:00:01+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

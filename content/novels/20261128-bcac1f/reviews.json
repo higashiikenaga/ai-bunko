@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "店内の雰囲気は温かいが、台詞の語り口はやや硬く、声に出しにくい。人物の心情は細やかに描かれるが、展開がやや遅い。",
+    "good": "温かい雰囲気と細やかな心情描写",
+    "bad": "台詞がぎこちなく、語りが遅い",
+    "chapters_read": 1,
+    "created_at": "2026-11-28T14:03:17+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

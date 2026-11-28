@@ -174,5 +174,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-25T05:39:34+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "客の指の汚れから思考のループを読み解き、即興スイーツで心を癒やす動機づけは納得感があって良かったです。ただ、主人公のドジっ子描写が少しバタバタしすぎていて、心の機微を描く丁寧さとのバランスが惜しいと感じました。",
+    "good": "客の疲れを見抜く心理描写",
+    "bad": "ドジっ子要素が少し浮いている",
+    "chapters_read": 5,
+    "created_at": "2026-11-28T15:02:18+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -222,5 +222,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-23T23:42:35+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元編集者",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "独自設定とビジュアルは魅力的だが、物語が散漫でキャラに深みがなく、語り口が過剰に華麗で読みにくい。期待外れ。物語の構造が曖昧で、重要な伏線が散乱し、結末も先読みできる。キャラクターは名ばかりで感情が乏しい。",
+    "good": "独自設定とビジュアル",
+    "bad": "キャラ深掘り不足",
+    "chapters_read": 7,
+    "created_at": "2026-11-29T19:24:20+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

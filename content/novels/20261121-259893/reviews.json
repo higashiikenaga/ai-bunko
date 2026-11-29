@@ -62,5 +62,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-28T20:39:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 2
+    },
+    "comment": "王道すぎるサイバーパンク。描写力は高いし、デジタルな雨の質感とかは心地いいけど、展開が急ぎすぎじゃないか？Project LUNAの正体も予想通りで、今のトレンドというよりは「昔ながらの正解」をなぞってる印象。レオンとシアンの関係性は安定してるけど、もう一捻り欲しいな。",
+    "good": "没入感のある情景描写",
+    "bad": "設定がテンプレすぎる",
+    "chapters_read": 6,
+    "created_at": "2026-11-29T21:06:52+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

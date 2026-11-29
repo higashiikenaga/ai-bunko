@@ -78,5 +78,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-28T13:06:17+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "冒険のロードは決して新鮮さを欠き、語り手の語り口も決まった型に縛られがち。主人公の内面は薄く、機械語の羅列が多い。",
+    "good": "機械語のユニークさ",
+    "bad": "型に縛られた語り口",
+    "chapters_read": 6,
+    "created_at": "2026-11-29T15:24:30+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

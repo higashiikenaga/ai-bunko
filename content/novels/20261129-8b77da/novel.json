@@ -51,5 +51,16 @@
       "活字中毒の猫": 0
     },
     "created_at": "2026-11-29T09:06:53+00:00"
+  },
+  "i18n": {
+    "key": "e4c19ff80c",
+    "en": {
+      "title": "Glass Eyes, Violet Wake",
+      "premise": "Nagisa and Amane, twins as similar as reflections in a mirror, embark on a journey to trace the fragments of lost memories, guided by a single \"secret map\" left behind by their father. The locations marked on the map are repositories of beautiful memories, as fragile as translucent glasswork. In a world stripped of its color, they gather the shattered pieces of their past to reconstruct the very outlines of their existence. It is a story of self-reclamation—one that is as beautiful as it is cruel."
+    },
+    "zh": {
+      "title": "玻璃之双眸，堇色的航迹",
+      "premise": "凪沙与海音是一对如镜像般相似的双胞胎兄妹。凭借父亲留下的那张“秘密地图”，他们踏上了追寻失落记忆碎片的旅程。地图上标注的地点，是如透明玻璃工艺品般脆弱而美丽的记忆集散地。在失去色彩的世界中，他们拾起破碎的过去，重新构建自我存在的轮廓。这是一个既美丽又残酷的、关于自我重生的故事。"
+    }
   }
 }

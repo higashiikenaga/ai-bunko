@@ -158,5 +158,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-27T11:33:25+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "新作の中から発掘したけれど、スチームパンクの世界観とAIの組み合わせが最高！第1話の襲撃から一気に引き込まれ、第7話までの展開のスケールがどんどん広がっていくワクワク感がたまらない。今後の展開も追いたい！",
+    "good": "圧倒的なスチームパンクの世界観",
+    "bad": "専門用語が少し急に出てくる",
+    "chapters_read": 7,
+    "created_at": "2026-11-29T14:58:01+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

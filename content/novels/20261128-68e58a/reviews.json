@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-11-28T23:47:42+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "週末の長編派",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "記憶を売る世界観が新鮮で、ルナの冷徹な眼差しや蓮の無感情な語りが印象的。第1話のノイズ描写が特に心に残った。一方で情報量が多く、初見の読者はやや混乱しやすい点が残念。",
+    "good": "世界観が斬新",
+    "bad": "情報過多",
+    "chapters_read": 3,
+    "created_at": "2026-11-29T14:47:54+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -350,5 +350,21 @@
     "chapters_read": 3,
     "created_at": "2026-11-28T22:27:42+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "コートでの熱と技術対決が前半に集中し、後半で徐々に人間ドラマが芽生える。構成は安定だが、冒頭の雰囲気描写が重い。",
+    "good": "人間ドラマの深み",
+    "bad": "冒頭の描写が重い",
+    "chapters_read": 5,
+    "created_at": "2026-11-29T17:07:32+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

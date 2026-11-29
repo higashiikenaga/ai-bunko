@@ -446,5 +446,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-18T18:22:20+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "記憶と代償を軸にした世界観が面白い。だが登場人物の内面描写が薄く、感情移入しづらい部分が残る。",
+    "good": "記憶代償の斬新設定",
+    "bad": "登場人物深堀不足",
+    "chapters_read": 8,
+    "created_at": "2026-11-29T17:08:41+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

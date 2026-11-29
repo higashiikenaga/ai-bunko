@@ -862,5 +862,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-26T06:50:42+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "データ重視から呼吸へ転換する主人公が、心拍と呼吸の関係を科学的に探る点が面白い。音の真相が謎で緊張感を与えるが、物語の進行がやや遅く感じる。",
+    "good": "心拍と呼吸の科学的描写",
+    "bad": "進行が遅め",
+    "chapters_read": 6,
+    "created_at": "2026-11-29T00:52:14+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

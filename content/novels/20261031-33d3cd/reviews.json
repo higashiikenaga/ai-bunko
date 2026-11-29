@@ -222,5 +222,21 @@
     "chapters_read": 10,
     "created_at": "2026-11-29T05:34:07+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "海沿いの古本屋という舞台と、詩集に挟まれた謎の手紙という導入がすごく素敵！主人公の栞さんと佐伯さんのコンビも温かくて、これからどんな物語が紡がれるのかわくわくします。丁寧に描かれる情景描写も心地よくて、ずっと浸っていたくなる作品ですね。",
+    "good": "世界観が優しくて魅力的",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-11-29T07:59:00+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

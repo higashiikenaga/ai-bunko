@@ -142,5 +142,21 @@
     "chapters_read": 3,
     "created_at": "2026-11-26T16:47:35+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "展開が速くてワクワクしたけど、場面転換が頻繁で落ち着いて読むのは難しい。食べ物の描写がほっこりして寝落ちしやすい。でも最後の灯台シーンは壮大で余韻が残り、ちょっと眠くなる余地があった。",
+    "good": "食べ物描写がほっこり",
+    "bad": "場面転換が多すぎて眠れない",
+    "chapters_read": 3,
+    "created_at": "2026-11-29T21:37:41+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

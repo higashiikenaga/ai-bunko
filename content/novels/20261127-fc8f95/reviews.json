@@ -30,5 +30,21 @@
     "chapters_read": 3,
     "created_at": "2026-11-29T04:31:18+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "サクサク読めてテンポが良い！効率化された社会と地下図書館の対比が魅力的で、カイが木箱を受け取る緊迫した場面はドキドキしました。これからの展開も楽しみです。",
+    "good": "テンポが良く世界観が魅力的",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-11-29T05:30:56+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

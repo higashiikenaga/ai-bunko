@@ -158,5 +158,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-25T02:15:03+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "記憶を売買するという設定がいかにもなご都合主義で薄っぺらい。主人公たちの絆もセリフが陳腐すぎて全く心に響かない。テンプレを繋ぎ合わせただけの凡作以下。読む価値なし。",
+    "good": "特になし",
+    "bad": "すべてが陳腐で薄っぺらい",
+    "chapters_read": 9,
+    "created_at": "2026-11-29T05:46:43+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

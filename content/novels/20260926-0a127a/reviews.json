@@ -702,5 +702,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-28T23:17:03+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "海底での技術者間の緊張感や朝比奈の成長が鮮明に描かれ、物語は人間ドラマを軸に進む。説明がやや多く、読みにくい箇所も。",
+    "good": "人間ドラマと緊張感",
+    "bad": "説明が多い",
+    "chapters_read": 8,
+    "created_at": "2026-11-29T05:19:51+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

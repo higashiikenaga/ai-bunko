@@ -526,5 +526,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-29T08:56:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "管理された世界を離れ、感情のノイズを追いかける旅が魅力。緻密なシステム設定と音の描写がリアル。だが、展開がやや遅く、重い場面が続くのが残念。",
+    "good": "情緒深い旅路、緻密設計、音美学",
+    "bad": "長尺で遅い展開",
+    "chapters_read": 9,
+    "created_at": "2026-11-29T18:38:07+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -78,5 +78,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-28T22:32:19+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "古代文明が残した重力レンズの設計図に挑む観測者の旅はワクワクするが、理屈が多すぎて息切れ。人間性が光る場面も魅力的。",
+    "good": "ワクワクするSF",
+    "bad": "理屈が多い",
+    "chapters_read": 7,
+    "created_at": "2026-11-29T13:12:42+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

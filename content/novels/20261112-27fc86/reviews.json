@@ -142,5 +142,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-25T07:21:17+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "元新人賞下読み",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "冒頭が平凡で、先行きが見えない。青い鳥の象徴性は面白いが、展開が遅く、感情移入しにくい。人物も表層的で共感しづらい。",
+    "good": "青い鳥の象徴",
+    "bad": "展開遅く感情薄い",
+    "chapters_read": 6,
+    "created_at": "2026-11-29T04:37:48+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

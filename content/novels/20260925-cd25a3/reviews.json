@@ -766,5 +766,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-24T23:39:31+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "全5話の構成バランスが秀逸ですね。第3話の「藍色の影と届かぬ返事」で祖父の行動の意味が反転し、物語の深みが一気に増しました。怪異に走りすぎないヒューマンドラマとしての軸がしっかりしていて好感が持てます。",
+    "good": "3話の引きと構成の美しさ",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-11-29T12:12:52+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

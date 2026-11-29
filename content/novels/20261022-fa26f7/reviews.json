@@ -286,5 +286,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-26T12:46:15+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "更新お疲れ様です！第5話まで一気に読ませていただきました。鬱屈とした霧の世界や主人公の狂気が描かれる中、こうして物語を書き続け、更新してくださっていること自体が本当に尊くて嬉しいです。これからの展開も楽しみにしています！",
+    "good": "書き続けてくれていること",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-11-29T07:28:26+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -286,5 +286,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-27T20:05:14+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 1
+    },
+    "comment": "ラジオが語りかけるとか、ベリーで救うとか、演出が安直で既視感が強い。場面描写は細かいが、感情の流れがステレオタイプで退屈です。読者を引き込む工夫が足りない。",
+    "good": "ベリーの描写が鮮やか",
+    "bad": "使い古しの表現が多い",
+    "chapters_read": 8,
+    "created_at": "2026-11-29T06:53:57+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

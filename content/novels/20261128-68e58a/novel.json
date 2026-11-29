@@ -52,5 +52,16 @@
     },
     "created_at": "2026-11-28T23:29:17+00:00"
   },
-  "cover": "images/20261128-68e58a/cover.webp"
+  "cover": "images/20261128-68e58a/cover.webp",
+  "i18n": {
+    "key": "98727d5ae9",
+    "en": {
+      "title": "The Memory Junkyard and Your Irreversible Bug",
+      "premise": "To make ends meet, I sold away my \"first love\" and the \"memories of my hard work,\" leaving a gaping hole in my heart. Then I meet Luna, a strange girl who collects nothing but the desperate memories of others. What she is searching for with frantic desperation is a memory of a cruel and heartbreaking promise involving a \"broken sword\"—a memory I had discarded as if it were trash."
+    },
+    "zh": {
+      "title": "記憶的垃圾場與你那不可逆的Bug",
+      "premise": "為了支付生活費，我賣掉了「初戀」與「努力的記憶」，心中因此留下了一個巨大的空洞。直到有一天，我遇見了專門收集他人絕望記憶的奇妙少女——露娜。而她如此瘋狂地尋找的，竟是關於一把「折斷之劍」的、殘酷而心酸的約定記憶，而那正是我當初像垃圾一樣賣掉的東西。"
+    }
+  }
 }

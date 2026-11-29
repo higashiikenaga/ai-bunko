@@ -30,5 +30,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-28T04:34:56+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "密室と物理理論の駆け引きは面白いが、登場人物が苦しむだけで希望が見えず、ハッピーエンド感が全くありません。それでも細部の描写は秀逸で、読んでいて引き込まれました。",
+    "good": "緻密な物理描写",
+    "bad": "希望が全くない",
+    "chapters_read": 9,
+    "created_at": "2026-11-29T00:17:07+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

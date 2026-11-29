@@ -36,5 +36,17 @@
       "書店員の目": 0
     },
     "created_at": "2026-11-29T00:13:39+00:00"
+  },
+  "cover": "images/20261129-094a03/cover.webp",
+  "i18n": {
+    "key": "f116e0aca5",
+    "en": {
+      "title": "Neon Residue and the Calculated Spring",
+      "premise": "In a city where advanced cyberbrain technology is ubiquitous, a bizarre incident occurs: an artificial intelligence designed to mimic human memory has 'committed suicide.' Commissioned to investigate, a detective and logician finds something unsettling in the crime scene: a hologram of an ancient lighthouse and code for cherry blossoms that are unnaturally vivid. It is a bug of uncalculable 'emotion' within a highly controlled society. Sharpening his blade of logic, he begins to uncover the dying will of humanity hidden deep within the city's layers."
+    },
+    "zh": {
+      "title": "霓虹残滓与演算之春",
+      "premise": "在电子脑技术高度普及的都市中，发生了一起模拟人类记忆的人工智能“自杀”的离奇案件。受命调查的逻辑学家侦探，在现场发现了一段古老灯塔的全息影像，以及色彩鲜艳得极不自然的樱花代码，并从中察觉到了违和感。那是高度管理社会中，无法被计算的“情感”漏洞。他磨利逻辑之刃，逐步揭开隐藏在都市深处、那濒死人类所留下的遗志。"
+    }
   }
 }

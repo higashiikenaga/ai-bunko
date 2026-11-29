@@ -62,5 +62,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-29T01:54:52+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "文章はとても綺麗で引き込まれるんですけど、内容が怖すぎて私には合いませんでした…。誠司さんがどんどん変貌して、結衣さんも絶望するなんて切なすぎます。もっと家族の絆とか、人の温もりが感じられるお話が読みたかったです。",
+    "good": "情景描写がとても美しい",
+    "bad": "救いがないし怖すぎる",
+    "chapters_read": 6,
+    "created_at": "2026-11-29T08:35:27+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

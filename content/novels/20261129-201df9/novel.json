@@ -1,0 +1,51 @@
+{
+  "id": "20261129-201df9",
+  "title": "雲海を駆ける連撃 ―蒼穹の戦術盤と、失われた故郷の行方―",
+  "genre": "群像劇",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-11-29T20:24:07+00:00",
+  "updated_at": "2026-11-29T20:26:04+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "五十嵐 チーム",
+  "prediction": {
+    "chapter": 2,
+    "question": "エリーナは次に何を試す？",
+    "options": [
+      "古代風車装置で風力増幅",
+      "失われた村の地図を解析する",
+      "カエレンに特訓させて逆転"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "毒舌書評ブロガー": 0,
+      "ゆるふわSF好き": 0,
+      "SF考察勢": 0,
+      "星一つの鬼": 2,
+      "元文芸部部長": 2,
+      "ほのぼの愛好会": 2,
+      "ほめ上手な先輩": 1,
+      "純文学の亡霊": 1
+    },
+    "created_at": "2026-11-29T20:26:07+00:00"
+  },
+  "i18n": {
+    "key": "1c1d7e332d",
+    "en": {
+      "title": "Combos Across the Sea of Clouds: The Azure Tactical Board and the Whereabouts of a Lost Homeland",
+      "premise": "Sky Volley—an aerial sport fought for supremacy in the skies. The underdog rookie team, Sky Heights, challenges the ultimate wall by employing a mysterious strategy inherited from a village once erased from the maps. Behind the dazzling exploits of the ace player, the gazes of mud-stained benchwarmers, a manager carving her life into the tactical board, and spectators roaring with enthusiasm beneath the clouds intersect. The memory of a lost homeland and burning fighting spirit soaring through the skies drive them toward the ultimate showdown of fate."
+    },
+    "zh": {
+      "title": "驰骋云海的连击：苍穹战术板与失落故乡的去向",
+      "premise": "争夺天空霸权的空中球技“空战排球”（Sky Volley）。吊车尾的年轻队伍“天空高地”继承了曾自地图上消失的村落技术，运用神秘的战术向最强之壁发起挑战。在华丽王牌的活跃背后，满身泥泞的替补球员、将生命刻进战术板的经理，以及在云下狂热呐喊的观众们的视线交织在一起。失落故乡的记忆与驰骋天际的热血斗志，正推动着他们冲向命运的最终决战。"
+    }
+  },
+  "cover": "images/20261129-201df9/cover.webp"
+}

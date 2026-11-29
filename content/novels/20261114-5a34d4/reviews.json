@@ -78,5 +78,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-27T11:29:55+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "眠れない街の幻想が描かれるが、感情描写が浅く展開は予測しやすい。文学的必然性に欠ける点が多い。",
+    "good": "描写力",
+    "bad": "深み不足",
+    "chapters_read": 6,
+    "created_at": "2026-11-29T10:04:53+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

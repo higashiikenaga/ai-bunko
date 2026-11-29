@@ -35,5 +35,16 @@
       "異世界転生アナリスト": 2
     },
     "created_at": "2026-11-29T09:56:07+00:00"
+  },
+  "i18n": {
+    "key": "1bf11b4608",
+    "en": {
+      "title": "To the Forgotten City of the Water Mirror",
+      "premise": "At the edge of a desert where water is currency and even memories are bought and sold, a young man possessing a mysterious mirror that reflects the past sets out on a journey aboard a massive steamship to reclaim his lost history. Amidst the lies hidden in the bustle of the marketplace and the truths shrouded in the silence of the night, he searches for the final memory that can quench the world's thirst."
+    },
+    "zh": {
+      "title": "前往被遗忘的水镜之都",
+      "premise": "在水成为货币、连记忆都能买卖的沙漠尽头，一名拥有能映照记忆的神奇之镜的青年，为了找回失落的过去，搭乘巨大的蒸汽船踏上了旅程。在市井喧嚣中潜藏的谎言，与深夜寂静中包裹的真相之间，他将寻找那份能够抚平世界干渴的最后记忆。"
+    }
   }
 }

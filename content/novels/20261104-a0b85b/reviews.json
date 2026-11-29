@@ -270,5 +270,21 @@
     "chapters_read": 10,
     "created_at": "2026-11-29T08:48:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "ストーリーは展開が早くてテンポ良いけど、設定がぎりぎり同じく、キャラも薄い。文体は無駄な比喩が多い。",
+    "good": "テンポの良さと独自の世界観",
+    "bad": "比喩が多く、キャラ薄い",
+    "chapters_read": 12,
+    "created_at": "2026-11-29T19:56:26+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

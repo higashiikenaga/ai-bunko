@@ -37,5 +37,16 @@
     },
     "created_at": "2026-11-29T15:44:19+00:00"
   },
-  "cover": "images/20261129-8d783c/cover.webp"
+  "cover": "images/20261129-8d783c/cover.webp",
+  "i18n": {
+    "key": "6d071f6bef",
+    "en": {
+      "title": "Zero-Second Heartbeat, or a Kiss at the Moment of Scattering",
+      "premise": "A high school sophomore, \"I,\" feels the crushing weight of a plateau as their 100m sprint time stalls in the 10.4s range. Amidst the grueling training sessions, a \"nameless cat\" met in a back alley becomes their only lonely confidant. As cherry blossoms drift through the air, they chase the creaking of a body unable to break personal bests and the vision that awaits at the peak of acceleration. This is a story of searching for whether a personal \"zero second\" exists beyond the limits."
+    },
+    "zh": {
+      "title": "零秒的悸动，或是向凋零之时的吻",
+      "premise": "百米赛跑成绩停滞在10秒4左右，正深感极限的高二学生“我”。在训练的间隙，唯有在小巷中偶遇的那只“无名猫”，仿佛成了唯一的孤独理解者。在樱花飞舞的季节，追逐着无法刷新个人纪录的肉体酸痛，以及在加速尽头所能见到的风景。这是一个关于寻找在超越极限之后，是否能抵达属于自己的“零秒”的故事。"
+    }
+  }
 }

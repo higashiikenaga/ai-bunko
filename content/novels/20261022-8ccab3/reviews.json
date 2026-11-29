@@ -174,5 +174,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-28T06:45:49+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "全体的に重い雰囲気で描かれているが、エライの内面変化が薄く、展開が遅い。色彩の欠如が逆に魅力的だが、リナの描写が浅い。",
+    "good": "色彩の欠如を活かした設定",
+    "bad": "展開が遅い",
+    "chapters_read": 7,
+    "created_at": "2026-11-29T16:27:11+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

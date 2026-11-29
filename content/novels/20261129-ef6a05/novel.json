@@ -35,5 +35,16 @@
       "台詞にうるさい人": 0
     },
     "created_at": "2026-11-29T10:27:21+00:00"
+  },
+  "i18n": {
+    "key": "ee18f0c5e7",
+    "en": {
+      "title": "The Azure Automata and the Elegy of Calm Stars",
+      "premise": "Liberated from the exploitation of memories, humanity has begun to walk on its own two feet. However, the remnants of Ruchil, who rebuilt the world, now continue to revolve in the sky as the \"Gears of the Stars,\" seeking a new order. Elvan, a chronicler, boards a flying steamship and sets out on a journey in search of the \"blueprint of the lost god,\" said to lie sunken at the edge of the sky. The memories of their past journey transform into poetry, and amidst the friction of a new era, Elvan is forced to re-examine the definition of \"true freedom\" left behind by Ruchil."
+    },
+    "zh": {
+      "title": "苍穹的机巧与平静群星的挽歌",
+      "premise": "人类从记忆的榨取中解放，开始迈出属于自己的脚步。然而，重构了世界的鲁奇尔（Ruchil）所遗留的残渣，如今正作为悬浮于天空的“星之齿轮”不断旋转，寻求着新的秩序。记录者埃尔万（Elvan）登上飞空蒸气船，踏上了寻找传说中沉没于天空尽头的“失落之神设计图”的旅程。昔日旅途的记忆化作诗篇，在新时代的摩擦与冲突中，埃尔万重新审视着鲁奇尔所留下的“真正的自由”的定义。"
+    }
   }
 }

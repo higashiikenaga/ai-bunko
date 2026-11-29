@@ -158,5 +158,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-29T08:49:56+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第8話の引きが最高！アークがスクラップになって絶望的な状況なのに、そこから「K-00」のメッセージに繋がる展開で鳥肌が立った。右腕の疼きと相まって、ここからの逆転劇が気になって仕方ない。新作を追う醍醐味を味わえる！",
+    "good": "絶望的な状況からの「K-00」の登場",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-11-29T14:12:55+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

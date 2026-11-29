@@ -334,5 +334,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-27T21:10:55+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "王道のヒロイン覚醒と古代遺構の組み合わせが熱い。帝国との対立やエンジンの過負荷といった定番要素を、勢いのある筆致でうまく盛り上げていて、王道ジャンルの安心感と爽快感をしっかり味わえる良作。",
+    "good": "王道展開を熱く昇華する構成",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-11-29T23:24:17+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -718,5 +718,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-24T11:20:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "雰囲気は暖かく、鏡と地図の設定は魅力的だが、展開は予測しやすく、キャラに深みが足りない。読んでいる間、町の風景が淡く浮かび、心が温まるが、物語の核心に迫る瞬間が少なく、感動に欠ける。",
+    "good": "雰囲気が心地よい",
+    "bad": "物語がやや陳腐",
+    "chapters_read": 8,
+    "created_at": "2026-11-29T23:16:18+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

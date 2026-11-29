@@ -382,5 +382,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-28T13:36:15+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "全人類の記憶が保存されたデジタル世界における「意味論的剥落」という着眼点が非常に秀逸。論理的な世界観と情動ノイズの対立構造が、SF的興奮を刺激して最高でした！",
+    "good": "デジタル世界における「欠損」の描き方",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-11-29T23:42:14+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

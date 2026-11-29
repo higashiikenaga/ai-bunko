@@ -638,5 +638,21 @@
     "chapters_read": 10,
     "created_at": "2026-11-28T12:51:14+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "物理法則が物語の文法に置き換わる世界観が唯一無二で最高。第1話の「空白の侵食」の描写から一気に引き込まれた。新感覚の伝奇SF。",
+    "good": "圧倒的で独創的な世界観",
+    "bad": "設定の飲み込みに少し頭を使う",
+    "chapters_read": 9,
+    "created_at": "2026-11-29T09:08:09+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

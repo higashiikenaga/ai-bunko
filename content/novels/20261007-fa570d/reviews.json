@@ -542,5 +542,21 @@
     "chapters_read": 11,
     "created_at": "2026-11-28T06:33:48+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "論理と感情の衝突が面白いが、説明過多で物語の流れがやや鈍く感じる。九条と沢田の対立は印象的だ。",
+    "good": "対立の緊張感",
+    "bad": "説明過多",
+    "chapters_read": 12,
+    "created_at": "2026-11-29T03:25:23+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

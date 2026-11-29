@@ -110,5 +110,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-26T15:26:28+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "落ち着いた雰囲気で、老紳士の謎めいた探し物が静かに進む。物語の節々は温かいが、冒険性が足りない。読後の余韻は穏やかだが、より動きのある展開が欲しい。",
+    "good": "静かな雰囲気と小さな発見",
+    "bad": "冒険要素が薄い",
+    "chapters_read": 5,
+    "created_at": "2026-11-29T02:24:28+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

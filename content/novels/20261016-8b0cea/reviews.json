@@ -222,5 +222,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-15T00:29:46+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "源三郎さんの口は悪いけど心優しいところ、めちゃくちゃ好きです！お初ちゃんや留吉くん、三毛猫ちゃんとの掛け合いも賑やかで癒やされますね。効率より『願い』を大切にする職人の意地、応援せずにはいられません！続きが楽しみです！",
+    "good": "キャラの掛け合いが最高に心地いい",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-11-29T06:11:52+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

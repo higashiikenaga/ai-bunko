@@ -862,5 +862,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-27T04:54:05+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "雨の描写と手紙の演出が過剰で、感情が直接語られすぎている。登場人物は典型的で深みがなく、展開も予測可能なだけで新鮮味が欠ける。",
+    "good": "雨の情景描写が映像的",
+    "bad": "手紙の演出がくどい",
+    "chapters_read": 7,
+    "created_at": "2026-11-29T05:52:55+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

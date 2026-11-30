@@ -292,5 +292,8 @@
     }
   ],
   "completed_at": "2026-11-24T05:40:11+00:00",
-  "sequel_id": "20261125-df04c4"
+  "sequel_id": "20261125-df04c4",
+  "illustrations": {
+    "9": "images/20261118-3be1e6/ch-009.webp"
+  }
 }

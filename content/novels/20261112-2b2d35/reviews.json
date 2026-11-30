@@ -126,5 +126,21 @@
     "chapters_read": 3,
     "created_at": "2026-11-30T08:27:06+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 1
+    },
+    "comment": "ホラーを期待して読んだら、ただのしっとりした謎解きヒューマンドラマだった。怖さが微塵もないし、夜の街での出会いもご都合主義的で定番すぎて退屈。ミステリーとしても予測の範疇を出ない。",
+    "good": "雰囲気が綺麗に描かれている点",
+    "bad": "怖さが一切なく退屈",
+    "chapters_read": 5,
+    "created_at": "2026-11-30T22:44:05+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

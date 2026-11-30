@@ -270,5 +270,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-30T01:23:56+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "黄金の壁をぶっ壊す展開が最高に熱い！カイトとリラの歌が重なって世界が狂い出すところ、ワクワクして一気に読んじゃいました。ここからどうなっちゃうの！？",
+    "good": "圧倒的なカタルシスを生む壁の崩落",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-11-30T05:25:09+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

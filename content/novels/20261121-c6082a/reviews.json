@@ -46,5 +46,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-27T08:36:54+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "瑠璃との再会シーンの描写が凍てつく空気と光で胸を打ち、司書の冷徹な語りも雰囲気を高めてくれる。ただ、展開がやや説明的で感情の揺れが足りないところが残念。",
+    "good": "氷と硝子の描写が美しい",
+    "bad": "感情描写が薄い",
+    "chapters_read": 7,
+    "created_at": "2026-11-30T09:23:12+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

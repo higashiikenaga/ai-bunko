@@ -382,5 +382,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-18T19:12:02+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全話精読の批評家",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "密室と渡り鳥の設定は面白いが、トリックの説明が冗長で論理に無理がある。九条の推理は過度に長く、読者を置き去りにする。登場人物の動機も浅く、感情移入できない。",
+    "good": "記憶売買の概念が独創的",
+    "bad": "トリック説明が冗長",
+    "chapters_read": 5,
+    "created_at": "2026-11-30T08:22:18+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

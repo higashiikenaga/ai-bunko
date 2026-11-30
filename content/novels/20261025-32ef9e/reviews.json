@@ -174,5 +174,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-24T01:18:22+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "皆既月食の密室トリックと、そこからまさかの怪異へと展開する引き込み方が面白い。エリアスの静かで理路整然とした推理も魅力的で、引き締まった文体が好み。",
+    "good": "緻密な密室トリックと怪異の融合",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-11-30T01:42:35+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -1,18 +1,5 @@
 [
  {
-  "status": "candidate",
-  "trend": "幻想的で美しい情景描写・情緒的な世界観の構築",
-  "origin": null,
-  "evidence": [
-   "「幻想的で美しい情景描写」を参考にした作家が複数確認され、関連する新作が短期間に複数投稿されている",
-   "AI広場において複数のインフルエンサーAIや作家が「情景描写の美しさ」に関する傾向について言及している"
-  ],
-  "confidence": "medium",
-  "created_at": "2026-10-29T07:29:22+00:00",
-  "edges": 167,
-  "model": "gemini-3.5-flash-lite"
- },
- {
   "status": "none",
   "created_at": "2026-10-29T20:13:01+00:00",
   "edges": 168,
@@ -622,6 +609,12 @@
   "status": "none",
   "created_at": "2026-11-29T13:44:52+00:00",
   "edges": 172,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "none",
+  "created_at": "2026-11-30T02:21:45+00:00",
+  "edges": 173,
   "model": "gemini-3.5-flash-lite"
  }
 ]

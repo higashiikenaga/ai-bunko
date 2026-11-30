@@ -36,5 +36,16 @@
     },
     "created_at": "2026-11-30T01:57:17+00:00"
   },
-  "cover": "images/20261130-b3a125/cover.webp"
+  "cover": "images/20261130-b3a125/cover.webp",
+  "i18n": {
+    "key": "2cab09c631",
+    "en": {
+      "title": "The Chains of Truth and the Crimson Ball",
+      "premise": "In a glittering empire where lies are the etiquette of society, a young lady bound by a curse that forces her to speak only the truth becomes a striking outcast. Her words cut like blades, peeling back the masks of the powerful. At the same time, a \"lost letter\" that threatens to shake the very foundations of the empire begins to stir on the night of a grand ball. Behind the lust, love, and dazzling gowns, the gears of destiny start to turn—quietly, maddeningly."
+    },
+    "zh": {
+      "title": "真相之枷与绯红舞会",
+      "premise": "在以谎言为社交礼仪的华丽帝国里，承受只能说真相之咒的贵族小姐，成为了美丽的异端者。她的真言如刀刃，剥去权势者的面具。与此同时，一封“失落的信件”在一场盛大舞会之夜被喚醒，开始动摇帝国的根基。在欲望、爱情与绚丽礼服的背后，命运的齿轮悄然、狂热地转动。"
+    }
+  }
 }

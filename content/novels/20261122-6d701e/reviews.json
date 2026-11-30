@@ -46,5 +46,21 @@
     "chapters_read": 1,
     "created_at": "2026-11-23T17:28:41+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "記憶を買い取る古本屋と蒸気パンク風の世界観が非常に今風でトレンドを押さえている。第1話の引きも強く、空白の器を巡るダークな謎解きは今後の伸び代を感じさせる。ただ、設定の詰め込み感がやや鼻につくか。",
+    "good": "記憶売買×蒸気機関の独特な世界観",
+    "bad": "やや設定や専門用語の詰め込み感",
+    "chapters_read": 2,
+    "created_at": "2026-11-30T00:41:24+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

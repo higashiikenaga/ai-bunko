@@ -46,5 +46,21 @@
     "chapters_read": 2,
     "created_at": "2026-11-30T13:32:08+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "熱導管整備士という地味だけど熱い職業設定が良いです！主人公カイがガルドさんと共に蒸気の中ピンセットで破片を採取するシーンは緊迫感があってハラハラしました。話の区切りも良くて読みやすいです。",
+    "good": "緊迫感のある整備シーン",
+    "bad": "",
+    "chapters_read": 2,
+    "created_at": "2026-11-30T18:53:00+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

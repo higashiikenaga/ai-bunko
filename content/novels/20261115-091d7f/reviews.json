@@ -158,5 +158,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-29T16:18:06+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "命の終わりに向き合う主人公が、栞さんとの温もりや祖父の遺志を通じて、絶望を希望に変えていく姿に胸が熱くなりました。つらい場面の先にある切なくも温かい救いが心に染みる、最高のヒューマンドラマです！",
+    "good": "絶望の中に見出す確かな温もり",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-11-30T18:29:34+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

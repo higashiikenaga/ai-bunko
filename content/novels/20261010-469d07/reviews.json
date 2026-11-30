@@ -542,5 +542,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-29T18:38:07+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "管理された都市と荒涼とした外部世界、その対比がとても文学的で引き込まれました。特に第3話の「墓地」のような残骸の描写は退廃的な美しさがあり、脳内に鮮烈な景色が広がりました。少し難解な部分もこの世界観の味わい深さになっていて、すっかり魅了されています。",
+    "good": "退廃的で美しい情景描写",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-11-30T00:12:13+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

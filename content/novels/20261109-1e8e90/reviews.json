@@ -222,5 +222,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-25T00:34:26+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 2
+    },
+    "comment": "剣と魔法の王道なやつが読みたかったけど、こういうしっとりした話もたまにはいいですね。4時44分の意味が明かされるところとか、大人の後悔と和解に心が温まりました。栞奈ちゃんの優しさに救われる感じが良かったです！",
+    "good": "心温まる大人の再会劇",
+    "bad": "ファンタジー要素がない",
+    "chapters_read": 6,
+    "created_at": "2026-11-30T04:32:55+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -94,5 +94,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-26T00:46:44+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "異世界帰りの司書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "灯台の繕い物屋というロマンチックな世界観が良い。布の記憶を縫うファンタジー要素と、穏やかな日常のバランスが好み。ただ、設定の深掘りがもう少し欲しかったかも。",
+    "good": "世界観と「布の記憶を繕う」設定",
+    "bad": "やや描写が綺麗にまとまりすぎ",
+    "chapters_read": 4,
+    "created_at": "2026-11-30T13:33:58+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

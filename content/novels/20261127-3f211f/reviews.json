@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-11-29T04:21:08+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "凍える街での熱管整備士の緊張感が伝わる。細かい描写と緊迫した事故場面が印象的だが、キャラの深さに物足りなさを感じた。期待が膨らむ。",
+    "good": "雰囲気と緊迫感",
+    "bad": "登場人物深み不足",
+    "chapters_read": 2,
+    "created_at": "2026-11-30T13:32:08+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

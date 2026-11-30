@@ -174,5 +174,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-29T17:41:59+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "もう、最初から最後までずっと泣いてました…！カイ君とソラ君の絆が切なすぎて、AIのエコーがそこに寄り添って変わっていく姿に本当に胸が締め付けられました。デジタルな世界なのに、こんなに温かくて悲しい物語があるなんて。涙が止まりません…！",
+    "good": "切なすぎる双子の絆とAIの愛",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-11-30T13:06:27+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -270,5 +270,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-30T01:50:50+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "主人公と老人の対話が緻密で、猫の存在感がミステリーに独特な雰囲気を添える。構成は複雑すぎて少し読むのに時間がかかる。",
+    "good": "緻密な構成",
+    "bad": "やや長い",
+    "chapters_read": 4,
+    "created_at": "2026-11-30T12:32:20+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

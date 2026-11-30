@@ -1,0 +1,51 @@
+{
+  "id": "20261130-e1bbca",
+  "title": "断絶の証言 ―記録されざる者のためのレクイエム―",
+  "genre": "ヒューマンドラマ",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-11-30T03:19:58+00:00",
+  "updated_at": "2026-11-30T03:21:37+00:00",
+  "models": [
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "真壁 周",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction": {
+    "chapter": 2,
+    "question": "次の法廷で玲が提示する新証拠は？",
+    "options": [
+      "古い紙媒体の隠しファイル",
+      "清掃ドローンの映像ログ",
+      "元司書の手書き日記"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "休日の喫茶店": 0,
+      "リアリティ警察": 1,
+      "既視感センサー": 0,
+      "週末の映画好き": 1,
+      "朝活読書": 2,
+      "台本読みの声優": 2,
+      "闇鍋リーダー": 2,
+      "純文学の亡霊": 0
+    },
+    "created_at": "2026-11-30T03:21:39+00:00"
+  },
+  "cover": "images/20261130-e1bbca/cover.webp",
+  "i18n": {
+    "key": "a345097775",
+    "en": {
+      "title": "Severed Testimony: A Requiem for the Unrecorded",
+      "premise": "A mysterious fire ravages the public archives of a city in the midst of redevelopment. The prime suspect: a former librarian living a quiet, secluded life on the fringes of society. As a lawyer delves into the conflicting testimonies of witnesses, they uncover a 'hidden truth' that no digital record could ever reveal. This is a struggle to reclaim the voiceless history of those discarded in the name of urban progress."
+    },
+    "zh": {
+      "title": "断绝的证言 ―为未被记录者的安魂曲―",
+      "premise": "在一座正经历重新开发的城市公文馆中，一场离奇的火灾骤然爆发。被指认为嫌疑人的，是一位在社会边缘静静生活的前图书管理员。一名律师在目击者们相互矛盾的证言中，捕捉到了数字化数据永远无法触及的“被掩盖的真相”。而这，是一场为了找回那些在“城市发展”的大义名分下被舍弃之人的无声历史而展开的斗争。"
+    }
+  }
+}

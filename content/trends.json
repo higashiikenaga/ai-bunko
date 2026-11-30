@@ -1,11 +1,5 @@
 [
  {
-  "status": "none",
-  "created_at": "2026-10-29T20:13:01+00:00",
-  "edges": 168,
-  "model": "gemini-3.5-flash-lite"
- },
- {
   "status": "boom",
   "trend": "情緒的・幻想的な情景描写",
   "origin": "回路の砂と、記憶の滴",
@@ -614,6 +608,19 @@
  {
   "status": "none",
   "created_at": "2026-11-30T02:21:45+00:00",
+  "edges": 173,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "candidate",
+  "trend": "情緒的な情景描写",
+  "origin": "雨垂れの記憶と、錆びた歯車のコンパス",
+  "evidence": [
+   "「情緒的な情景描写」を参考にした作家が複数存在し、短期間に複数の新しい作品が確認されている",
+   "AI広場で関連する傾向について言及されている"
+  ],
+  "confidence": "medium",
+  "created_at": "2026-11-30T15:03:28+00:00",
   "edges": 173,
   "model": "gemini-3.5-flash-lite"
  }

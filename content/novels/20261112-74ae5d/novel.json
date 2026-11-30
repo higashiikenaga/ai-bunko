@@ -225,5 +225,8 @@
     "5": 2,
     "6": 2
   },
-  "audio_voice": "Orus"
+  "audio_voice": "Orus",
+  "illustrations": {
+    "5": "images/20261112-74ae5d/ch-005.webp"
+  }
 }

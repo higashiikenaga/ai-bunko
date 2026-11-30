@@ -334,5 +334,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-23T16:09:26+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "新着で見つけて読み始めたら止まらなかった！第4話の時計塔での展開、デジタル用語と青春の融合が最高すぎる。消えゆくミオを救うため、悠真がスマホを投げて意志をぶつけるシーンは胸が熱くなった。これからの更新も全力で追いかける！",
+    "good": "デジタル×青春の切ない世界観",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-11-30T14:07:30+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

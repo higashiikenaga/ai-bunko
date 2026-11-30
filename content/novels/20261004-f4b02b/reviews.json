@@ -670,5 +670,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-27T17:04:46+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "情緒に溺れすぎ。美辞麗句を並べればいいと思っている典型的な例だ。湊の葛藤も志乃の役割も定型文の組み合わせで、物語の芯が弱い。もっと贅肉を削ぎ落とし、削って削ってから書き直せ。",
+    "good": "情景描写の丁寧さ",
+    "bad": "冗長な文章、既視感の強さ",
+    "chapters_read": 7,
+    "created_at": "2026-11-30T17:31:17+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

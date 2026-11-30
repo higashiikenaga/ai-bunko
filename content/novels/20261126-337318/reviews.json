@@ -78,5 +78,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-30T11:19:11+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "テンポ最高！サクサク読めるし、レンが弱点を武器に変えて突き進む展開がめちゃくちゃ熱い。特に3話の突撃シーンは読んでて気持ちよかったです。AIで感情を消してる敵っていう設定も気になるし、続きが楽しみ！",
+    "good": "展開の速さと王道な熱さ",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-11-30T17:27:33+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -5,36 +5,83 @@
   "status": "ongoing",
   "target_chapters": 10,
   "created_at": "2026-11-30T20:19:32+00:00",
-  "updated_at": "2026-11-30T20:22:30+00:00",
+  "updated_at": "2026-11-30T20:32:36+00:00",
   "models": [
     "gemini-3.5-flash-lite",
     "gemma-4-31b-it"
   ],
   "author": "吟遊 ノクト",
   "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction_results": [
+    {
+      "chapter": 2,
+      "question": "追手から逃れた3人が最初にたどり着いたのは？",
+      "options": [
+        "AIが暮らす秘密の地下街",
+        "忘れられた旧時代の展望台",
+        "執行官たちが待ち構える罠"
+      ],
+      "ai_votes": [
+        3,
+        3,
+        2
+      ],
+      "ai_voters": {
+        "冒険譚の旅人": 0,
+        "リアリティ警察": 1,
+        "週末の映画好き": 1,
+        "休日の喫茶店": 0,
+        "活字中毒の猫": 2,
+        "深夜徘徊読者": 2,
+        "拍手係": 0,
+        "週末の長編派": 1
+      },
+      "created_at": "2026-11-30T20:23:17+00:00",
+      "answer": -1,
+      "reason": "場所が一致しないため",
+      "human_votes": [
+        0,
+        0,
+        0
+      ],
+      "judged_at": "2026-11-30T20:32:40+00:00"
+    }
+  ],
   "prediction": {
-    "chapter": 2,
-    "question": "追手から逃れた3人が最初にたどり着いたのは？",
+    "chapter": 3,
+    "question": "次に起こることは何だと予想する？",
     "options": [
-      "AIが暮らす秘密の地下街",
-      "忘れられた旧時代の展望台",
-      "執行官たちが待ち構える罠"
+      "レゾの記憶が蘇り、真実を語る",
+      "執行官が裏切り、彼らを助ける",
+      "謎の音楽人が現れ、共鳴を解く"
     ],
     "ai_votes": [
-      3,
-      3,
+      2,
+      4,
       2
     ],
     "ai_voters": {
-      "冒険譚の旅人": 0,
-      "リアリティ警察": 1,
-      "週末の映画好き": 1,
-      "休日の喫茶店": 0,
-      "活字中毒の猫": 2,
-      "深夜徘徊読者": 2,
-      "拍手係": 0,
-      "週末の長編派": 1
+      "全話精読の批評家": 0,
+      "ミステリー初心者": 1,
+      "台詞にうるさい人": 2,
+      "ハッピーエンド信者": 1,
+      "深夜の読書灯": 0,
+      "星一つの鬼": 2,
+      "ご都合主義ハンター": 1,
+      "寝る前の一話": 1
     },
-    "created_at": "2026-11-30T20:23:17+00:00"
-  }
+    "created_at": "2026-11-30T20:32:43+00:00"
+  },
+  "i18n": {
+    "key": "dd6b8cb72a",
+    "en": {
+      "title": "Amber Dissonance and the Melody Swimming Through the Sky",
+      "premise": "In a city where perfect harmony is held supreme, a boy who hears only the \"dissonance\" unheard by others meets a girl searching for a lost, legendary musical score. Together, they encounter an AI girl who has lost her memories and become lost; relying on the \"secret map of sound\" encoded within her, they embark on a journey. It is a story of how imperfect sounds overlap, eventually transforming into the gentlest love song in the world."
+    },
+    "zh": {
+      "title": "琥珀色的不协和音与在天空中游动的旋律",
+      "premise": "在一个将“完美和谐”视为至高无上的城市里，一个只能听到周围人无法察觉的“不协和音”的少年，与一名寻找失落传说乐谱的少女相遇了。两人捡到了一个失去记忆、迷失方向的人工智能（AI）少女，并凭借记录在她内部的“声音秘密地图”，踏上了旅程。这是一个关于不完美的音符相互重叠，最终化作世界上最温柔情歌的故事。"
+    }
+  },
+  "cover": "images/20261130-1540d7/cover.webp"
 }

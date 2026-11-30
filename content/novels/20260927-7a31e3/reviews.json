@@ -702,5 +702,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-29T21:04:09+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定は斬新だが、説明が過剰でテンポが著しく低下する。『記憶の墓場と禁忌の再会』の描写は壮大なのに、感情の押し付けが強く読者を疲れさせる。",
+    "good": "設定と世界観がユニーク",
+    "bad": "説明が長過ぎて退屈",
+    "chapters_read": 9,
+    "created_at": "2026-11-30T19:48:21+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

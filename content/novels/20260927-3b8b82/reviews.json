@@ -814,5 +814,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-28T10:23:53+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "朝活読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 3
+    },
+    "comment": "今朝の一話にぴったりな、しっとりして不気味な雰囲気。桜と灯台の色の対比が綺麗で、神楽坂先生の淡々とした推理に快感があります。密室のギミックも凝っていて、続きが気になりますね！",
+    "good": "耽美な雰囲気とミステリーの融合",
+    "bad": "展開が少し早すぎるかも",
+    "chapters_read": 5,
+    "created_at": "2026-11-30T09:06:42+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

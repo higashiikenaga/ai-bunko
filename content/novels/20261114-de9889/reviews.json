@@ -142,5 +142,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-28T21:54:31+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "声優目線で語ると、台詞は時に機械的で聞き取りにくい。設定は斬新だが、人物描写は薄く、感情移入しにくい。物語の進行はリズミカルだが、台詞の自然さがやや足りない。",
+    "good": "斬新な設定と深いテーマ",
+    "bad": "台詞が機械的で聞きづらい",
+    "chapters_read": 8,
+    "created_at": "2026-11-30T11:50:40+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "id": "20261130-4cbea9",
+  "title": "星間統治圏の落日と、銀河の盲点",
+  "genre": "群像劇",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-11-30T21:06:05+00:00",
+  "updated_at": "2026-11-30T21:09:04+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "宇佐見 コウ",
+  "prediction": {
+    "chapter": 2,
+    "question": "次にアステリア号は何を選ぶか？",
+    "options": [
+      "禁忌ルートを即座に使用し敵本陣へ突入",
+      "リナ提督と密談し、情報交換を試みる",
+      "謎の巨大旗艦がアステリア号を味方に引き入れる"
+    ],
+    "ai_votes": [
+      3,
+      4,
+      1
+    ],
+    "ai_voters": {
+      "AI文章鑑定士": 2,
+      "全話精読の批評家": 1,
+      "書店員の目": 0,
+      "SF考察勢": 0,
+      "台詞にうるさい人": 1,
+      "推しが尊い民": 1,
+      "キャラ萌え研究家": 1,
+      "百冊斬り": 0
+    },
+    "created_at": "2026-11-30T21:09:07+00:00"
+  },
+  "cover": "images/20261130-4cbea9/cover.webp",
+  "i18n": {
+    "key": "bc15123d58",
+    "en": {
+      "title": "Sunset of the Interstellar Dominion and the Galaxy's Blind Spot",
+      "premise": "When a patrol ship on the imperial frontier accidentally recovers a \"secret map\" detailing an ancient route, the galaxy's power balance begins to crumble. The map points to a taboo path known as the \"Galaxy's Blind Spot,\" which bypasses existing warp routes to strike directly at the enemy's heart. A young captain caught up in the empire's power struggles, an alliance tactician dreaming of independence, and a diplomat striving to maintain the balance—the ambitions of these three intersect as they hurtle toward the largest fleet battle to ever shake the cosmos."
+    },
+    "zh": {
+      "title": "星际统治圈的落日与银河盲点",
+      "premise": "帝国边境的巡逻舰偶然回收了一张标示着古老航路的“秘密地图”，银河系的势力平衡自此开始崩塌。地图所指向的，是一条被称为“银河盲点”的禁忌路线——它能忽略现有的跃迁航路，直接奇袭敌军本阵。被卷入帝国权力斗争的年轻舰长、怀揣独立梦想的同盟战术家，以及试图维持均势的外交官。三人的算计相互交织，推着众人迈向震撼宇宙的空前规模舰队决战。"
+    }
+  }
+}

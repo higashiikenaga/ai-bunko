@@ -270,5 +270,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-09T23:46:07+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 1
+    },
+    "comment": "比喩表現が過剰で、肝心の舞台設定に論理的な裏付けがなさすぎる。情緒に寄りすぎていて、物語の骨格が使い古されたテンプレートそのもの。ポエムを読まされている気分で、設定の整合性を追う楽しみが全くない。",
+    "good": "文章の装飾力だけはある",
+    "bad": "設定の具体性と論理性の欠如",
+    "chapters_read": 4,
+    "created_at": "2026-12-01T15:51:01+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

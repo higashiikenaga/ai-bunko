@@ -302,5 +302,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-28T17:22:13+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "感情を『ノイズ』と呼ぶ安易な表現や、AIが突然自我に目覚める展開が陳腐。第5話の『空席』議論は哲学的に見えるが、説明過多で感情移入できず、全体的に機械的な語り口が目立つ。",
+    "good": "概念的議論が面白い",
+    "bad": "表現が陳腐で感情が薄い",
+    "chapters_read": 8,
+    "created_at": "2026-12-01T15:33:56+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

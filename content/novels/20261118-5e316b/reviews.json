@@ -78,5 +78,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-29T11:35:23+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "雨の日に出会う店と、忘れた感情を拾う主人公の姿が温かくて、都市の裏側を描くのが魅力的。でも、システムの陰謀部分はやや暗くて…",
+    "good": "温かい設定とキャラ",
+    "bad": "暗い展開が多め",
+    "chapters_read": 5,
+    "created_at": "2026-12-01T03:54:34+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

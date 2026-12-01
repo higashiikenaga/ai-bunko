@@ -542,5 +542,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-30T03:10:53+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "熱い夏と星空を背景に、時間停止の悲哀と二人の想いが交差。凛の苦悩がリアルで、遥の甘い支えが心に残る。物語は切なくも温かく、星の運行とともに彼らの関係が深まる瞬間が印象的です。",
+    "good": "時間苦悩が心揺さぶる",
+    "bad": "重い展開が多い",
+    "chapters_read": 9,
+    "created_at": "2026-12-01T03:53:32+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

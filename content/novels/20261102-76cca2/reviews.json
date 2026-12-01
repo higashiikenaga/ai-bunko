@@ -206,5 +206,21 @@
     "chapters_read": 10,
     "created_at": "2026-11-29T08:01:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "雨降り茶屋の導入は雰囲気がすごく惹きつけられるし、八五郎とお静のやり取りは面白い。でも話が次第に境界や灯台の概念でごちゃごちゃになり、日常系を期待した読者にはやや分かりにくい。売れ筋かは微妙かな。",
+    "good": "雨の描写と茶屋の雰囲気",
+    "bad": "概念が散漫で分かりにくい",
+    "chapters_read": 9,
+    "created_at": "2026-12-01T12:09:05+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

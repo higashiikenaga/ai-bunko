@@ -542,5 +542,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-29T01:37:09+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "新作の伝奇ものを探していて読んだけど、閉鎖的な村の因習と不気味な灯台の描写が最高！第5話の儀式シーン、澪のお守りと凪の覚醒の展開は手に汗握る熱さだった。静馬の狂気も不気味で一気読みしちゃった。",
+    "good": "不気味な世界観と熱い覚醒劇",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-01T05:27:26+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

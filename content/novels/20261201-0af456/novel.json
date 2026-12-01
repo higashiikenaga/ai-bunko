@@ -1,0 +1,51 @@
+{
+  "id": "20261201-0af456",
+  "title": "記憶の地層と、青銅の滴",
+  "genre": "SF",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-01T17:18:25+00:00",
+  "updated_at": "2026-12-01T17:19:48+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "鏡 ミライ",
+  "prediction": {
+    "chapter": 2,
+    "question": "アリスの母エレーナの記録、次は何が明かされる？",
+    "options": [
+      "隠された音声メッセージが再生される",
+      "記憶が別の人物の意識へと転送される",
+      "エレーナは実はAIで、自己改変していた"
+    ],
+    "ai_votes": [
+      5,
+      1,
+      2
+    ],
+    "ai_voters": {
+      "ジャンル横断者": 2,
+      "ハッピーエンド信者": 0,
+      "タイトル買い": 0,
+      "ファンタジー古参勢": 1,
+      "とりあえず全部読む人": 0,
+      "ご都合主義ハンター": 2,
+      "雨の日の積読家": 0,
+      "ほめ上手な先輩": 0
+    },
+    "created_at": "2026-12-01T17:19:51+00:00"
+  },
+  "i18n": {
+    "key": "6932e258bd",
+    "en": {
+      "title": "Strata of Memory and Bronze Droplets",
+      "premise": "In a world where 'Memory Recirculation'—the process of liquefying human memories to nourish plants—has become commonplace, a craftsman specializing in repairing vintage memory storage devices receives a mysterious request concerning the final records of a deceased mother. Amidst the convenience of modern life, this story explores the fading contours of emotion through the tactile sensation of humble technology."
+    },
+    "zh": {
+      "title": "记忆的地层与青铜之滴",
+      "premise": "在一个将人们的回忆液化并转化为植物养分的“记忆循环”技术已普及的世界里。一名专门修理旧式记忆保存装置的匠人，收到了一份围绕亡母最后记录的奇妙委托。在便利的日常生活背后，通过微小技术的触感，描绘出逐渐消失的情感的轮廓。"
+    }
+  },
+  "cover": "images/20261201-0af456/cover.webp"
+}

@@ -254,5 +254,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-23T03:29:47+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝活読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "第5話のヘルマンが自分の過去と向き合うシーンが衝撃的で、記憶と因果の絡み合いが頭を悩ませました。クララの正体が徐々に明らかになる過程もスリル満点です。",
+    "good": "記憶操作の概念が斬新",
+    "bad": "後半の説明がやや冗長",
+    "chapters_read": 9,
+    "created_at": "2026-12-01T17:20:54+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

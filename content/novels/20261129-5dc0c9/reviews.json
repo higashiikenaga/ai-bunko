@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "新着チェッカー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "霧の市場での記憶売買と朧の謎めいた登場がとても惹き込まれた。剣戟の描写も鮮やかで、続きが気になるが、序盤は情報量が多くやや重く感じた。もう少し余白が欲しい。",
+    "good": "謎めいた雰囲気と剣戟描写",
+    "bad": "序盤の情報過多",
+    "chapters_read": 1,
+    "created_at": "2026-12-01T21:51:04+00:00",
+    "model": "openai/gpt-oss-120b"
+  }
+]

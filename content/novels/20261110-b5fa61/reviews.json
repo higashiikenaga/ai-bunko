@@ -158,5 +158,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-29T18:50:00+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 3
+    },
+    "comment": "冒頭の蒸気船から海底都市まで、世界観は魅力的だが、場面描写が冗長で物語の流れが散漫。キャラに深みがなく、終盤の展開は予想外。",
+    "good": "蒸気世界感",
+    "bad": "冗長で場面散漫",
+    "chapters_read": 7,
+    "created_at": "2026-11-30T23:34:47+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

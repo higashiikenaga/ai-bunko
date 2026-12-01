@@ -1326,5 +1326,21 @@
     "chapters_read": 15,
     "created_at": "2026-11-30T21:42:48+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "ルナの冷たくも美しい佇まいと、白い光が突如現れるシーンが胸熱で、夜更けにドキドキが止まらなかった。展開のスピード感が好きです。",
+    "good": "緊迫感ある展開",
+    "bad": "文体がやや冗長",
+    "chapters_read": 14,
+    "created_at": "2026-12-01T21:22:40+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

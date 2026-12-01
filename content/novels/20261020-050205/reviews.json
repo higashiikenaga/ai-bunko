@@ -222,5 +222,21 @@
     "chapters_read": 3,
     "created_at": "2026-11-28T20:32:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "蒸気のリズムと老婦人の謎が面白い。人物の関係は薄く、音のメタファーがやや弱い。全体的に楽しめるが、深み不足。あと、音楽がストーリーと結びつきやすいが、結末が予測しやすい。",
+    "good": "独特な蒸気音楽設定",
+    "bad": "登場人物関係薄い",
+    "chapters_read": 5,
+    "created_at": "2026-12-01T21:26:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

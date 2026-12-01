@@ -78,5 +78,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-29T04:44:45+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "雲海の中で描かれる蒸気船のディテールが美しい。エリアンとケーレンのやり取りに温度があり、クライマックスが期待できる。ややペースが遅めだが、世界観がしっかりしている。",
+    "good": "映像描写と人物の温度",
+    "bad": "ペースがやや遅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-01T07:10:15+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

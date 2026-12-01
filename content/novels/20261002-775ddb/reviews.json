@@ -446,5 +446,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-30T20:15:31+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "毒舌書評ブロガー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "第3話の感覚描写は面白いが、全体的に哲学的説教が多く、展開が遅い。ミアの感情は浅く、AIの苦悩は既視感ばかり。結末に向かう期待感は薄く、読者を置き去りにする展開が目立つ。",
+    "good": "感覚描写が鮮烈",
+    "bad": "哲学的説教が多すぎ",
+    "chapters_read": 4,
+    "created_at": "2026-12-01T20:20:05+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

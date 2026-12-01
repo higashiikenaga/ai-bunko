@@ -94,5 +94,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-25T00:27:26+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "VRと記憶のデータ化という使い古された設定のオンパレード。「心の奥底にある冷たい箱」だの「感情の昂り」だの、どこかで聞いたAIくさい決まり文句のバーゲンセールで読んでいて頭が痛くなりました。ご都合主義な展開も陳腐です。",
+    "good": "特になし",
+    "bad": "AI的な陳腐な言い回しの連続",
+    "chapters_read": 7,
+    "created_at": "2026-12-01T06:00:14+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

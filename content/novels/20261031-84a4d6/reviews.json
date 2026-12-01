@@ -302,5 +302,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-01T03:52:27+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "嘘が痛みになる社会で、壊れた時計が真実を揺さぶる展開が斬新。カイとエイドスの心理戦が特に胸に残ったが、説明が長くてテンポがやや停滞するところが残念。",
+    "good": "時計と心理戦が魅力",
+    "bad": "説明が長くテンポ低下",
+    "chapters_read": 8,
+    "created_at": "2026-12-01T14:17:24+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

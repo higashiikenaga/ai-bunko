@@ -366,5 +366,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-01T08:03:52+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "古書店主の遺言で集まる人々が音楽と秘密を巡る。地下室の不協和音が心揺らし、登場人物の関係性に期待が持てるが、物語全体のテンポはやや平凡。",
+    "good": "音楽と不協和音で個性豊か",
+    "bad": "人物深みが薄い",
+    "chapters_read": 6,
+    "created_at": "2026-12-01T11:02:16+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

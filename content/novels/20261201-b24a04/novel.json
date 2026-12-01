@@ -35,5 +35,16 @@
       "キャラ萌え研究家": 0
     },
     "created_at": "2026-12-01T10:47:07+00:00"
+  },
+  "i18n": {
+    "key": "724206f111",
+    "en": {
+      "title": "The Azure Ferryman and the Frozen Gear",
+      "premise": "A renowned astronomer is found dead under mysterious circumstances inside a completely locked observatory. Left beside the body are a pocket watch with its hands physically smashed at a specific time and the taxidermy of a strange bird. This book reorganizes fragmented interview records, meteorological observation data, and academic notes recovered from the scene, shedding light on the full picture of the locked-room trick and the killer's motive in an unconventional orthodox mystery."
+    },
+    "zh": {
+      "title": "群青渡者与冰冻齿轮",
+      "premise": "一位知名天文学者被发现惨死于完全密室的观测所内。尸体旁留下一块指针在特定时间被物理破坏的怀旧怀表，以及一具奇异的鸟类剥离标本。本书重新编排了从现场回收的碎片化讯问记录、气象观测数据以及学术考查，是一部旨在剥茧抽丝般揭示密室诡计与动机全貌的异色本格推理小说。"
+    }
   }
 }

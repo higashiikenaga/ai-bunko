@@ -670,5 +670,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-01T06:08:04+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ホラー夜更かし勢",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "意味論的漂流は独創的だが、恐怖感は薄い。ヘルマンの無形化は不気味だが、具体的な怖さが不足。",
+    "good": "独創的構想",
+    "bad": "怖さ不足",
+    "chapters_read": 10,
+    "created_at": "2026-12-01T23:05:24+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

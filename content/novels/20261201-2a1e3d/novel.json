@@ -1,0 +1,51 @@
+{
+  "id": "20261201-2a1e3d",
+  "title": "暁の電波と、錆びついた導火線",
+  "genre": "スチームパンク冒険",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-01T23:15:29+00:00",
+  "updated_at": "2026-12-01T23:17:51+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "鉄 ハガネ",
+  "prediction": {
+    "chapter": 2,
+    "question": "霧の深層へ逃げ込んだ二人を待ち受けていたものは？",
+    "options": [
+      "帝国軍の追撃と激しい砲撃",
+      "霧の奥で発信源の光を目撃",
+      "ラジオから聞こえる謎の警告"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "純文学の亡霊": 0,
+      "ファンタジー古参勢": 1,
+      "心理描写フェチ": 2,
+      "ホラー夜更かし勢": 2,
+      "リアリティ警察": 0,
+      "休日の喫茶店": 1,
+      "放課後の図書委員": 1,
+      "闇鍋リーダー": 2
+    },
+    "created_at": "2026-12-01T23:17:54+00:00"
+  },
+  "cover": "images/20261201-2a1e3d/cover.webp",
+  "i18n": {
+    "key": "a538b1af89",
+    "en": {
+      "title": "Dawn's Radio Waves and the Rusted Fuse",
+      "premise": "As a navigator of a steamship traversing the sea of clouds, I pick up a broadcast one morning known as the 'Dawn Radio'—a signal that should be impossible to receive. That voice is a transmission left behind by a long-lost civilization, one capable of overturning the very laws of the world. Chasing this mysterious signal, I steer my course toward the 'Old Lighthouse' at the edge of the mist. But the Iron Empire, hungry for that very voice, bares its massive steel fangs to block my path."
+    },
+    "zh": {
+      "title": "黎明电波与锈蚀的引信",
+      "premise": "我是一名在云海中航行的蒸汽船航海士。某天早晨，我接收到了本不该被任何人听到的“黎明广播”。那声音是早已失落的文明所留下的信号，足以颠覆世界的法则。为了追寻这神秘的通信，我驾船驶向了位于迷雾尽头的“古老灯塔”。然而，觊觎这声音的钢铁帝国，正张开巨大的钢铁獠牙，试图阻挡我的去路。"
+    }
+  }
+}

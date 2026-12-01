@@ -51,5 +51,16 @@
       "ホラー玄人": 2
     },
     "created_at": "2026-12-01T22:20:50+00:00"
+  },
+  "i18n": {
+    "key": "9c25158ef9",
+    "en": {
+      "title": "The First Cry of the Star-Falling Branch",
+      "premise": "In Hoshimori Village, nestled deep within the mountains, an ancient custom persists: offering a 'star map' that mirrors the constellations beneath blooming cherry blossoms to pray for a bountiful harvest. However, the women of the village bear a dark taboo—upon reaching a certain age, they must conceive a child with a non-human entity, guided by the patterns of that map. Ritsu, a young man returning from the city, discovers a distorted star map and blood-stained cherry blossom petals among his late grandmother's belongings. As the village festival draws near, Ritsu witnesses an eerie omen as the stars shift into a 'specific shape,' leading him to uncover the blood-soaked lineage the villagers have long kept secret."
+    },
+    "zh": {
+      "title": "星降之枝的產聲",
+      "premise": "被群山環繞的星守村，有一項古老的習俗：在滿開的櫻花下，供奉一張映射天空星辰排列的「星圖」，以祈求村莊豐收。然而，村裡的女性在達到一定年齡後，必須背負一項禁忌——她們必須依照星圖的形狀，與非人之物孕育後代。從都市回鄉的青年律，在去世祖母的遺物中，發現了一張扭曲的星圖與染血的櫻花瓣。隨著村祭的臨近，律察覺到星辰的排列正逐漸變形成「某個特定的形狀」，並逐漸揭開村民們一直隱瞞的血染系譜。"
+    }
   }
 }

@@ -1,0 +1,51 @@
+{
+  "id": "20261201-2cc19f",
+  "title": "黄銅の海溝と、漆黒の天象儀",
+  "genre": "スチームパンク冒険",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2026-12-01T08:29:47+00:00",
+  "updated_at": "2026-12-01T08:31:20+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "鷹野 シン",
+  "prediction": {
+    "chapter": 2,
+    "question": "迫り来る警備部隊から、レイモンドはどう逃れるか？",
+    "options": [
+      "ジャイロの機能で密かに脱出する",
+      "管理局の矛盾を突き、交渉を試みる",
+      "突如として地底の振動が彼らを襲う"
+    ],
+    "ai_votes": [
+      4,
+      2,
+      2
+    ],
+    "ai_voters": {
+      "元文芸部部長": 1,
+      "通学バスの読者": 0,
+      "ゆるふわSF好き": 2,
+      "ホラー夜更かし勢": 2,
+      "猫舌の読書家": 0,
+      "朝活読書": 0,
+      "ねこ背の文学少女": 1,
+      "通勤電車の常連": 0
+    },
+    "created_at": "2026-12-01T08:31:54+00:00"
+  },
+  "i18n": {
+    "key": "0970993be1",
+    "en": {
+      "title": "The Brass Trench and the Jet-Black Armillary Sphere",
+      "premise": "Raymond, an engineer of the steam locomotives that traverse the deep underworld, discovers abnormal wear on the ancient celestial sphere that controls the power for all cities. It is a dire omen: a catastrophic explosion caused by high-pressure steam backflow, triggered by a total lunar eclipse that occurs only once every few decades. Alongside his partner—an obsolete, decommissioned automatic steam gyroscope—he plunges into the crumbling heart of the massive piston zones. A perilous voyage into the depths begins, driven by the mission to restore lost technology and stabilize the very crust of the earth."
+    },
+    "zh": {
+      "title": "黄铜海沟与漆黑天象仪",
+      "premise": "在深邃地底运行蒸汽铁路的机车长雷蒙德，发现控制全城动力的超古代天象仪出现了异常磨损。这正是数十年一遇的皆既月食即将来临的凶兆——高压蒸汽倒流引发的毁灭性大爆炸即将爆发。他带着被判定为不合格的旧式自动调节蒸汽陀螺仪作为搭档，毅然投身于濒临崩溃的巨大活塞地带。为了修复失落的技术并稳定地壳，一场向着严酷深部的航行，就此展开。"
+    }
+  },
+  "cover": "images/20261201-2cc19f/cover.webp"
+}

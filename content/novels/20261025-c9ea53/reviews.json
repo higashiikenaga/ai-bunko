@@ -238,5 +238,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-23T22:32:15+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "物語は怖い雰囲気が強く、人間ドラマが薄く感じました。エリアスの葛藤はちょっと魅力的だったけど、感情移入しにくかったです。",
+    "good": "独創的な設定",
+    "bad": "人間ドラマ不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-01T04:27:07+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

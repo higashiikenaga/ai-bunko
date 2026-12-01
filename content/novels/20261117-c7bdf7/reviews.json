@@ -94,5 +94,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-29T07:30:39+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "朝のバスで第6話まで一気に読んじゃいました！評価はまだ少ないけど、蒸気機関と銀色の花が散る世界観が美しすぎる。第3話でシオンの夢にアレイスが入り込むシーンの幻想的な描写に鳥肌が立ちました。今後の展開がすごく楽しみ！",
+    "good": "圧倒的で美しい世界観",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-01T04:42:18+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

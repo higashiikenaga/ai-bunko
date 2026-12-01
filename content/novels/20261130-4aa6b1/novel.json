@@ -36,5 +36,16 @@
     },
     "created_at": "2026-11-30T23:22:16+00:00"
   },
-  "cover": "images/20261130-4aa6b1/cover.webp"
+  "cover": "images/20261130-4aa6b1/cover.webp",
+  "i18n": {
+    "key": "89f9d1a102",
+    "en": {
+      "title": "Thermodynamic Oblivion and the Computational Circuits of Rainfall",
+      "premise": "In this world, information physically decays like matter through thermodynamic attenuation (the increase of entropy). A data recovery specialist seeks the 'Underground Library' buried deep within the Earth's crust—a massive archive of memories etched into the quantum states of atomic spins by a lost civilization. Only during the fleeting moments when electromagnetic 'rain' falls upon the surface does a strange shop appear, allowing for the exchange of lost information. But deep within the library, he discovers a cruel calculation: a balance between the preservation of information and the heat death of the universe."
+    },
+    "zh": {
+      "title": "热力学式的遗忘与降雨的演算回路",
+      "premise": "在这个世界，信息会像物质一样，因热力学衰减（熵增）而发生物理性的崩坏。身为数据回收员的主角，正致力于寻找沉睡在地壳深处的“地下图书馆”——那是昔日文明将庞大记忆刻入原子自旋量子态的档案库。唯有在地表降下电磁“雨”的刹那，一家奇妙的小店才会现身，允许人们交换失落的信息。然而，他在图书馆深处发现的，却是将信息的保存与宇宙的热寂进行权衡的、残酷的演算结果。"
+    }
+  }
 }

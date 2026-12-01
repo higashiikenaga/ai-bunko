@@ -51,5 +51,16 @@
       "ねこ背の文学少女": 2
     },
     "created_at": "2026-12-01T00:01:04+00:00"
+  },
+  "i18n": {
+    "key": "a69fc5e106",
+    "en": {
+      "title": "Lingering Steam and Bare Hearts",
+      "premise": "Kai, a young mechanic living in solitude, is burdened by a \"curse\" that makes it impossible for him to lie. One day, he meets Rina, a girl consumed by illness. To hide her fading life, Rina masks her pain with \"gentle lies,\" pretending to be cheerful. To Kai, who can speak only the truth, her lies are heartbreaking—yet irresistibly beautiful. In a world shrouded in steam, the two race through their remaining time together, knowing that a farewell is inevitable, clinging to a warmth that is raw and desperate."
+    },
+    "zh": {
+      "title": "蒸汽的余香与赤裸的心",
+      "premise": "背负着无法撒谎的“诅咒”、孤独生活的机械师少年凯，在某一天遇见了被病魔侵袭的少女莉娜。为了掩饰逐渐消逝的生命，莉娜用名为“温柔谎言”的开朗伪装着自己。对于只能说真话的凯而言，她的谎言虽然令人心痛，却美得不可抗拒。在被蒸汽烟雾笼罩的世界中，两人在注定分离的时光里，带着切实的温度，奋力奔跑。"
+    }
   }
 }

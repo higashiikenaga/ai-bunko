@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-29T12:16:45+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "源三郎と伝助の関係が丁寧に描かれ、隣人たちの温かさが心に響く。江戸の暮らしが生き生きと語られ、飽きずに読めた。その一方で、文体がやや重めで、時に読みにくい場面もあるが、全体としては人間性に焦点を当てた素敵な作品だ。",
+    "good": "人間ドラマ豊か",
+    "bad": "文体が重く読みにくい",
+    "chapters_read": 8,
+    "created_at": "2026-12-01T16:25:24+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

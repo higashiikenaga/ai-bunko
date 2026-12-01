@@ -382,5 +382,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-26T20:36:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "蒸気時計で映る記憶の光が、感情の欠片を呼び覚ます。機械と心の対話は面白いが、人物の内面描写がもう少し深く欲しい。",
+    "good": "光と機械の対話",
+    "bad": "内面描写不足",
+    "chapters_read": 6,
+    "created_at": "2026-12-01T16:40:39+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

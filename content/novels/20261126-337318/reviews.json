@@ -94,5 +94,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-30T17:27:33+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "呪いで嘘ができない設定は面白いが、序盤の説明が長く停滞感が強い。ゼノとミアの掛け合いは新鮮で、緊迫した飛行シーンは引き込まれるね。",
+    "good": "緊迫感ある飛行描写",
+    "bad": "序盤の説明が冗長",
+    "chapters_read": 4,
+    "created_at": "2026-12-01T09:05:31+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

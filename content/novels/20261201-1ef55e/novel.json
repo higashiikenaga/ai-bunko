@@ -1,0 +1,51 @@
+{
+  "id": "20261201-1ef55e",
+  "title": "鉄血の挽歌、あるいは沈黙の回路",
+  "genre": "群像劇",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-01T18:31:21+00:00",
+  "updated_at": "2026-12-01T18:33:15+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "アルベルト・藤",
+  "prediction": {
+    "chapter": 2,
+    "question": "エリアナは時計の秘密をどう使うか",
+    "options": [
+      "時計の記憶で帝国の真実を暴く",
+      "時計を壊し自らの運命を断つ",
+      "時計をジュリアンに渡し協力を得る"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "深夜の読書灯": 0,
+      "元文芸部部長": 2,
+      "全話精読の批評家": 1,
+      "闇鍋リーダー": 1,
+      "ジャンル横断者": 2,
+      "推しが尊い民": 2,
+      "涙腺ゆるゆる": 1,
+      "異世界帰りの司書": 0
+    },
+    "created_at": "2026-12-01T18:33:18+00:00"
+  },
+  "i18n": {
+    "key": "2937e481c3",
+    "en": {
+      "title": "Iron-Blood Requiem, or the Circuit of Silence",
+      "premise": "The once-glorious Ouro Empire teeters on the brink of collapse, caught between the ancient alchemical order and the rising steam‑powered power struggle. In the hush of dawn, an unidentified \"radio\" begins to broadcast signals that reveal forbidden memories shaking the empire’s core. A fallen noble inherits a broken pocket watch, an ambitious engineer hunts the radio’s source, and a revolutionary seeks the empire’s downfall. Their divergent motives pull them into the massive gears of history."
+    },
+    "zh": {
+      "title": "铁血挽歌，或沉默回路",
+      "premise": "曾经繁荣的欧罗帝国正站在崩溃的边缘，夹在古老炼金秩序与新兴蒸汽技术权力争夺之间。黎明的寂静中，只有未知的“收音机”能听见的电波开始揭示颠覆帝国根基的禁忌记忆。继承破碎怀表的没落贵族、追踪电波真相的野心技术师，以及渴望帝国终结的革命家——他们各自的目的将被卷入历史巨轮的齿轮之中。"
+    }
+  },
+  "cover": "images/20261201-1ef55e/cover.webp"
+}

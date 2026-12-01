@@ -622,5 +622,21 @@
     "chapters_read": 11,
     "created_at": "2026-11-28T10:03:20+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "父の手紙や粕汁の描写が胸にしみわたって、蒸気の街の情景が目に浮かびました。登場人物の不器用さも共感できて好きです。全体に漂う湯気とインクの匂いが、ノスタルジックな雰囲気を作り出していて、読んでいて心が温まります。",
+    "good": "蒸気と湯気の情景描写が秀逸",
+    "bad": "展開がやや急ぎすぎ",
+    "chapters_read": 11,
+    "created_at": "2026-12-01T19:45:33+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

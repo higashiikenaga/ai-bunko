@@ -286,5 +286,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-30T12:32:20+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "公的記録の「欠落」を逆説的に証明するロジックが非常に知的で、SFやミスジー的な思考実験として最高に面白かった。街の構造的隠蔽というアイデアも考察しがいがあってワクワクします。",
+    "good": "記録の欠落を用いた論理的証明",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-01T20:05:29+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -398,5 +398,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-29T23:42:14+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "失われた恋人への執着と欠損をシステムに刻む設計が狂おしいほど切なくて最高……！消えゆく意識の中で手紙を交わすような、痛みと愛が混ざり合うじれったい関係性に胸が締め付けられました。",
+    "good": "愛ゆえの切ない欠損設計",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-01T14:59:11+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

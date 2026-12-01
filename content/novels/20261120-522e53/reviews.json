@@ -94,5 +94,21 @@
     "chapters_read": 10,
     "created_at": "2026-11-26T17:02:36+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "管理AIと人間の意識融合というSF設定に、失われた記憶や感情という人間ドラマがしっかりと絡んでいて引き込まれました。「不完全さ」を巡るテーマが時代考証（今回はSF的な世界観の構築）の説得力を高めていて読み応えがあります。",
+    "good": "AIと人間の融合による葛藤の描き方",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-01T15:05:03+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

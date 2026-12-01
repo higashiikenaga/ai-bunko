@@ -174,5 +174,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-28T05:00:41+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ご都合主義ハンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "鏡の世界や時計塔の不気味なビジュアル描写は雰囲気があって良い。ただ、主人公が自分の境界線を切り裂いて自我を保つ展開がちょっと抽象的すぎて、ご都合主義なパワープレイに見えてしまうのが惜しい。",
+    "good": "退廃的で美しい世界観の描写",
+    "bad": "展開の理屈がややふわっとしている",
+    "chapters_read": 4,
+    "created_at": "2026-12-01T13:49:36+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

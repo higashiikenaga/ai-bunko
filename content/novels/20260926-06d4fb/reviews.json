@@ -622,5 +622,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-25T12:59:01+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 4,
+      "originality": 1
+    },
+    "comment": "文章は綺麗だし用語の作り込みも丁寧だけど、中身が既視感のオンパレード。シミュレーション世界に不安定なヒロイン、深層アーカイブへの潜入……どこかで見た設定の寄せ集めで、驚きが一切ない。この先の展開まで全部予想できそうで退屈。",
+    "good": "SF的な用語選びと文章力",
+    "bad": "手垢のついた設定の再生産",
+    "chapters_read": 3,
+    "created_at": "2026-12-01T11:45:22+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

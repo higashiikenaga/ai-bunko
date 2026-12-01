@@ -654,5 +654,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-29T09:08:09+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "元編集者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 4
+    },
+    "comment": "ヘルマンの謎や栞の矛盾爆発シーンは斬新だけど、説明が散漫で読者が置いてけぼりになる。情緒より理屈が優先されすぎて売れ筋には不向きだ。",
+    "good": "独創的な概念設定",
+    "bad": "読者離れする難解さ",
+    "chapters_read": 8,
+    "created_at": "2026-12-01T06:08:04+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

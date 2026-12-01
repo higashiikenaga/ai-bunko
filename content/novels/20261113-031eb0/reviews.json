@@ -126,5 +126,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-29T03:23:22+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定は面白いのに、状況説明や心理描写が長すぎて恐怖が薄れています。特に「鏡の浸食と罪の記憶」の抜粋部分は、同じような恐怖表現の繰り返しが多くて冗長です。もっと削ってテンポを良くしてください。赤ペンを入れたい箇所だらけです。",
+    "good": "鏡が肉感的な皮膚になる不気味さ",
+    "bad": "説明的で冗長な心理描写の連続",
+    "chapters_read": 4,
+    "created_at": "2026-12-01T06:32:44+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

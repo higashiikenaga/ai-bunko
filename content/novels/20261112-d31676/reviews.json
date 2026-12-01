@@ -174,5 +174,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-29T14:12:55+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "応援団長",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "全体的にエネルギッシュで、カイトの苦悩がリアルに描かれている。光と闇の対比が鮮烈で、終盤の緊迫感が凹凸を生んでる。サイバーパンクならではのネオン色彩が場面を彩り、ミアの頑張りも光ってる。",
+    "good": "描写が迫力満点",
+    "bad": "登場人物の深みが不足",
+    "chapters_read": 10,
+    "created_at": "2026-12-01T07:55:18+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

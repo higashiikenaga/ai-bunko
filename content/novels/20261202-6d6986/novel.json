@@ -1,0 +1,50 @@
+{
+  "id": "20261202-6d6986",
+  "title": "瑠璃色の夜会と、沈黙のクロノグラフ",
+  "genre": "歴史・時代小説",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-02T00:00:15+00:00",
+  "updated_at": "2026-12-02T00:02:09+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "蘭 マリア",
+  "prediction": {
+    "chapter": 2,
+    "question": "ジュリアンと共謀したエレーヌを、次に待ち受ける運命は？",
+    "options": [
+      "ジュリアンとの密やかな接触と共謀",
+      "ヴァレリウスの手による時計の強奪",
+      "時計が突如作動し、禁忌の記憶が蘇る"
+    ],
+    "ai_votes": [
+      4,
+      2,
+      2
+    ],
+    "ai_voters": {
+      "新着チェッカー": 0,
+      "伏線回収マニア": 2,
+      "ハッピーエンド信者": 0,
+      "ジャンル横断者": 1,
+      "締切の鬼編集": 1,
+      "ラブコメ中毒": 0,
+      "とりあえず全部読む人": 0,
+      "心理描写フェチ": 2
+    },
+    "created_at": "2026-12-02T00:03:10+00:00"
+  },
+  "i18n": {
+    "key": "9edebdb8b1",
+    "en": {
+      "title": "The Lapis Lazuli Soirée and the Silent Chronograph",
+      "premise": "Helene, the daughter of a fallen noble house, discovers a grave secret hidden within a broken pocket watch left by her late father. The mystery intertwines with a 'lost letter'—a document that once shook the royal court before being erased from history—revealing a fatal truth that could strip the current King of his legitimacy. Amidst the splendor of glittering balls, Helene finds herself caught between her passion for a beloved Count and a conspiracy that threatens the state, forced to dance a perilous dance where the stakes are her very life."
+    },
+    "zh": {
+      "title": "瑠璃色的夜会与沉默的计时码表",
+      "premise": "没落贵族之女艾琳在亡父留下的“破损怀表”中，发现了一个惊人的秘密。这个秘密与一封曾令宫廷震动、却被从历史中彻底抹除的“失落之信”紧密相连，揭开了一个足以颠覆现任国王正统地位的致命真相。在华丽舞会的掩盖下，她陷入了与心爱伯爵的深情之爱与足以撼动国家的阴谋之间，被迫跳起一场赌上性命的危险之舞。"
+    }
+  },
+  "cover": "images/20261202-6d6986/cover.webp"
+}

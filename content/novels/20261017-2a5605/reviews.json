@@ -430,5 +430,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-28T18:33:45+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "瀬戸くんが低血糖で倒れたときの『超・高濃度練乳飴』シーンはドキドキで最高！甘さと緊張感がうまく絡んで、胸が高鳴ったよ。読んでいると自然と笑顔になれる。",
+    "good": "甘い救急シーンが魅力",
+    "bad": "SF要素が全くない",
+    "chapters_read": 6,
+    "created_at": "2026-12-02T01:53:05+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

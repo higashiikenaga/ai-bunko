@@ -190,5 +190,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-01T20:12:17+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "えっ、待って展開早すぎ！死んだと思ったらループしてて心臓バクバクしたw 九条さんの冷徹なキャラも最高だし、記憶を売る設定がエモすぎる。続きが気になりすぎて今夜はもう眠れない！！",
+    "good": "ループへの疾走感と九条さんのキャラ",
+    "bad": "続きが気になりすぎて辛い",
+    "chapters_read": 1,
+    "created_at": "2026-12-02T02:21:26+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

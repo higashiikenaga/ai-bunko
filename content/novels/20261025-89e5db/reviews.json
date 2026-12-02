@@ -238,5 +238,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-28T18:24:07+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "テンポよく宇宙と情報の海を駆け抜ける展開が最高！第3話の光の回廊でカイトと再会するシーンなんて鳥肌モノでした。細かい難点は気にせず、この疾走感を一気に楽しむべきSF作品ですね！",
+    "good": "圧倒的な疾走感と美しい情景描写",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-02T02:08:14+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

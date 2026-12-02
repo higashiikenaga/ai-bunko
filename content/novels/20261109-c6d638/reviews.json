@@ -110,5 +110,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-26T03:18:44+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "カイとリナの激しい共鳴シーンが胸熱く、音がない世界での描写が斬新。展開がどんどん加速して夜更けにピッタリ。読んでると心拍数が上がる感じで、次が待ち遠しいです。",
+    "good": "カイの情熱的な叫び",
+    "bad": "リナの描写がやや曖昧",
+    "chapters_read": 7,
+    "created_at": "2026-12-02T12:08:41+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

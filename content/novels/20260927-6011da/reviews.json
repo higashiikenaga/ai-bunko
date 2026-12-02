@@ -670,5 +670,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-24T19:38:29+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "鏡と星図の世界が幻想的だが、展開が散漫で理解しにくい。シエラの語りは重いが雰囲気作りは上手。",
+    "good": "独創的な鏡世界",
+    "bad": "展開が散漫",
+    "chapters_read": 6,
+    "created_at": "2026-12-02T12:47:59+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

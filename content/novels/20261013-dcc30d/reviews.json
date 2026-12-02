@@ -286,5 +286,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-18T02:26:44+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "第1話の検索手順から始まる不気味な導入は面白いが、2話以降の説明が冗長で展開が停滞しがち。キャラの葛藤は魅力的。特にハルトの葛藤とカナタの冷静さの対比が印象的。",
+    "good": "緊張感のある導入",
+    "bad": "説明が長く停滞",
+    "chapters_read": 5,
+    "created_at": "2026-12-02T05:28:35+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-02T02:11:13+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "カエレンの落ち込みやエリーナの謎めいた提案が印象的。風を味方にする戦術は斬新だけど、説明が長くてテンポが落ちるところが残念。",
+    "good": "独創的な戦術描写",
+    "bad": "説明が長く読みにくい",
+    "chapters_read": 1,
+    "created_at": "2026-12-02T06:36:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -862,5 +862,21 @@
     "chapters_read": 10,
     "created_at": "2026-11-26T07:39:46+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "AIがエライジャの記憶と向き合い、感情のノイズを受け入れる姿に胸が熱くなった。特に銀色の道での葛藤シーンは切なく、成長を感じさせる。ただ、青春的な仲間との冒険感が少なく、やや距離を感じた。",
+    "good": "独創的な設定と感情描写",
+    "bad": "青春要素が薄い",
+    "chapters_read": 10,
+    "created_at": "2026-12-02T00:13:29+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

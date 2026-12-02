@@ -62,5 +62,37 @@
     "chapters_read": 5,
     "created_at": "2026-12-01T23:08:01+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "海辺のカフェと音の魔法がうまく混ざり、キャラも可愛くて心温まる。ちょっと暗い部分があるけど、前向きな展開が好き。",
+    "good": "海と音のユニークな組み合わせ",
+    "bad": "暗い描写がやや重い",
+    "chapters_read": 7,
+    "created_at": "2026-12-02T03:36:23+00:00",
+    "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "日常ものかと思いきや、記憶を味に変える設定や「凍結された時間」といったSF的なギミックが気になります。マスターの正体や「あのお方」の謎など、考察の余地がありそうな展開は好きです。ただ、第5話以降の急なシリアス展開と戦闘への流れが少し唐突に感じました。",
+    "good": "記憶を味にする設定",
+    "bad": "展開の急激な変化",
+    "chapters_read": 6,
+    "created_at": "2026-12-02T03:39:30+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

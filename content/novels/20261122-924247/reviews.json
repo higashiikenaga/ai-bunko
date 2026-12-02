@@ -78,5 +78,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-27T23:45:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "世界観やスケール感はワクワクしますが、緊迫した場面のセリフが少し説明的で、声に出して読むと硬く感じられるところがありました。掛け合いに自然な勢いが増すと、もっと感情移入できそうです。",
+    "good": "空を駆けるロマン溢れる世界観",
+    "bad": "セリフの言い回しが少し説明的",
+    "chapters_read": 7,
+    "created_at": "2026-12-02T16:31:41+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

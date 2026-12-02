@@ -414,5 +414,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-01T04:17:27+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元新人賞下読み",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "序盤は何を言いたいかがぼやけており、キャラ設定も表面化しにくい。グラットボールの熱量はあるが、展開が遅くて退屈。",
+    "good": "グラットボールの熱量",
+    "bad": "序盤の散漫さ",
+    "chapters_read": 6,
+    "created_at": "2026-12-02T16:29:34+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

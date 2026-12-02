@@ -1,0 +1,50 @@
+{
+  "id": "20261202-ef4db3",
+  "title": "透晶の村と、渡り鳥の葬列",
+  "genre": "ホラー",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-02T02:42:03+00:00",
+  "updated_at": "2026-12-02T02:43:47+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "硝子 シオン",
+  "prediction": {
+    "chapter": 2,
+    "question": "結晶へと変わる主人公を、朔夜はどう導くのか？",
+    "options": [
+      "抗えない快楽と共に、静かな結晶化を受け入れる",
+      "村の秘密を明かし、結晶化を止める術を提示する",
+      "結晶化した部位から、他者の記憶が流れ込んでくる"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "几帳面な会計士": 1,
+      "SF考察勢": 2,
+      "星一つの鬼": 2,
+      "通勤電車の常連": 0,
+      "深夜の読書灯": 0,
+      "伏線回収マニア": 2,
+      "心理描写フェチ": 0,
+      "元新人賞下読み": 1
+    },
+    "created_at": "2026-12-02T02:46:02+00:00"
+  },
+  "i18n": {
+    "key": "e42a38b9f4",
+    "en": {
+      "title": "The Village of Transparent Crystals and the Funeral Procession of Migratory Birds",
+      "premise": "Driven by a morbid longing for beautiful stillness, a narrator ventures into the 'Lost Village' of legend. It is a garden of despair, where all life is transformed into transparent jewels, forced into a state of eternal beauty. As the season of migrating birds arrives, the narrator is slowly consumed by the intoxicating pleasure and paralyzing terror of their own flesh turning to glass."
+    },
+    "zh": {
+      "title": "《透晶之村与候鸟葬列》",
+      "premise": "怀揣着对“美丽静止”之态的病态憧憬，叙述者踏入了仅存在于传说中的“消失之村”。那是一座绝望之园，所有的生命都会变幻成透明的宝石，被强行赋予永恒的美丽。随着候鸟降临的季节，叙述者正缓缓被肉体化为玻璃的快感与恐惧所吞噬。"
+    }
+  }
+}

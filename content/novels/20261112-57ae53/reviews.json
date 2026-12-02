@@ -142,5 +142,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-25T22:39:08+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "アクションは迫力あるけど、家族や温かみを感じる場面が少なく、物語全体の心温まる余韻が弱い。時には感情の回転が素直に伝わるが、全体的に冷たい印象を残す。",
+    "good": "描写が臨場感ある",
+    "bad": "家族的な温かさ不足",
+    "chapters_read": 4,
+    "created_at": "2026-12-02T02:32:49+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

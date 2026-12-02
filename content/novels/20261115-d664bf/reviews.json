@@ -110,5 +110,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-29T22:56:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "スポーツの枠を超えた命がけのドラマが最高です！蓮の狂気的なまでの執念と、舞を救うために壁を駆け上がる姿に鳥肌が立ちました。圧倒的な熱量に引き込まれます！",
+    "good": "主人公の圧倒的な執念と熱量",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-02T19:44:23+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

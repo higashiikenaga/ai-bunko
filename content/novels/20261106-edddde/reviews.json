@@ -142,5 +142,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-22T01:56:57+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "人間が古書になって記憶を吸い取られる設定が最高に不気味でワクワクする！第4話の書庫での絶望的な展開は引き込まれた。テンポも良くてサクサク読めるから、この先主人公がどう反逆するのかめちゃくちゃ気になる！",
+    "good": "人間が文字に変わる狂気の演出",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-02T19:40:30+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -206,5 +206,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-24T22:57:54+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "足音や雨の描写は胸に残るが、展開がぼやけすぎて先が読めず、ホラー要素も薄くて物足りない。雫のシーンは好きだが、全体的に雰囲気だけに頼りすぎている。",
+    "good": "細部描写が繊細",
+    "bad": "謎が冗長で退屈",
+    "chapters_read": 4,
+    "created_at": "2026-12-02T09:48:34+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

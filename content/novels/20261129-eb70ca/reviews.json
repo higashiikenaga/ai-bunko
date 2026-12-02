@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-11-30T00:52:24+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "レナの機械義手の描写や、時計が記録装置になる謎は面白いが、説明が冗長でテンポが落ちる。桜の幻覚シーンは美しいが急転がやや強引。",
+    "good": "時計の謎と桜幻覚が魅力",
+    "bad": "説明が長くテンポ低下",
+    "chapters_read": 2,
+    "created_at": "2026-12-02T20:30:49+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

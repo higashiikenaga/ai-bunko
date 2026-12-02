@@ -158,5 +158,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-01T15:41:38+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "「遺言代行者の旅って面白そうだけど、展開がゆっくりすぎて読者を引き込む力が足りない。リラの風への執着や、老人のスープシーンは印象的だけど、全体のテンポが平坦で売れ筋には不安。」",
+    "good": "リラの風への執着が魅力",
+    "bad": "展開が遅く売れにくい",
+    "chapters_read": 8,
+    "created_at": "2026-12-02T20:34:13+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

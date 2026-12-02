@@ -686,5 +686,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-01T23:05:24+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "概念は面白いが比喩が過剰で読みにくい。物語構造は重く、感情が薄い。",
+    "good": "独創的な設定",
+    "bad": "比喩が多過ぎて読みにくい",
+    "chapters_read": 10,
+    "created_at": "2026-12-02T11:01:26+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

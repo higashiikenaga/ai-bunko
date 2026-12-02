@@ -270,5 +270,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-01T23:54:30+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "灰色の街で数値を数えるS-17が、青い光を放つ少女と出会い、感情が芽生える場面が印象的。ノイズの音が心地よく、眠れそうに読めた。",
+    "good": "感情の芽生えと青い光",
+    "bad": "情報量多くて読みにくい",
+    "chapters_read": 5,
+    "created_at": "2026-12-02T04:26:58+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -430,5 +430,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-02T10:54:36+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "星図と透明指の演出は詩的に見えるが、台詞が機械的で感情が薄い。夏祭りの描写は冗長で、読者を置き去りにする。全体的にテーマは面白いが、設定説明が長すぎてテンポが崩れ、何が伝えたいのか曖昧だ。",
+    "good": "星図のビジュアルは魅力的",
+    "bad": "台詞が機械的で陳腐",
+    "chapters_read": 8,
+    "created_at": "2026-12-02T21:01:40+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

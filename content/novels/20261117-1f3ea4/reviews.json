@@ -126,5 +126,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-27T23:59:53+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "浮遊する巨大書架や霧の中でのスープの香り描写がとても映像的で、クライマックスの緊張感が最高。キャラの内面描写はやや浅く感じた。",
+    "good": "映像的描写が秀逸",
+    "bad": "エリナの成長がゆっくり",
+    "chapters_read": 9,
+    "created_at": "2026-12-02T11:40:49+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

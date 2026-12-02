@@ -36,5 +36,16 @@
       "全肯定おばあちゃん": 1
     },
     "created_at": "2026-12-02T10:51:56+00:00"
+  },
+  "i18n": {
+    "key": "0b330c50a0",
+    "en": {
+      "title": "#Bugging Us and the Night Sky Debug",
+      "premise": "I'm a bottom‑tier streamer with only three subscribers. When I stumble upon a mysterious app called “Secret Map of Urban Legends,” I start hunting down hidden digital art scattered across the city. There I meet an enigmatic genius artist who also happens to be my socially‑awkward classmate. The two of us connect only through screens, and on the night of a lunar eclipse we devise a plan to “repaint the world”—a romance that blends digital and analog worlds."
+    },
+    "zh": {
+      "title": "#即将崩溃的我们与夜空的调试",
+      "premise": "我是一名只有三名订阅者的底层主播，偶然获得了名为《都市传说的秘密地图》APP，开始在城市中寻找隐藏的数码艺术。于是，我遇到了身份不明的天才艺术家——也是极度社交障碍的同班同学。我们只能通过屏幕互相传递心意，在月食之夜策划了一场“改写世界”的计划，这是一段数字与模拟交织的恋爱故事。"
+    }
   }
 }

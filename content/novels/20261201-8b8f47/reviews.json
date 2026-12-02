@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-01T09:22:43+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "ディストピア物の定番である管理社会とそこからの離反を、紙の古書やナノマシンというガジェットで綺麗にひねっているのが好印象。エリアンとサイラスの対比も良く、これからの展開が楽しみ。",
+    "good": "定番の設定を活かした世界観",
+    "bad": "",
+    "chapters_read": 2,
+    "created_at": "2026-12-02T17:25:07+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

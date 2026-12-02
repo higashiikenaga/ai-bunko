@@ -206,5 +206,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-25T23:41:16+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 2
+    },
+    "comment": "江戸の長屋を舞台にした人間ドラマは丁寧で引き込まれるが、剣と魔法が無い点が残念。謎解きの緊張感は好きだが、展開がやや予測可能。",
+    "good": "謎解きの緊張感が魅力",
+    "bad": "剣と魔法が欠如",
+    "chapters_read": 3,
+    "created_at": "2026-12-02T17:07:21+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

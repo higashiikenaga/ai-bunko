@@ -382,5 +382,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-27T01:11:18+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "空飛ぶ小型艇と記憶を売る闇市を舞台に、カイトとナシの冒険が織り成す広大な空の旅。メモリーマーケットのミステリーと猫の可愛さが調和。",
+    "good": "空の冒険と猫の魅力",
+    "bad": "やや長い説明文",
+    "chapters_read": 8,
+    "created_at": "2026-12-02T08:23:35+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

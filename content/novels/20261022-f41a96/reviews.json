@@ -222,5 +222,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-02T02:31:44+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "秋の長屋で織り成す人間ドラマが温かく、過去の傷を修復する姿勢に心がほっこり。歴史背景は重くも、気軽に読める雰囲気が◎",
+    "good": "人間関係が温かい",
+    "bad": "説明が長くて読みづらい",
+    "chapters_read": 7,
+    "created_at": "2026-12-02T10:28:32+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -35,5 +35,17 @@
       "全肯定おばあちゃん": 2
     },
     "created_at": "2026-12-02T10:16:20+00:00"
-  }
+  },
+  "i18n": {
+    "key": "1f436cd76f",
+    "en": {
+      "title": "The Ashen Jester",
+      "premise": "A man who swears revenge against the empire that stole his partner races through a city of ash, clutching a lone letter left behind. When the moon in the sky darkens and wanes in an eclipse, a gunfight that will sever all ties erupts. We pull the trigger only to keep the promise we made with our comrades."
+    },
+    "zh": {
+      "title": "灰烬的道化师",
+      "premise": "一个誓要向夺走伙伴的帝国复仇的男子，手握留下的唯一信件，在灰烬之城奔跑。天空的月亮在黑暗的蚀时黯淡缺损，决定斩断所有因缘的枪战随即展开。我们只为守住与伙伴的约定而扣动扳机。"
+    }
+  },
+  "cover": "images/20261202-d00868/cover.webp"
 }

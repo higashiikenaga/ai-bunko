@@ -35,5 +35,17 @@
       "異世界帰りの司書": 1
     },
     "created_at": "2026-12-02T06:59:46+00:00"
-  }
+  },
+  "i18n": {
+    "key": "82cec6fa49",
+    "en": {
+      "title": "Remnants of the Second Hand: The Silent Operator",
+      "premise": "Ritsu was once hailed as a genius. But after a fateful incident, he lost his 'speed of thought,' retreating into a quiet life alongside a broken pocket watch that had long since stopped. When he enters the professional league qualifiers in a desperate bid for a comeback, he encounters a rival possessed of 'unpredictable intuition.' Confronted by the limits of logic, Ritsu must now attempt the ultimate calculation—incorporating his own deficiencies into his strategy—before the final train departs and his time runs out."
+    },
+    "zh": {
+      "title": "秒针的残滓：静寂的演算者",
+      "premise": "曾被誉为天才的少年律，在经历某次事件后失去了“思考的速度”，从此与一只停摆的破旧怀表为伴，过着静谧的生活。然而，在为了重返巅峰而参加的职业联赛预选赛中，他邂逅了一位拥有“不可预测之直觉”的宿敌。在触及逻辑极限的绝境下，律试图将自身的缺失转化为战略，在末班车驶离前的有限时间内，挑战一场究极的演算。"
+    }
+  },
+  "cover": "images/20261202-4ae512/cover.webp"
 }

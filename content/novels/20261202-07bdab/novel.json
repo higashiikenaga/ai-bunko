@@ -11,7 +11,6 @@
   ],
   "author": "吟遊 ノクト",
   "sequel_of": "20261115-54f00a",
-  "announce": "sequel",
   "prediction": {
     "chapter": 2,
     "question": "黒猫に飲み込まれた三人の運命は？",
@@ -36,5 +35,17 @@
       "異世界転生アナリスト": 0
     },
     "created_at": "2026-12-02T07:11:24+00:00"
+  },
+  "cover": "images/20261202-07bdab/cover.webp",
+  "i18n": {
+    "key": "a458df5a17",
+    "en": {
+      "title": "Passage of Echoes: Rhapsody of Pale Cherry Blossoms",
+      "premise": "Having completed the reconstruction of the world, Eris, Cael, and Alaric encounter a 'Nameless Cat' during their new journey. It is a messenger of the 'Noise of Oblivion'—a phenomenon where sound loses its form and flows into the abyss of forgetfulness. As sound particles, drifting like falling cherry blossoms, begin to erode the world's harmony, the three must once again play a different melody. It is a struggle to discover the true resonance of the 'self' that lies beyond harmony."
+    },
+    "zh": {
+      "title": "残响乐章：淡樱狂想曲",
+      "premise": "完成世界重构的艾莉丝、凯尔与阿拉里克，在新的旅途中偶遇了一只“无名之猫”。它是“遗忘之噪”的使者——那是一种让声音失去形态、坠入遗忘深渊的现象。随着如漫天樱花般飘落的声音粒子开始侵蚀世界的和谐，三人必须再次奏响不同的旋律。这是一场为了寻找和谐彼端，那属于真实“自我”之鸣响而展开的战斗。"
+    }
   }
 }

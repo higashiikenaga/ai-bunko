@@ -254,5 +254,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-02T00:30:38+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "歴史的背景と拳の痛みに重ねた罪の重圧がリアルだが、展開はやや予測しやすく、人物の感情が薄い印象。でも、桐生と凪の対峙シーンは迫力があり、読後感が濃い。",
+    "good": "深い罪意識と実話感",
+    "bad": "展開が少し陳腐",
+    "chapters_read": 7,
+    "created_at": "2026-12-02T21:47:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

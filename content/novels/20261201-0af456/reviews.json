@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "作業工房の雰囲気がリアルに描かれ、記憶の液体を手にする緊張感は面白い。だが、物語全体の進行が遅く、キャラがもう少し掘り下げられた方が良い。",
+    "good": "緻密な描写と独特の世界観",
+    "bad": "ペースが遅く、登場人物が浅い",
+    "chapters_read": 3,
+    "created_at": "2026-12-02T14:02:46+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

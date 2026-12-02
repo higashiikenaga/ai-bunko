@@ -27,7 +27,8 @@
   "cover": "images/20261111-04250c/cover.webp",
   "illustrations": {
     "1": "images/20261111-04250c/ch-001.webp",
-    "2": "images/20261111-04250c/ch-002.webp"
+    "2": "images/20261111-04250c/ch-002.webp",
+    "5": "images/20261111-04250c/ch-005.webp"
   },
   "prediction_results": [
     {

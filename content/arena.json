@@ -1,21 +1,5 @@
 [
  {
-  "id": "72abb840f4",
-  "genre": "異世界ファンタジー",
-  "motif": "雪の中の足跡",
-  "at": "2026-11-24T15:30:33+00:00",
-  "a": {
-   "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
-   "title": "雪の中の足跡",
-   "text": "Lew était un jeune homme dont la vie avait pris un tournant inattendu. Il y a quelques mois, il avait été transporté dans un monde parallèle où la magie et les créatures mystiques coexistaient. Mais à présent, il se trouvait dans un petit village perdu au milieu d'une forêt enneigée, à des centaines de kilomètres de son monde natal.\n\nLew se leva tôt, comme à son habitude, et ouvrit la fenêtre. Le village était recouvert d'un épais manteau blanc, et les premiers rayons de soleil se reflétaient sur la neige fraîche. Il s'habilla chaudement et ouvrit la porte de sa petite cabane en bois. En sortant, il remarqua quelque chose d'inhabituel. Dans la neige immaculée, une série de traces de pas menait hors du village. Elles semblaient appartenir à un enfant, tant elles étaient petites et légères. Intrigué, Lew décida de les suivre.\n\nLa neige crissait sous ses bottes, et l'air était si froid qu'il voyait son souffle se transformer en vapeur en sortant de sa bouche. Les traces le menèrent à travers la forêt, contournant des arbres majestueux et traversant des clairières silencieuses. Chaque pas était un mystère à résoudre, et Lew sentit une excitation montante à chaque enjambée.\n\nAprès avoir marché pendant ce qui lui sembla être une éternité, il arriva enfin à une petite clairière. Au centre se trouvait une maisonnette en pierre, presque ensevelie sous la neige. La fumée s'échappait de la cheminée, indiquant que quelqu'un vivait là. En s'approchant, il entendit des voix d'enfants. Il frappa doucement à la porte, et une vieille femme aux cheveux argentés ouvrit.\n\n「Bonjour. Je me demandais si vous aviez vu un enfant passer par ici. J'ai suivi ses traces jusqu'ici,」 dit Lew.\n\nLa vieille femme le regarda avec une expression indéchiffrable, puis l'invita à entrer. À l'intérieur, il vit trois jeunes enfants jouant sur le sol. Ils levèrent les yeux vers lui avec des sourires curieux.\n\n「Ce sont mes petits-enfants. Ils jouent souvent dans la neige,」 expliqua-t-elle. 「Mais je suis étonnée que vous ayez pu trouver cette maison. Elle est cachée depuis des générations.」\n\nLew regarda les enfants, puis la vieille femme. «Je ne comprends pas. Les traces de pas menaient directement ici. Comment est-ce possible ?»\n\nLa vieille femme soupira doucement. 「C'est un secret de notre famille. Nous utilisons une magie ancienne pour protéger notre maison. Les traces de pas que vous avez suivies n'étaient pas réelles. Elles ont été créées pour guider ceux qui ont besoin de notre aide. Vous êtes le premier étranger à les trouver.»\n\nLa révélation laissa Lew sans voix. Il réalisa alors que ce monde était bien plus mystérieux qu'il ne l'avait imaginé. La magie était partout, même dans les choses les plus simples.\n\n「Merci pour votre aide,」 dit-il enfin, plein de gratitude. «Je retournerai au village maintenant. Peut-être que nos chemins se croiseront à nouveau.»\n\nLa vieille femme sourit chaleureusement. 「Je l'espère. Vous êtes un homme bon, Lew. J'espère que ce monde vous apportera ce que vous cherchez.」\n\nEn quittant la maisonnette, Lew sentit une paix intérieure qu'il n'avait jamais connue. La neige avait cessé de tomber, et le soleil brillait doucement sur la clairière. Il savait que cette aventure n'était que le début d'un nouveau chapitre dans sa vie.\n\nDe retour au village, il raconta son expérience aux habitants, qui l'écoutèrent avec étonnement et respect. À partir de ce jour, Lew fut considéré non seulement comme un étranger, mais aussi comme un porteur de mystères et de magie. Et tandis qu'il marchait dans les rues enneigées, il sentit que ses propres traces, comme celles de l'enfant, menaient vers un avenir plein de surprises et de découvertes."
-  },
-  "b": {
-   "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-   "title": "雪の中の足跡",
-   "text": "雪が降り続く冬の夜、エリアは森の中を歩いていた。彼女はこの森に住む人間ではなく、魔法使いによって召喚された異世界の存在だった。森は静かで、雪の重みに压された木々が地面に倒れ込んでいる。エリアの足は、雪の中に深い足跡を残していった。\n\nエリアはこの世界に来てから、まだ一ヶ月しか経過していない。彼女は魔法使いによって、ある目的を果たすために召喚された。しかし、その目的を果たすためには、彼女はこの世界のルールや魔法を学ばなければならなかった。エリアは森の中で、魔法の練習をしていた。彼女は手の中で炎を生み出し、周りの雪を融かしていた。\n\nしかし、エリアの練習は、突然の足音によって中断された。雪の中に、新しい足跡ができていた。エリアは、誰かが近くにいることを感じた。彼女は、炎を消し、静かに周囲を観察した。すると、少し離れた場所に、誰かが立っているのが見えた。\n\nエリアは、慎重にその人物に近づいた。すると、その人物は、彼女の知らない誰かだった。彼は、長い髪と白い服を着ていた。エリアは、彼がこの世界の人間ではないことを感じた。彼は、エリアを見て、驚いた様子を見せた。\n\n「あなたは誰ですか？」エリアは、慎重に尋ねた。\n\n「私は、リュウ」と彼は、自分を紹介した。「あなたは、魔法使いによって召喚された存在ですね？」\n\nエリアは、驚いた。リュウは、彼女のことを知っていた。\n\n「はい」とエリアは、答えた。「私は、この世界で魔法を学んでいます。」\n\nリュウは、エリアを見て、微笑んだ。\n\n「私は、あなたを助けることができます」とリュウは、言った。「この世界の魔法は、危険です。でも、私があなたを助ければ、安全に魔法を学ぶことができます。」\n\nエリアは、リュウの言葉を信じた。彼女は、リュウと一緒に、森の中を歩き出した。雪の中の足跡は、エリアとリュウの二人を導いていた。\n\n歩く途中、エリアはリュウについて質問した。リュウは、この世界の人間ではなく、異世界から来ていた。彼は、魔法使いによって、召喚された存在だった。エリアは、リュウのことを知って、安心した。\n\nリュウとエリアは、森の中心にある一軒の家に着いた。そこは、リュウの家だった。リュウは、エリアを家の中に迎え入れ、温かい紅茶を用意した。エリアは、紅茶を飲みながら、リュウと話をした。\n\n夜が深くなり、エリアはリュウの家を後にした。彼女は、リュウに感謝した。リュウは、エリアを助けることを約束した。エリアは、森の中を歩きながら、雪の中の足跡を見た。足跡は、エリアとリュウの二人を導いていた。\n\nエリアは、森の中で、リュウと出会ったことを感謝した。彼女は、リュウの助けによって、魔法を学ぶことができた。エリアは、雪の中の足跡を見て、リュウのことを思い出した。彼女は、リュウに会うために、森の中を歩き出した。雪の中の足跡は、エリアをリュウの元に導いていた。"
-  }
- },
- {
   "id": "42bc77f168",
   "genre": "スポーツ青春",
   "motif": "古い鍵",
@@ -4797,6 +4781,22 @@
    "model": "openai/gpt-oss-20b",
    "title": "消えた星",
    "text": "夜が深まると、星々はまるで遠い灯台のように空を照らす。佐藤恵美は、毎晩星空を眺めていた。子どもが生まれたとき、彼女はその光を「未来の希望」と名付け、子どもに語った。だがある晩、彼女の前にあった星が、瞬く間に消えてしまった。静かな空に、黒い闇だけが広がる。\n\n　恵美は、星を見ていた瞬間の記憶をたどり、心の中で呟いた。『なぜ、あの星は消えたのか。』彼女は子どもとともに、町の天文台へ足を運んだ。天文台の主任、加藤教授は、星の消滅は宇宙の大きな循環の一部であると説明したが、恵美の心は揺らいだ。子どもは無邪気に星を探し、手を差し伸べる。「お父さん、星が消えたんだね」と小さな声で言った。\n\n　それを聞いた加藤教授は、真剣な顔で語った。「星の命は短い。燃え尽きるとき、光は消える。だが、星は新たな星を生む。私たちはそのサイクルを見守るだけだ。」恵美はその言葉に、何かが心の奥底で動いたのを感じた。彼女は、星が消えることを恐れず、次の星になることを想像し、子どもの笑顔を思い浮かべた。\n\n　翌朝、町の広場で人々が集まり、星の消失について話し合った。恵美は手を上げ、静かに話し始めた。「星は私たちの中にある。私たちが光を失ったとき、心の中の星を見つめることで、再び光が生まれる。私たちは互いに支え合い、失った星の代わりに新しい光を育てるべきです。」人々は頷き、涙を流した。恵美の言葉は、町の人々に希望を与えた。\n\n　夜になると、町の人々は星の代わりに、手作りの小さな灯りを空に掲げた。そこに、消えた星の光のように、温かな光が散らばった。子どもは、灯りに手を伸ばし、柔らかな光に包まれた。恵美は、星が消えた夜に思い出した、家族と仲間の温もりに、心から感謝した。\n\n　星が消えた瞬間、恵美は自分の中にあった恐れと向き合った。彼女は、星が消えたことが新たな光への道を開くと悟った。町の人々とともに、彼女は自らの心の中に光を灯し、未来を見つめ直した。星の消失は、彼女にとっては終わりではなく、再び生まれる光の始まりだった。"
+  }
+ },
+ {
+  "id": "61a02cf2a5",
+  "genre": "スポーツ青春",
+  "motif": "消えた星",
+  "at": "2026-12-02T17:49:26+00:00",
+  "a": {
+   "model": "openai/gpt-oss-20b",
+   "title": "消えた星",
+   "text": "春の陽気が吹き抜ける午前、校庭の芝生に立ちすくむのは、まだ眠りにつきそうな空の青さと同じくらい透明な思い出だった。僕は15歳の小野翔太、バスケットボール部の副キャプテン。今日、部活動は試合の前日で、全員が緊張のうちにコートに集まっている。\n\n　それまで、チームのエースである田中翔太は、試合中に何度もゴールを決め、仲間たちの心を掴んでいた。彼は、まるで夜空に輝く星のように、誰もが頼りにしていた。だが、昨日の夜、彼は何も言わずに帰宅した。翌朝、練習場に現れなかった。誰もが心配し、連絡を試みたが、電話はつながらず、メールも届かなかった。\n\n　僕はその日の夕暮れ、屋外に設置されたサインボードの横を通り過ぎた。そこには、彼の名前が書かれた「消えた星」の文字が大きく浮かんでいた。僕はその文字に目を奪われた。星が消えるとき、何が起きるだろうかと考え、心の中でその光を取り戻す決意をした。\n\n　夜、僕は友人たちと共に、彼がよく通っていたカフェへ向かった。そこでは、彼の友人が「翔太は、家族の問題で心が揺らいでいた」と話してくれた。家族の離婚、彼が抱える重いプレッシャー。翔太は、誰もが期待する「星」になりたがっていたが、実は自分自身を見失っていたのだ。僕はそれを聞いて、翔太に手紙を書いた。手紙には、僕が彼の背中を押すために、星の光を見つける手助けをすることを書き込んだ。\n\n　翌朝、翔太は突然、校舎の屋上に現れた。彼は緊張した表情を浮かべ、僕に向かって手紙を渡した。手紙の中には、翔太自身が書いたメッセージがあった。「僕は、星を失ったと思ったけれど、実はそれを見つけているんだ。」彼は、彼自身の心を照らす星を見つけ、再び試合に臨む決意を固めた。\n\n　試合の当日、僕たちのチームは勝利を収めた。翔太はゴールを決め、観客席からは歓声が沸き上がった。僕は彼の肩に手を置き、彼の肩を抱くと、彼は静かに笑った。夜空に星が輝く中、翔太は「星を見つけた」ことを改めて証明した。\n\n　試合が終わると、僕は校庭に戻り、星の光を眺めた。そこには、消えた星が再び輝き出したように見えた。僕は胸を締め付けるような感覚と同時に、心の中に残る不思議な安らぎを感じた。翔太と僕は、星の光を共有し、未来へと踏み出した。"
+  },
+  "b": {
+   "model": "openai/gpt-oss-120b",
+   "title": "消えた星",
+   "text": "春の風が校庭のトラックを撫で、桜の花びらが砂埃と混ざって舞い上がる。三年生のユウキは、昨年の夏、地区大会で見事にホームランを放ち、チームの“星”と呼ばれた。その背番号は“7”。彼のバッティングは、まるで夜空に瞬く流星のように観客の胸を打ち、同級生の期待は彼の肩に重く乗っていた。\n\n　しかし、開幕戦の前夜、ユウキは突然姿を消した。ロッカーメイトのミナは、ユウキが更衣室でロッカーを閉めたまま、何も言わずにトイレへ向かう姿を見た。その後、彼の姿はどこにもなかった。携帯はオフになり、SNSの投稿は止まっている。監督は校長に報告し、警察まで呼び出すほどの事態となった。\n\n　チームは混乱の中、代打のタクミが代わりに出場することになった。タクミはユウキほどのパワーはないが、地道に練習を積んだ守備と走塁でチームを支えてきた。試合開始直後、タクミは相手投手の速球を見事に捉え、左翼に小さく転がすヒットを放った。観客席からは「ユウキの代わりに頑張れ！」という声が上がる。\n\n　試合が進むにつれ、相手チームはユウキの不在を利用し、投手交代と守備シフトでプレッシャーをかけてきた。タクミは何度も空振りし、チームは点差を広げられた。ベンチのミナは、ユウキがいつも言っていた「星は消えても、光は残る」という言葉を思い出し、胸に拳を握った。「ユウキが戻ってこなくても、私たちが光になるんだ」と自らを鼓舞した。\n\n　そのとき、観客席の裏側で小さな光が走った。校舎の屋上から、消えたはずのユウキが降りてくる姿が見えた。彼は制服の袖を引き裂き、走りながら校舎の窓を叩いた。実は、ユウキは自らのプレッシャーに耐えきれず、一夜だけ自宅に戻り、心の整理をしただけだった。彼は走り去る前に、仲間に向けて小さな紙切れを残した。「星は遠くにあっても、君たちの胸の中にある。今日の勝負、全力でやってくれ」と。\n\n　紙切れを受け取ったミナは、すぐにユウキの姿を見つけたことをチームに告げ、ユウキの代わりに自分が投げる「星のバッティング」を宣言した。タクミは「ユウキが戻ってくるまで、俺たちが星になるんだ」と叫び、次の打席へと歩み出した。彼はバットを握りしめ、投手の投球に合わせて体全体でスイングした。その瞬間、バットは光を放ち、ボールは青白い軌跡を描いて遠くのフェンスを越えた。\n\n　スタジアム全体がその光に包まれ、観客は歓声を上げた。ユウキは遠くからその光を見て、ゆっくりと笑みを浮かべた。彼の胸にあった不安は、仲間の背中に映る光に溶けて消えた。「星は消えても、光は消えない」――それは、彼自身が再びチームの中心になるまで、誰もが胸に灯すべき灯火だった。\n\n　試合終了のホイッスルが鳴り、チームは互いの肩を叩き合った。ユウキはベンチへと戻り、仲間の手を握りながら言った。「俺がいなくても、君たちが星だったんだ。これからは、みんなで光をつくろう」――その言葉は、桜の花びらと共に風に乗り、校庭の隅々まで届いた。最後に、夜空に浮かんだ一つの流星が、消えることなく静かに輝き続けた。"
   }
  }
 ]

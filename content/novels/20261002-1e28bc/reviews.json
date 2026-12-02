@@ -446,5 +446,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-27T02:26:36+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "エライアス中佐の葛藤とセレスの熱い叫びが胸に響く。氷の城が放つ冷たさと光の描写が美しく、宇宙の孤独さも優しく包んでくれる。登場人物たちの絆が光のように輝き、読んでいると自分もその星々の一部になった気がする。",
+    "good": "感情が揺さぶられる",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-02T17:50:53+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

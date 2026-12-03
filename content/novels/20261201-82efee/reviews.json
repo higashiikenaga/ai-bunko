@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-02T23:17:18+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ホラー夜更かし勢",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "設定は王道だけど、ホラー好きとしては不気味さが足りないかな。描写は丁寧で情景は浮かぶけど、復讐劇としての熱量が高すぎて、私が求めている「じわじわ来る怖さ」とは方向性が違う気がする。もう少し、得体の知れない不穏な空気感が欲しかった。",
+    "good": "端正な情景描写",
+    "bad": "不気味な演出の欠如",
+    "chapters_read": 2,
+    "created_at": "2026-12-03T05:40:26+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -814,5 +814,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-26T17:49:28+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "定番の贖罪ロマンスで感情は揺れ動くが、物語構成はやや平凡。登場人物の葛藤は描ききれていない。",
+    "good": "感情の揺れがリアル",
+    "bad": "文章がやや重く、テンポが遅い",
+    "chapters_read": 8,
+    "created_at": "2026-12-03T20:21:35+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

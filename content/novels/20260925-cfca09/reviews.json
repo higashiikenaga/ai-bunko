@@ -766,5 +766,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-02T20:35:25+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "比喩がどれも陳腐。脳内で火花が散るとか日記を迷宮に例えるとか、手垢のついた表現ばかりで冷める。咲夜の台詞も状況説明に終始していて、演出の過剰さが目立つ。文体へのこだわりがなさすぎて、物語に没入できない。",
+    "good": "雨の日の舞台設定",
+    "bad": "紋切り型の比喩と説明台詞",
+    "chapters_read": 7,
+    "created_at": "2026-12-03T20:33:21+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

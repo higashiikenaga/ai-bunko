@@ -62,5 +62,21 @@
     "chapters_read": 2,
     "created_at": "2026-11-29T08:14:27+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "星一つの鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "喫茶店での嘘ができない設定は面白いが、展開が平坦で台詞がくどく、キャラの掘り下げも浅い。読後に残る余韻がほとんどない。結末への期待感も薄く、次回以降の展開が見えにくい。",
+    "good": "呪い設定が斬新",
+    "bad": "台詞が冗長で退屈",
+    "chapters_read": 3,
+    "created_at": "2026-12-03T09:38:53+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

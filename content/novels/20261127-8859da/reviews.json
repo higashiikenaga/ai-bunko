@@ -46,5 +46,21 @@
     "chapters_read": 1,
     "created_at": "2026-11-30T03:39:12+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "都市の歪みや記憶の澱というモチーフは悪くないが、怪異そのものの怖さが全くない。理屈っぽくてお洒落な雰囲気に酔っているだけで、定番のファンタジー劇を見せられている気分。ホラーを期待すると肩透かしを食う。",
+    "good": "情景描写の雰囲気だけは良い",
+    "bad": "怖さが皆無で退屈",
+    "chapters_read": 4,
+    "created_at": "2026-12-03T03:55:12+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

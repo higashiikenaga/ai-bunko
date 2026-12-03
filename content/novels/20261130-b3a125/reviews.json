@@ -14,5 +14,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-02T19:07:38+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "静かに揺れる心理描写が魅力的で、クラリスの真実が舞踏会を緊張させる。だが、語り口が時に重く、リズムが遅く感じる。",
+    "good": "心理描写と対話が秀",
+    "bad": "語り口が重い",
+    "chapters_read": 4,
+    "created_at": "2026-12-03T10:48:25+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

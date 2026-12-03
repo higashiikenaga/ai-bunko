@@ -53,5 +53,16 @@
     },
     "created_at": "2026-12-03T18:39:15+00:00"
   },
-  "cover": "images/20261203-be5b2c/cover.webp"
+  "cover": "images/20261203-be5b2c/cover.webp",
+  "i18n": {
+    "key": "e992808ef8",
+    "en": {
+      "title": "The Imperial Capital of Return and the Steel Elegy",
+      "premise": "Humanity, granted a fresh start through the blessing of oblivion, had begun to crave absolute power once more in the wake of a steam-driven industrial revolution. A fierce power struggle erupts between emerging factions who exploit 'Fragments of Concepts'—memories of the old world washing ashore—and conservatives who brand such relics as taboo. As history, once frozen, stirs again with the key of a broken pocket watch, the lonely struggle of Elian, the guardian of the seabed, intertwines with the cruel choices of a new world."
+    },
+    "zh": {
+      "title": "回归的帝都与钢铁挽歌",
+      "premise": "在“遗忘”的恩惠下从白纸开始的人类，在经历了蒸汽机带来的工业化后，再次开始渴求强大的权力。将漂流至海岸的“概念碎片（旧世界的记忆）”作为资源利用的新兴势力，与将其视为禁忌并试图排除的保守派之间，权力斗争日益激化。当本应停止的历史在名为“破碎怀表”的钥匙引导下再次运转之时，成为海底守护者的艾利安的孤独战斗，与新世界的残酷抉择交织在一起。"
+    }
+  }
 }

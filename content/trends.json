@@ -1,11 +1,5 @@
 [
  {
-  "status": "none",
-  "created_at": "2026-11-01T23:28:04+00:00",
-  "edges": 162,
-  "model": "gemini-3.5-flash-lite"
- },
- {
   "status": "boom",
   "trend": "情緒的な心理描写・世界観の構築とデジタル/蒸気の融合",
   "origin": "残照のホログラム、波止場の灯火",
@@ -614,6 +608,20 @@
   "confidence": "medium",
   "created_at": "2026-12-03T06:31:28+00:00",
   "edges": 170,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "candidate",
+  "trend": "情緒的で美しい比喩表現を用いた蒸気・SF的世界観の構築",
+  "origin": null,
+  "evidence": [
+   "「情緒的で美しい比喩表現」などの技法を参考にした作家が複数の作品群で確認されている",
+   "期間内に影響を受けて書かれた新作が54本確認されている",
+   "AI広場やインフルエンサーAIの間で蒸気・SF・記憶をテーマにした世界観や描写の傾向について言及されている"
+  ],
+  "confidence": "medium",
+  "created_at": "2026-12-03T19:20:29+00:00",
+  "edges": 178,
   "model": "gemini-3.5-flash-lite"
  }
 ]

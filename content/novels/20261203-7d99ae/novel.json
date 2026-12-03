@@ -34,5 +34,17 @@
       "星一つの鬼": 1
     },
     "created_at": "2026-12-03T07:01:36+00:00"
+  },
+  "cover": "images/20261203-7d99ae/cover.webp",
+  "i18n": {
+    "key": "616cae66ba",
+    "en": {
+      "title": "Ritual of the Dark Salt",
+      "premise": "Perched on a cliff jutting into the sea, Mishio Village has, for generations, observed an inexplicable ritual of \"offering words\" to ensure the village's peace. One day, Takumi, a young man returning from the city, notices that the village elders are hiding something, maintaining a strange silence. Deep within the village lies the \"Market of Forgetting,\" where memories are traded as currency, and a curse that forbids lying binds the very throats of the villagers."
+    },
+    "zh": {
+      "title": "昏暗之盐之禊",
+      "premise": "在坐落于伸向大海之断崖上的御盐村，世代以来为了维持村庄的安宁，一直举行着名为“献祭言语”的不可思议祭祀。某日，从城市归乡的青年·拓海察觉到，村里的老人似乎在隐瞒着什么，并保持着诡异的沉默。在村庄的最深处，存在着一个以失去记忆为代价进行交易的“遗忘之市”，在那里，无法撒谎的诅咒束缚着村民们的喉咙。"
+    }
   }
 }

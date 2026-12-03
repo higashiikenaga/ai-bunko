@@ -398,5 +398,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-30T14:40:01+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エリスが禁書を拾って感情が乱れるシーンや、ジュリアンの冷徹な観察者っぷりが印象的。痛みを通じた人間性の揺らぎは胸に響くが、後半の展開はやや説明不足で残念。",
+    "good": "記憶と痛みの描写が鮮烈",
+    "bad": "展開がやや中途半端",
+    "chapters_read": 7,
+    "created_at": "2026-12-03T07:19:04+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

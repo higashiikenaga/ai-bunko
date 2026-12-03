@@ -254,5 +254,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-02T22:33:26+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "静謐で美しい情景描写の中に、胸を締め付けるような残酷な優しさが広がっていて本当に好みです。第4話の未来投影のシーン、兄の願いの重さと妹の絶望的な拒絶の対比が切なくて引き込まれました。",
+    "good": "圧倒的な情景描写と切ない空気感",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-03T07:44:08+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

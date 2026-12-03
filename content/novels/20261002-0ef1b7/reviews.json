@@ -638,5 +638,21 @@
     "chapters_read": 11,
     "created_at": "2026-12-01T19:45:33+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "祖父と孫娘の不器用な距離感が温かく描かれ、湯気とスープのシーンが特に心に残ります。蒸気技術と日常が交差する設定も新鮮で、読んでいてほっこりしました。",
+    "good": "温かな家族描写が心地良い",
+    "bad": "蒸気設定がやや説明過多",
+    "chapters_read": 9,
+    "created_at": "2026-12-03T09:03:13+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

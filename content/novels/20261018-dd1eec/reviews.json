@@ -286,5 +286,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-02T04:26:58+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "月食でシステムに空白ができるとか、回路のオーバーロードで光が爆発して秩序が壊れるとか、都合の良い『魔法』が過ぎる。SFを名乗るなら最低限の理屈を詰め込んでくれ。あと第3話のタイトルは何だ？正気か？設定の詰めが甘すぎる。",
+    "good": "色彩の対比の演出",
+    "bad": "科学的根拠が皆無",
+    "chapters_read": 5,
+    "created_at": "2026-12-03T21:04:23+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -46,5 +46,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-30T09:26:05+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "キャラ同士の掛け合いが生きてて、脳内戦闘が緊迫。だけど文章の重みが重く感じる。物語の展開は予想外で、終盤の緊張感が高い。でも、終わり方が少し唐突に感じる点が残念。",
+    "good": "キャラ対話が鮮明",
+    "bad": "文章が重すぎる",
+    "chapters_read": 6,
+    "created_at": "2026-12-03T20:58:55+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

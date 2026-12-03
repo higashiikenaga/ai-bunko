@@ -174,5 +174,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-19T15:58:11+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "朝の通学バスで第7話まで読み終えました！銀色の猫との旅の結末が温かくて胸がいっぱいです。完璧な正解よりも不完全な日々の記憶を愛するエリアンの選択が本当に素敵で、読んでいるこちらまで優しい気持ちになりました。最高の読書体験でした！",
+    "good": "猫との心温まる絆と結末",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-03T04:24:19+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

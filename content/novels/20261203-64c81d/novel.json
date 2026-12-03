@@ -35,5 +35,16 @@
     },
     "created_at": "2026-12-03T02:58:19+00:00"
   },
-  "cover": "images/20261203-64c81d/cover.webp"
+  "cover": "images/20261203-64c81d/cover.webp",
+  "i18n": {
+    "key": "514c4c5152",
+    "en": {
+      "title": "The Silver Mirror Image and the Market of Spun Oblivion",
+      "premise": "An era where supreme memories are traded through silver mirrors. The fates of three individuals—a fallen duchess, a mysterious merchant who sells memories, and a knight pursuing the truth—intersect amidst the empire's grand festival. Behind the glamorous masquerade ball, people chip away at their own souls to purchase beautiful oblivion. Caught between the false selves reflected in the mirrors and the lost truth, they are swallowed into a vortex of love and conspiracy."
+    },
+    "zh": {
+      "title": "银华的镜像与编织遗忘的市场",
+      "premise": "这是一个至高记忆通过银镜进行交易的时代。没落的公爵千金、贩卖记忆的神秘商人、以及追寻真相的骑士，这三个人的命运在帝国的庆典中交织。在华丽舞会的背地里，人们削减着自己的灵魂，争相求购那美丽的遗忘。在镜中虚假的自我与失落的真实之间，他们被卷入爱与阴谋的漩涡之中。"
+    }
+  }
 }

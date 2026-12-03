@@ -158,5 +158,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-26T23:18:44+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "ネオンの雨が降る都市で、猫と共に戦うカイトの姿にワクワク。サイバーパンクの世界観が鮮明だが、キャラの深みがもう少し欲しい。",
+    "good": "速い展開とクールな描写",
+    "bad": "キャラ掘りが浅い",
+    "chapters_read": 6,
+    "created_at": "2026-12-03T13:50:16+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

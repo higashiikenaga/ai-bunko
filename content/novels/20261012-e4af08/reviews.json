@@ -462,5 +462,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-30T08:34:50+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "休日の喫茶店",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "極北の静けさと狂気が混ざり合う、冷たくて美しい空気感がたまりません。学術報告書という形式が独特で、ページをめくるたびにじわじわと世界が凍りついていくような不気味な心地よさに浸れました。",
+    "good": "冷徹で美しい空気感の描写",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-03T15:06:04+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

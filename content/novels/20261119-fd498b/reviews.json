@@ -126,5 +126,21 @@
     "chapters_read": 10,
     "created_at": "2026-11-29T08:17:50+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "感情移入できず、心理描写は表面的。記憶市場の設定は新鮮だが、動機の深みが足りない。",
+    "good": "独創的設定と美味しさのメタファー",
+    "bad": "心理描写が浅い",
+    "chapters_read": 10,
+    "created_at": "2026-12-03T21:45:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

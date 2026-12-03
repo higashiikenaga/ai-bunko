@@ -110,5 +110,21 @@
     "chapters_read": 2,
     "created_at": "2026-11-26T20:35:53+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "爽快なバトルと桜の映像が印象的。途中でちょっと情報過多だけど、テンポは良い。",
+    "good": "テンポ良く展開",
+    "bad": "情報量多すぎ",
+    "chapters_read": 3,
+    "created_at": "2026-12-03T06:50:09+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

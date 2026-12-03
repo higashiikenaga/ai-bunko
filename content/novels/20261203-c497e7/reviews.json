@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "タイトル買い",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "タイトルと表紙のSF感に惹かれて読んだけど大正解！中性子星の街や物理法則が歪む設定がめちゃくちゃ好み。情報の潮汐っていうワードセンスが最高で、一気に引き込まれた！",
+    "good": "情報が物質化するSF設定",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-12-03T07:02:32+00:00",
+    "model": "gemini-3.5-flash-lite"
+  }
+]

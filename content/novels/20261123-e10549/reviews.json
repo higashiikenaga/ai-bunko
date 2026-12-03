@@ -110,5 +110,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-02T01:41:03+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "紋切り型の記号的なセリフと陳腐な比喩のオンパレードで読んでいて胃もたれしました。「胃袋がスタンディングオベーション」などの説明的な表現がとにかく寒い。文章の解像度を上げてほしいです。",
+    "good": "特になし",
+    "bad": "陳腐な比喩と記号的な会話",
+    "chapters_read": 6,
+    "created_at": "2026-12-03T17:35:47+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

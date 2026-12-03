@@ -190,5 +190,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-03T06:23:01+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "海底サーバーとミナの声が織り成す心理戦、静かな緊張感が印象的。でも場面転換が速く、余韻が薄い気もした。",
+    "good": "心理描写が細かい",
+    "bad": "展開が急ぎすぎ",
+    "chapters_read": 9,
+    "created_at": "2026-12-03T10:25:17+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

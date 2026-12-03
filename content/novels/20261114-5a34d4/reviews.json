@@ -110,5 +110,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-30T10:15:36+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "設定は綺麗だけど、第1話の独白が長すぎてテンポが悪い。世界観説明に文字数を割きすぎて、肝心のカイとの出会いまでが遠いんだよね。ただ、第4話の共鳴から脱出の流れは引きがあって、続きが気になる構成にはなってる。もっとサクサク進んでほしい。",
+    "good": "引きの強い展開",
+    "bad": "説明過多な序盤",
+    "chapters_read": 4,
+    "created_at": "2026-12-03T11:49:40+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

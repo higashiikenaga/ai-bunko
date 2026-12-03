@@ -190,5 +190,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-01T16:06:20+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定や雰囲気が中二病っぽくて、読んでいてちょっと恥ずかしくなる。会話も芝居がかっていて登場人物に感情移入できませんでした。星図や鏡のギミックは面白い素材なのに、演出が過剰で薄っぺらく感じてしまうのが残念。",
+    "good": "世界観のビジュアル的な発想",
+    "bad": "台詞回しや演出が少々大げさ",
+    "chapters_read": 6,
+    "created_at": "2026-12-03T11:29:02+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

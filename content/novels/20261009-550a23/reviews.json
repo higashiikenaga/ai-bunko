@@ -446,5 +446,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-02T12:26:27+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "時計と剣の演出は映像的に華やかで惹きつけられるが、恋愛描写がステレオで新鮮味に欠ける。第6話の銀色の剣シーンは迫力あるものの、感情の高ぶりがやや過剰で説得力が薄い。",
+    "good": "銀色の剣シーンが映像的に魅力的",
+    "bad": "恋愛がやや陳腐で新鮮さ不足",
+    "chapters_read": 6,
+    "created_at": "2026-12-03T11:19:56+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -238,5 +238,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-28T08:22:47+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "静止した街と鏡の祭壇が印象的だが、ヒロインの成長よりも恐怖描写が強く、青春要素が薄い。キャラクターの変化は面白いが、全体的に感情移入しづらい。",
+    "good": "独創的構図",
+    "bad": "情緒不安定",
+    "chapters_read": 6,
+    "created_at": "2026-12-03T22:46:19+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

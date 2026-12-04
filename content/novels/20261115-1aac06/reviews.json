@@ -62,5 +62,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-27T07:43:04+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "ゼノスとの死闘は迫力があるけど、カイルの内面が薄くて感情移入しにくい。記憶を代償にする設定は面白いが、描写がややごちゃつく。",
+    "good": "記憶代償の設定が斬新",
+    "bad": "心理描写が足りない",
+    "chapters_read": 3,
+    "created_at": "2026-12-04T11:16:08+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

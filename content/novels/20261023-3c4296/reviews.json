@@ -398,5 +398,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-04T08:52:23+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "月食の光で海面に光の道ができる描写、物理的に無理がある。風が時計塔を通り抜けて大合奏する仕組みも、建築構造や音響の知識が欠けている素人のファンタジーだ。ロマンチックに描こうとしてご都合主義が目立つ。",
+    "good": "情景描写の勢い",
+    "bad": "音響や自然現象の物理的リアリティ不足",
+    "chapters_read": 6,
+    "created_at": "2026-12-04T18:23:40+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

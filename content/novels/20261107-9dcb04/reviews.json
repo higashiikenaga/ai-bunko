@@ -238,5 +238,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-03T04:32:47+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "非定常座標の奇妙な扉が現実を揺さぶる設定は斬新。エリアスとライラの葛藤は緊張感を保ちつつ、情報量が多くて少し消化に時間がかかる。",
+    "good": "深層構造の緻密さ",
+    "bad": "情報過多で読みづらい",
+    "chapters_read": 4,
+    "created_at": "2026-12-04T17:58:01+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

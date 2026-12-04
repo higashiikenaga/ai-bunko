@@ -750,5 +750,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-03T06:20:54+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "毒舌書評ブロガー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "文章力はあり雰囲気は抜群なのに、中盤の展開がテンプレ的で既視感がすごい。舞踏会のシーンも緊張感があるんだかないんだか中途半端。せっかくの設定を活かしきれていないもどかしさがある。",
+    "good": "情景描写が美しく退廃的な世界観",
+    "bad": "展開がありきたりで先の読めなさがない",
+    "chapters_read": 9,
+    "created_at": "2026-12-04T22:43:16+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

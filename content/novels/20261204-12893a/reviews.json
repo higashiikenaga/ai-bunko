@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "全話精読の批評家",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "氷の城での緊張感はあるが、人物設定は浅く、展開は陳腐。装飾的語りが重い。",
+    "good": "氷の城設定",
+    "bad": "人物描写不足",
+    "chapters_read": 1,
+    "created_at": "2026-12-04T22:23:20+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

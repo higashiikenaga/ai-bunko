@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-11-29T08:27:25+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "タイトルと表紙の雰囲気に惹かれ読んだが、図書館での導入や手帳の謎が丁寧に描かれていて胸が高鳴る。一方、湊くんの描写がやや平凡で感情移入が止まる。",
+    "good": "導入と謎が魅力的",
+    "bad": "湊くんの描写が薄い",
+    "chapters_read": 2,
+    "created_at": "2026-12-04T01:57:14+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

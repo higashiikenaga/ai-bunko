@@ -206,5 +206,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-29T16:06:22+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "都市と鏡が絡む不思議さは魅力的。緑のオアシスが映る反転世界で、主人公の心の揺らぎがリアルに伝わる。軽く読めるが、深いテーマが残る。",
+    "good": "鏡の破片が散るビジョンと都市の緑の対比",
+    "bad": "説明が長くてやや重い",
+    "chapters_read": 6,
+    "created_at": "2026-12-04T12:54:50+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

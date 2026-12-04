@@ -36,5 +36,17 @@
       "異世界帰りの司書": 0
     },
     "created_at": "2026-12-04T02:10:54+00:00"
+  },
+  "cover": "images/20261204-cdcbf4/cover.webp",
+  "i18n": {
+    "key": "d7950df4e4",
+    "en": {
+      "title": "The Map of Memories and the Nameless Constellations",
+      "premise": "In an era where 'pleasant emotions' are traded as data, allowing people to virtually experience the lives of others, an emotion tuner encounters twin brothers born with a shared consciousness. Having synchronized so deeply that they have lost their memories as distinct individuals, they begin to piece together fragmented sensory logs to chart their own unique map of memories. A poignant tale of striving to reclaim one's imperfect self in an excessively convenient world."
+    },
+    "zh": {
+      "title": "记忆之图与无名星座",
+      "premise": "在这个人们可以买卖“愉悦情感”数据、并能虚拟体验他人人生的时代，身为“情感调律师”的主角遇见了一对拥有共享意识的双胞胎青年。由于同步过度，他们失去了作为“个体”存在的记忆。于是，他们开始将碎片化的感官日志重新拼凑，试图绘制出只属于两人的记忆星图。这是一个在过度便利的世界中，努力找回不完美的自我的感人故事。"
+    }
   }
 }

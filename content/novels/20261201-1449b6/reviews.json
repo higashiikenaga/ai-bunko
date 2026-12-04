@@ -14,5 +14,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-03T12:22:42+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "民俗ホラーかと思いきや、5話の「世界のシステム書き換え」という概念に惹かれました。影を集積させて巨大な意志を顕現させる設定は考察しがいがありそう。志乃が言っていた「秘密」が、星の摂理というシステムにどう干渉するのか、そのロジックが気になります。",
+    "good": "世界の再定義というSF的視点",
+    "bad": "設定の根拠がオカルト寄りな点",
+    "chapters_read": 5,
+    "created_at": "2026-12-04T03:01:31+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

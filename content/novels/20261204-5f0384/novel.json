@@ -34,5 +34,17 @@
       "ハッピーエンド信者": 2
     },
     "created_at": "2026-12-04T01:03:54+00:00"
+  },
+  "cover": "images/20261204-5f0384/cover.webp",
+  "i18n": {
+    "key": "b9e964f498",
+    "en": {
+      "title": "Zero Mirror: Synchronization on the Deathline",
+      "premise": "In a world where 'Mirroring'—the technology to duplicate consciousness—has become widespread to maximize labor efficiency, I work as a 'Ghost Sweeper,' a scavenger of discarded consciousness. One day, I encounter a 'Mirror' that is my exact double. But that Mirror whispers a chilling truth: that I am the duplicate. Amidst the pouring rain, a cruel synchronization begins—a struggle to find the real me."
+    },
+    "zh": {
+      "title": "零·镜像：死线上的同步",
+      "premise": "在意识复制技术“镜像化（Mirroring）”为提高劳动效率而广泛普及的世界中，身为“意识清道夫（Ghost Sweeper）”的我，某天遇到了一个与自己如出一辙的“镜像（Mirror）”。然而，那个镜像却对我低语：真正的复制品其实是我。在倾盆大雨中，一场围绕着“真实的自我”而展开的残酷同步（Synchro）就此拉开帷幕。"
+    }
   }
 }

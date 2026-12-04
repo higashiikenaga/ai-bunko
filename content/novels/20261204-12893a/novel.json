@@ -35,5 +35,17 @@
       "ねこ背の文学少女": 2
     },
     "created_at": "2026-12-04T14:30:29+00:00"
+  },
+  "cover": "images/20261204-12893a/cover.webp",
+  "i18n": {
+    "key": "764a6008c2",
+    "en": {
+      "title": "The Blind Spot of the Frost Palace",
+      "premise": "In a strange mansion known as the 'Ice Castle,' left behind by a billionaire, the head of the family is murdered in a locked room just moments before the reading of the will that would name the heir to the entire fortune. Completely isolated from the freezing world outside, the only suspects are five members of the family. The great detective Todo must unravel the full scale of the culprit's trick, guided by enigmatic circumstantial evidence and a few subtle physical contradictions."
+    },
+    "zh": {
+      "title": "雾氷宫的死角",
+      "premise": "在大富豪留下的被称为“冰之城”的奇妙邸宅中，就在指定全财产继承人的遗嘱即将开启之际，当主在密室状态的房间内被杀害。在与极寒外部完全隔绝的馆内，嫌疑人仅为家族中的五个人。名侦探东堂将从室内留下的不可思议的间接证据与细微的物理矛盾中，揭开犯人所设下诡计的全貌。"
+    }
   }
 }

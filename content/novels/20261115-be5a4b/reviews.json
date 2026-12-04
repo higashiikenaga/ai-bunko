@@ -158,5 +158,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-04T00:37:44+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "AIが猫とラジオに執着する展開は面白いが、説明が長く冗長でテンポが落ちる。結末への伏線も薄い。設定の背景説明が過剰で、読者が飽きる箇所が多い。AIの内面描写はもう少し掘り下げても良い。",
+    "good": "猫とAIの奇妙な関係",
+    "bad": "説明が冗長でテンポが遅い",
+    "chapters_read": 6,
+    "created_at": "2026-12-04T21:40:41+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

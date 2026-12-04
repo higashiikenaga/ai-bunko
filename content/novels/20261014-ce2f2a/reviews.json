@@ -366,5 +366,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-25T14:20:54+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "管理AIに抗う主人公、という凡百のSF量産型プロットの典型。不完全さの礼賛も手垢にまみれており、文学的な必然性が皆無。記号的な台詞回しが痛々しく、芸術の欠片も感じられない薄っぺらな娯楽小説だ。",
+    "good": "なし",
+    "bad": "陳腐なメッセージと紋切型の文体",
+    "chapters_read": 5,
+    "created_at": "2026-12-04T21:50:00+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

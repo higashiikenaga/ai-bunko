@@ -318,5 +318,21 @@
     "chapters_read": 11,
     "created_at": "2026-12-02T01:13:43+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "SFの世界観が膨大で想像力が刺激されるが、情報過多で読みにくい。キャラクターは魅力的だが深みが足りないと感じる。読者を引き込む独創的な設定が魅力で、終盤の展開に期待が持てる。",
+    "good": "想像力豊か",
+    "bad": "物語が重い",
+    "chapters_read": 11,
+    "created_at": "2026-12-04T15:34:21+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

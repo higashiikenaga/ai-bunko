@@ -542,5 +542,21 @@
     "chapters_read": 10,
     "created_at": "2026-11-29T17:40:53+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 3
+    },
+    "comment": "世界観のアイデアは面白いが、感情のやり取りがどれも紋切り型で説明的すぎる。「精緻に設計された地獄」なんて陳腐な比喩をそのまま書かれると冷める。もっと行間で語ってほしい。",
+    "good": "記憶の代償という設定の着眼点",
+    "bad": "陳腐な比喩と説明的な台詞や地の文",
+    "chapters_read": 8,
+    "created_at": "2026-12-04T15:38:59+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

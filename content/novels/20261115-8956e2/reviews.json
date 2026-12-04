@@ -78,5 +78,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-01T05:54:35+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "雰囲気が濃くて緊張感が続くけど、日常の温かさが欠けている。鏡と逆時間の設定は面白いが、重いテーマが多い。",
+    "good": "独創的な設定と描写",
+    "bad": "暗すぎて心に負担",
+    "chapters_read": 5,
+    "created_at": "2026-12-04T16:53:36+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

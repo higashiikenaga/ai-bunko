@@ -574,5 +574,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-24T10:23:01+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "無機質な鉄と生い茂る森が混ざり合う不気味で美しい世界観に引き込まれた。第5話で掌の赤錆が主人公の血肉に同化していく描写や、見知らぬ筆跡の文字が現れるシーンのゾクゾク感がたまらない。新作でこのクオリティはすごい、続きが気になる！",
+    "good": "無機物と有機物が融合する独特の恐怖と美しさ",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-04T17:12:03+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

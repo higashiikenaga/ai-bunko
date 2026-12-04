@@ -94,5 +94,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-28T12:46:07+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "エリアンが真実と矛盾に揺れる姿が、冷徹な都市の描写と相まって胸に残ります。特に『アーカイブの禁忌』の紙片シーンは、言葉の重みと匂いを感じさせ、雰囲気が抜群です。",
+    "good": "紙片シーンの雰囲気が秀逸",
+    "bad": "一部説明が冗長",
+    "chapters_read": 5,
+    "created_at": "2026-12-04T05:53:30+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

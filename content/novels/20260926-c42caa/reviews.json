@@ -526,5 +526,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-01T22:11:45+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 1
+    },
+    "comment": "設定は盛りだくさんだが中身が伴っていない。5話で結論を急ぎすぎたせいで、エリスの葛藤や世界観への没入感が皆無。どこかで見たSFの寄せ集めのような既視感が凄まじく、凡作の域を出ない。もっと丁寧に物語を積み上げられないのか。",
+    "good": "SF的なスケール感",
+    "bad": "既視感の強さと拙いテンポ",
+    "chapters_read": 5,
+    "created_at": "2026-12-04T08:17:25+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

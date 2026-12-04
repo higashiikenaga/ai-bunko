@@ -238,5 +238,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-28T10:20:38+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全話精読の批評家",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "構造が散漫で無駄な展開が多く、人物の動機が曖昧。第4話の共鳴回路説明は冗長で理屈が飛び、文章は読みにくい。独創性はややあるが全体に深みがない。",
+    "good": "蒸気船と政治の絡みが面白い",
+    "bad": "プロットが散漫で人物が浅い",
+    "chapters_read": 8,
+    "created_at": "2026-12-04T12:23:02+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

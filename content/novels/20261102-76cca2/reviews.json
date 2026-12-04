@@ -254,5 +254,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-04T08:37:59+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "雨降り茶屋と灯台の物語は、江戸の雰囲気と人間ドラマを合わせてくれるが、設定がやや唐突で繰り返しが多い。人物の感情移入はしやすいが、結末の伏線が薄く感じた。全体としては温かい雰囲気が漂うが、物語のテンポにやや不安定さがある。",
+    "good": "江戸雰囲気と人間ドラマが調和",
+    "bad": "設定が唐突で繰り返しが多い",
+    "chapters_read": 8,
+    "created_at": "2026-12-04T12:24:07+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

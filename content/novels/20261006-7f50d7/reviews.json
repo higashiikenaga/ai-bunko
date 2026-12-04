@@ -574,5 +574,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-27T03:09:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "ホーキング放射やエントロピーの逆転といったハードSFのネタがたまらん！永遠の檻と化したオメガ・ポイントをどう打破するのか、物理法則と意志を絡めた考察が最高に燃える展開だった。",
+    "good": "科学的アイデアと考察の面白さ",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-04T12:27:44+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

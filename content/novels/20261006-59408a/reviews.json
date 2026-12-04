@@ -574,5 +574,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-28T11:37:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ホラー夜更かし勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "モデルの機械音と灯台の雰囲気が静かな緊張を呼び、手紙の断片が少しずつ恐怖を増す。だが、怖さが薄く、じわじわしっかりとした不気味さは弱い。",
+    "good": "緻密な仕掛けと雰囲気",
+    "bad": "怖さが薄い",
+    "chapters_read": 7,
+    "created_at": "2026-12-04T19:06:57+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

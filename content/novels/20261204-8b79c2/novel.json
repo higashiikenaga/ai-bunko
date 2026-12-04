@@ -36,5 +36,17 @@
       "深夜の読書灯": 0
     },
     "created_at": "2026-12-04T09:27:38+00:00"
-  }
+  },
+  "i18n": {
+    "key": "89958ad1c3",
+    "en": {
+      "title": "Steel Soul, Dual Polar Judgment",
+      "premise": "In the shadows of Edo, an age flooded with discarded \"karakuri dolls\" that possess will. A lone ronin stumbles upon a bundle of lost memories—a pair of twin dolls bearing artificial souls. Yet these dolls were forged with a forbidden technique that touches the divine realm. After a deadly clash with a pursuing sorcerer cult, the ronin must confront the \"definition of life\" that the dolls hold."
+    },
+    "zh": {
+      "title": "鋼之魂、雙極的審判",
+      "premise": "在江戶的陰影中，意志的「karakuri人偶」廢棄體泛濫成潮。一名浪人拾得一塊失去主人的記憶碎片——擁有人工靈魂的雙胞胎karakuri人偶。然而，這些人偶是用觸及神域的禁忌術式製造的。與追捕的咒術師集團激烈交戰後，浪人將不得不面對人偶們所承載的「生命定義」."
+    }
+  },
+  "cover": "images/20261204-8b79c2/cover.webp"
 }

@@ -254,5 +254,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-03T19:26:26+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "蓮と志乃の不気味ながらも密接な関係性が最高！主人公が絶望的な状況で機械と同化していく狂気と、人間関係の歪みが絡み合う掛け合いがたまりませんでした。二人の行く末が気になります。",
+    "good": "蓮と志乃の歪んだ関係性と掛け合い",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-04T16:27:48+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -190,5 +190,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-30T01:42:35+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "砂漠の過酷な移動や施設の設定がいかにもご都合主義。あんな環境で装甲車や精巧な天球儀が維持できるリアリティがないし、途中からオカルトみたいな展開になって冷めた。もっと物理的なディテールを調べてほしい。",
+    "good": "雰囲気のある冒頭の描写",
+    "bad": "砂漠や観測所の描写のリアリティ不足",
+    "chapters_read": 6,
+    "created_at": "2026-12-04T16:29:22+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

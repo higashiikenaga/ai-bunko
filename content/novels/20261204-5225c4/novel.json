@@ -35,5 +35,16 @@
     },
     "created_at": "2026-12-04T15:33:16+00:00"
   },
-  "cover": "images/20261204-5225c4/cover.webp"
+  "cover": "images/20261204-5225c4/cover.webp",
+  "i18n": {
+    "key": "00df8ed3af",
+    "en": {
+      "title": "The Lapis Lazuli Night Sky and the Promise to Weave the Stars",
+      "premise": "Luna works in a mysterious secondhand bookstore that turns the memories of stars into books, possessing the power to weave fragments of the night sky into magic. One day, a boy named Kai visits the shop, having lost his emotions and claiming that he \"can no longer see stars in the night sky.\" To restore Kai's lost heart, the two embark on a journey to find the \"forgotten constellations\" that have fallen from the heavens. A tale of the night, where the twinkling of stars and a budding romance intertwine."
+    },
+    "zh": {
+      "title": "瑠璃色的夜空与编织星辰的约定",
+      "premise": "在一家将星辰记忆化作书籍售卖的神奇旧书店里，少女露娜拥有一种通过编织夜空碎片来书写魔法的力量。某天，一名自称“再也无法在夜空中看见星星”且失去了情感的少年凯来到了店里。为了找回凯失去的心，两人踏上了寻找从天际坠落的“被遗忘的星座”之旅。这是一个星光闪烁与淡淡爱意交织的夜晚物语。"
+    }
+  }
 }

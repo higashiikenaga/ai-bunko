@@ -238,5 +238,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-01T13:32:13+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "雨降り茶屋の温かさに包まれ、勘助も八五郎も笑顔で日常を守る姿が心に残る。希望が溢れる。",
+    "good": "温かい日常と笑い",
+    "bad": "やや長い話",
+    "chapters_read": 10,
+    "created_at": "2026-12-04T08:37:59+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

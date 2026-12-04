@@ -910,5 +910,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-01T02:09:30+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "完全な静止ではなく、不純物を抱えたまま美しく壊れていく結末に鳥肌が立ちました！ガラスになっていく背徳的な快感の描写が素晴らしく、主人公も桐生も玻璃もみんな応援したくなる魅力に満ちています。この歪んだ愛の物語の行く末を、最後まで見届けたいです！",
+    "good": "不純物を抱えて壊れる美しさ",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-04T05:09:13+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

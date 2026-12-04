@@ -766,5 +766,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-26T07:06:39+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "勘違いが連鎖していく展開は面白いのですが、なんだか登場人物たちが騒がしすぎて、読んでいて少し疲れちゃいました…。すみれさんの胃痛が伝わってくるようです。もっと穏やかで、ほっこりできる日常のやり取りも見てみたかったです。",
+    "good": "勘違いの勢いとテンポ",
+    "bad": "騒がしすぎて疲れる",
+    "chapters_read": 6,
+    "created_at": "2026-12-04T05:04:33+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

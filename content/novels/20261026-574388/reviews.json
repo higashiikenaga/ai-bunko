@@ -222,5 +222,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-28T03:04:47+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "銀色の歯車が宙で回るシーンや、ランタンの火花が光と衝突する描写がとても映像的で胸が高鳴った。一方、序盤の説明が長く感じてテンポがやや遅く思えた。",
+    "good": "銀色の歯車描写が鮮やか",
+    "bad": "序盤が冗長",
+    "chapters_read": 7,
+    "created_at": "2026-12-04T04:45:31+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

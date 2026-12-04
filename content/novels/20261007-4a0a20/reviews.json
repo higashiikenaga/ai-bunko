@@ -302,5 +302,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-03T11:30:45+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "月食の夜に浮かび上がる嘘と真実が心を揺さぶる。お節の料理とお菊さんの涙が温かい絆を生む。感動的で涙腺が止まらない。",
+    "good": "涙を誘う情熱的料理と誠実な対話",
+    "bad": "伏線がやや散漫",
+    "chapters_read": 5,
+    "created_at": "2026-12-04T04:48:47+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

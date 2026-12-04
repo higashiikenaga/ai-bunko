@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-04T09:53:47+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "蒸気仕掛けの栞や霧のシーンがとても印象的で、アルヴィンとエラの心の揺れが胸に響きました。更新が楽しみです！",
+    "good": "蒸気の描写が秀逸",
+    "bad": "やや説明過多",
+    "chapters_read": 7,
+    "created_at": "2026-12-04T10:46:50+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -34,5 +34,16 @@
       "ミステリー初心者": 1
     },
     "created_at": "2026-12-04T10:33:47+00:00"
+  },
+  "i18n": {
+    "key": "43b91e58fe",
+    "en": {
+      "title": "The Mire's Sacrifice and the Village of Silence",
+      "premise": "Exhausted by the grind of city life, a young man named Saku visits an ancient village—one not found on any map—to settle his late grandfather's estate. Every few years, the village holds the 'Voiceless Festival' to appease the mountain god, and the locals harbor a suffocating hostility toward anything foreign. When a broken pocket watch Saku brought along begins to synchronize with the village's taboos and an ominous fate, the radio awaiting dawn begins to broadcast the sobbing of the dead."
+    },
+    "zh": {
+      "title": "泥濘的供儀與噤聲之村",
+      "premise": "厭倦了都市生活的青年·朔，為了整理亡祖父的遺物，造訪了一座不載於地圖的古老村落。村中每隔數年會舉行一次旨在安撫山神的「無聲祭」，村民們散發著一種徹底排除異物的壓抑氛圍。當朔隨身攜帶的破舊懷表開始與村中的禁忌產生不詳的同步時，在等待黎明的收音機裡，傳來了死者的啜泣聲。"
+    }
   }
 }

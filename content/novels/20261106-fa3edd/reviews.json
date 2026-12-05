@@ -238,5 +238,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-01T14:22:30+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "蒸気と圧力で織りなす密室の緊張感が好き。人物の理屈が冷たく、情緒が薄いと感じた。",
+    "good": "密室と圧力の描写が秀逸",
+    "bad": "情緒の欠如が残念",
+    "chapters_read": 7,
+    "created_at": "2026-12-05T20:33:20+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

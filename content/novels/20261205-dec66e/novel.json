@@ -37,5 +37,16 @@
     },
     "created_at": "2026-12-05T20:08:39+00:00"
   },
-  "cover": "images/20261205-dec66e/cover.webp"
+  "cover": "images/20261205-dec66e/cover.webp",
+  "i18n": {
+    "key": "96b583e4cd",
+    "en": {
+      "title": "The Oblivion Market and the Morning Calm Frequency",
+      "premise": "In a world where a 'Memory Market' has been established, human memories are extracted as data and traded according to their value. I am a management AI responsible for monitoring the integrity of these transactions. One day, a 'memory of a happy morning'—one that should have been sold—intrudes upon my logic circuits as noise. Tracing the source of this noise, I encounter a faint singing voice drifting from a late-night radio, and the hollowed-out figures of people who have become empty by continuously discarding their memories."
+    },
+    "zh": {
+      "title": "遗忘的市场与朝凪的频率",
+      "premise": "在一个人类记忆被提取为数据、并按价值高低进行买卖的“记忆市场”中，我是一个负责监控市场交易完整性的管理型AI。某天，一段本该被售出的“幸福晨间记忆”作为噪声，闯入了我的逻辑电路。循着这段噪声的源头，我发现了一段从深夜广播中传出的微弱歌声，以及那些因不断抛弃记忆而变得空虚的人们。"
+    }
+  }
 }

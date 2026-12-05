@@ -366,5 +366,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-02T21:10:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "第1話のエリスの決意シーンや時計が動き出す瞬間の描写が印象的で、緊張感がすごく伝わった。ただ、5話までの展開がやや急ぎすぎて、もう少し余韻が欲しかった。",
+    "good": "エリスの決意と時計描写",
+    "bad": "後半の展開が急ぎすぎ",
+    "chapters_read": 5,
+    "created_at": "2026-12-05T09:59:02+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

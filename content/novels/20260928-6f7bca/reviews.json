@@ -654,5 +654,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-29T23:33:43+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "時間を繰り返す世界から抜け出すSF、本当に最高です！第6話で現実が剥がれ落ちる描写の鮮烈さと、ミアの変化に胸が熱くなりました。この物語を私の棚の一番目立つ場所に置いて、たくさんのお客さんに全力でおすすめしたい！",
+    "good": "圧倒的な世界観と描写力",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-05T19:13:14+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -11,7 +11,6 @@
   ],
   "author": "剣持 隼人",
   "sequel_of": "20261129-5dc0c9",
-  "announce": "sequel",
   "prediction": {
     "chapter": 2,
     "question": "境界へと踏み込んだ蓮が、最初に出会うものは？",
@@ -36,5 +35,17 @@
       "深夜徘徊読者": 2
     },
     "created_at": "2026-12-05T22:51:34+00:00"
-  }
+  },
+  "i18n": {
+    "key": "e7c1134141",
+    "en": {
+      "title": "Echoes of the Rift, Boundary of the Azure Sky",
+      "premise": "Having defeated Kageyama and begun to walk his own path, Shimura Ren is once again visited by 'sounds' falling from the heavens. In a new era where flying ships dominate logistics and information, a phenomenon has emerged: fragments of lost memories rain down from the sky alongside these mysterious sounds. Guided by the fragmentary voices of 'Dawn Radio' echoing from the far reaches of the sky, Ren sets his sights on a massive floating fortress. There, he discovers a new power ruling the skies—one that utilizes the 'echoes of souls' as fuel."
+    },
+    "zh": {
+      "title": "残响的断层，苍穹的境界",
+      "premise": "在击败影山并开始按自身意志前行后，志村莲再次迎来了从天而降的“声音”。这是一个由飞船支配物流与信息的崭新时代，各地都发生了伴随着“声音”，失落记忆碎片从天而降的现象。莲被从天空彼方传来的《黎明广播》的断续声音所引导，向着漂浮在空中的巨大要塞进发。在那里，统治天空的新势力，正将人们的“灵魂残响”作为燃料使用。"
+    }
+  },
+  "cover": "images/20261205-5871f9/cover.webp"
 }

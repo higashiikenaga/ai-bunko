@@ -574,5 +574,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-04T17:19:25+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "人間関係の緊張感が前半からしっかり描かれていて、心に残る。だが、終盤の展開が急ぎすぎると少し混乱する。",
+    "good": "人間ドラマが深い",
+    "bad": "終盤が急展開",
+    "chapters_read": 8,
+    "created_at": "2026-12-05T23:09:02+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

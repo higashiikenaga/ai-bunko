@@ -318,5 +318,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-01T00:53:23+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "設定や世界観はワクワクして好きなんだけど、カイとソフィアの会話がちょっと説明っぽくて堅苦しいな。もっと自然なやり取りが見たかった。文章自体は読みやすくて情景描写も綺麗なだけに惜しい。",
+    "good": "冷たい世界観の描写",
+    "bad": "会話の不自然さ",
+    "chapters_read": 8,
+    "created_at": "2026-12-05T13:36:17+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

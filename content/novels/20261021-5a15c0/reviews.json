@@ -382,5 +382,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-05T08:01:23+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "伏線回収マニア",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "全体的に日常的で温かい雰囲気は好みだが、謎解きや論理的な伏線が薄く、SF的設定も曖昧。特に第8話の禁忌領域は映像的に面白いが、先に張った謎と結びつかず散漫に感じた。",
+    "good": "映像的な禁忌領域が印象的",
+    "bad": "伏線が散漫で回収が不十分",
+    "chapters_read": 8,
+    "created_at": "2026-12-05T19:53:15+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

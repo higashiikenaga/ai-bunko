@@ -35,5 +35,16 @@
       "几帳面な会計士": 0
     },
     "created_at": "2026-12-05T19:41:25+00:00"
+  },
+  "i18n": {
+    "key": "62393bbb11",
+    "en": {
+      "title": "Sakura-Row Bookshop: Steam in the Pages",
+      "premise": "In a quiet corner of a town where cherry blossoms drift to the ground, a small shop blends the scent of old books with the aroma of tea. The owner, Shiori, waits with a book that will satisfy the reader’s inner hunger and a warm drink. The story follows those who visit, slowly reclaiming forgotten memories and wishes through books and tea. Come, enjoy this tranquil time."
+    },
+    "zh": {
+      "title": "樱花行道古书茶房：翻页蒸汽中",
+      "premise": "在樱花飘落的街角，有一家小店，古书的气息与红茶的香气交织。店主栞さん在此等候，准备一本能填补访客心灵空缺的书和一杯温暖的饮品。故事描绘了来访者们通过书本与茶，慢慢找回被遗忘的记忆与愿望。请来，享受这段宁静时光。"
+    }
   }
 }

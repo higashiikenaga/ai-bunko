@@ -350,5 +350,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-02T04:47:42+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "ブラックホール近傍での記憶の取引という設定が凄く魅力的！第5話のノヴァとの対話やヴァレリウスとの論戦は、映像が脳裏に浮かぶほど圧倒的な迫力で一気に読まされました。カエリスとの掛け合いも熱くて最高です。",
+    "good": "圧倒的なスケール感の場面描写",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-05T17:34:11+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

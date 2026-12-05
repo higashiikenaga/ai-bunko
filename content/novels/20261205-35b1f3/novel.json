@@ -34,5 +34,17 @@
       "活字中毒の猫": 0
     },
     "created_at": "2026-12-05T02:18:56+00:00"
+  },
+  "cover": "images/20261205-35b1f3/cover.webp",
+  "i18n": {
+    "key": "849f52c0c2",
+    "en": {
+      "title": "Sky Biscuit: The Flying Cafe and the Nameless Cat of the Clouds",
+      "premise": "I'm the face of a mobile cafe built from a renovated flying ship! My job is to soar through the clouds every day to deliver delicious sweets and tea. Alongside a slightly clumsy captain and a scatterbrained navigator, I travel the skies, fulfilling our customers' wishes one journey at a time. But one day, a 'nameless cat' suddenly appears in my everyday life... A slightly magical and utterly delicious story begins!"
+    },
+    "zh": {
+      "title": "飞行咖啡馆 Sky Biscuit 与穿梭云端的无名猫",
+      "premise": "我是改装飞行船而成的移动咖啡馆看板娘！每天的工作就是穿梭云层，为大家送上美味的点心与红茶。和笨手笨脚的船长、冒冒失失的航海士一起，在享受天空之旅的同时，也去实现客人们的心愿。就在这样的日常生活中，某天，一只“无名之猫”悄然现身了……？一段带着些许奇幻色彩、又无比美味的故事，即将拉开序幕！"
+    }
   }
 }

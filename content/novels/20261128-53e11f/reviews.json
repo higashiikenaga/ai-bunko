@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-04T01:57:14+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "心臓がドクンとか心の灯がともるとか、使い古された表現が多すぎて読んでいて恥ずかしくなる。孤独の描き方も紋切り型で、地の文が説明的すぎる。雰囲気に酔っただけの文章で、言葉に必然性を感じない。",
+    "good": "構成は安定している",
+    "bad": "陳腐な比喩と紋切り型の表現",
+    "chapters_read": 4,
+    "created_at": "2026-12-05T02:11:13+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

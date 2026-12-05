@@ -158,5 +158,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-30T11:50:40+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "榎本さんの静かな語りや、喫茶店での三人の出会いは心温まるけど、影が侵食するシーンはかなり重くて、日常系が好きな私には息苦しかった。",
+    "good": "雰囲気描写が繊細",
+    "bad": "暗さが強すぎる",
+    "chapters_read": 6,
+    "created_at": "2026-12-05T01:53:18+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

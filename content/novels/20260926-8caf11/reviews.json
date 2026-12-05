@@ -638,5 +638,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-04T12:53:44+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "深夜のパトロールで見つけた隠れた良作。意味を忘れても身体が覚えている「記憶の残滓」という設定が切なくて良い。老婆が歌う不完全な旋律にハチが涙する場面の情緒的描写も巧みで、引き込まれました。",
+    "good": "記憶の残滓という切ない設定",
+    "bad": "仲間たちの会話がやや硬い",
+    "chapters_read": 6,
+    "created_at": "2026-12-05T12:28:33+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

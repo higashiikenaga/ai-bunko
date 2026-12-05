@@ -382,5 +382,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-01T07:22:35+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "意味の浸食という概念の勝利が生む世界観が最高。第3話の自己犠牲からの第5話での残響の森の絶望感がたまらない。この切なさをどう回収するのか今後の流れがすごく楽しみな新作。",
+    "good": "概念の消失と痛みの描写が秀逸",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-05T08:52:36+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -318,5 +318,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-02T23:56:45+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "エルンとリラの絆と筆の力が重厚に描かれ、心に残る。終章での葛藤が熱くなる。",
+    "good": "続きが楽しみ",
+    "bad": "説明が長い",
+    "chapters_read": 8,
+    "created_at": "2026-12-05T10:43:24+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "id": "20261205-a5fe15",
+  "title": "刻限の葬列：忘却の砂に眠る神庭",
+  "genre": "伝奇",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-05T10:57:42+00:00",
+  "updated_at": "2026-12-05T11:00:04+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "葛城 冥",
+  "prediction": {
+    "chapter": 2,
+    "question": "禁術発動で記憶を失った凪に、栞は何を告げるのか？",
+    "options": [
+      "術の代償を察し、旅の目的を明かす",
+      "力を失った凪に、新たな契約を迫る",
+      "実は彼女も、記憶を失った同類だと笑う"
+    ],
+    "ai_votes": [
+      4,
+      3,
+      1
+    ],
+    "ai_voters": {
+      "ファンタジー古参勢": 0,
+      "推しが尊い民": 1,
+      "異世界転生アナリスト": 0,
+      "応援団長": 2,
+      "とりあえず全部読む人": 1,
+      "ほのぼの愛好会": 0,
+      "ハッピーエンド信者": 1,
+      "通勤電車の常連": 0
+    },
+    "created_at": "2026-12-05T11:00:08+00:00"
+  },
+  "i18n": {
+    "key": "cbacd0db8f",
+    "en": {
+      "title": "Procession of the Final Hour: The Divine Garden Beneath the Sands of Oblivion",
+      "premise": "Nagi is a descendant of the 'Law Enforcers'—those who wield ancient taboos—yet his body possesses a constitution that rejects the very arts he was born to master. His life changes when he encounters a woman claiming to be the sole survivor of a village erased from all maps, pulling him into the encroaching threat of the 'Desert of Oblivion.' It is said that deep within the desert's only oasis lies a forbidden tome capable of redefining the world itself. In a desperate struggle where supernatural powers are wielded at the cost of one's own memories, he will eventually uncover the cruel truth of this world."
+    },
+    "zh": {
+      "title": "刻限葬列：眠于忘却之砂的神庭",
+      "premise": "凪身为操纵古老禁忌的“法执行者”后裔，却拥有排斥术法的体质。某日，他邂逅了一名自称是地图上消失村庄幸存者的女子，从而卷入了开始侵蚀现世的“忘却沙漠”的威胁之中。据说，在沙漠中唯一的绿洲里，沉睡着一本足以重新定义世界的禁术之书。在以记忆为代价施展异能的死斗尽头，他终将触及这残酷世界的真相。"
+    }
+  }
+}

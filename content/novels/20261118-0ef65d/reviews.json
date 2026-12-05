@@ -142,5 +142,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-04T00:50:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "辛い記憶から逃げたい老婆に、清助が愛の温もりを思い出させる展開が最高でした！秋刀魚や栗きんとんの描写も心に染みて、涙が出ました。最後は絶対に幸せな未来が待っていると信じられる、本当に優しい物語です。",
+    "good": "温かい結末への希望",
+    "bad": "",
+    "chapters_read": 3,
+    "created_at": "2026-12-05T10:45:52+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

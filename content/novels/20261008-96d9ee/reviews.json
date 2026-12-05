@@ -414,5 +414,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-04T21:44:29+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "黒猫の存在が物語を揺さぶる。共鳴師たちの感情が描かれ、緊迫感が続く。説明が多めだが、テンポは良い。",
+    "good": "テンポ良い展開",
+    "bad": "語彙重い",
+    "chapters_read": 5,
+    "created_at": "2026-12-05T06:02:43+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

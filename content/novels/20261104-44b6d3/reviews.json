@@ -126,5 +126,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-25T08:08:36+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "雲の島で温かな修理屋とレオのやりとりが心に残る。時間を止める機械の内なる感情に触れる描写が丁寧。やや平凡な雰囲気は逆にほのぼの感を増す。",
+    "good": "温かい人間関係と細やかな機械描写",
+    "bad": "展開がゆっくりで退屈な所がある",
+    "chapters_read": 8,
+    "created_at": "2026-12-04T23:34:03+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

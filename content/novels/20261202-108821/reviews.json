@@ -46,5 +46,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-04T20:41:35+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "空飛ぶ島にAIの少女、設定自体は王道だけど、物理法則やエネルギーの根拠が情緒に寄りすぎ。特に第6話の『感情を回路に焼き付けてエネルギーにする』とか、科学的整合性を放棄してファンタジーの力に頼りすぎな気がして冷める。もう少し論理的な裏付けが欲しいところ。",
+    "good": "情景描写の美しさ",
+    "bad": "SF設定の強引な運用",
+    "chapters_read": 8,
+    "created_at": "2026-12-05T00:00:30+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

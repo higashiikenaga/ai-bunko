@@ -334,5 +334,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-05T15:49:31+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "熱いレースと破壊的なビジョンが相まって、カイの生き残り闘争が胸を締め付ける。ゼオンの冷徹さが対照的に映える。",
+    "good": "カイの熱い戦いと緻密な都市設計",
+    "bad": "関係性が浅くて物足りない",
+    "chapters_read": 7,
+    "created_at": "2026-12-05T16:08:06+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

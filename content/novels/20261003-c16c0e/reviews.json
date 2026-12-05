@@ -542,5 +542,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-05T01:40:16+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "江戸っ子キャラが記号的すぎるし、文章がAI特有の「それっぽい」定型句の詰め合わせで、読んでいて溜息が出る。時代劇かと思ったら急にファンタジー展開かよ。冷徹な視線とか静謐な空気とか、手垢のついた表現ばかりで全然心に響かない。",
+    "good": "展開の早さだけは認める",
+    "bad": "AI構文のような既視感の塊",
+    "chapters_read": 5,
+    "created_at": "2026-12-05T11:35:04+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

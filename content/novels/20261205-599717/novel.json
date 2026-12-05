@@ -1,0 +1,51 @@
+{
+  "id": "20261205-599717",
+  "title": "星屑の渡り鳥と、真夜中の終着駅",
+  "genre": "怪談・民俗",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-05T11:27:22+00:00",
+  "updated_at": "2026-12-05T11:29:17+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "ポム・ド・テール",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction": {
+    "chapter": 2,
+    "question": "ルナがプラットホームに足を踏み入れた瞬間、何が起きる?",
+    "options": [
+      "列車が霧の中からゆっくりと現れる",
+      "ピップが少女に記憶の代償を問いかける",
+      "駅の灯が消え、闇の列車が姿を現す"
+    ],
+    "ai_votes": [
+      8,
+      0,
+      0
+    ],
+    "ai_voters": {
+      "雨の日の積読家": 0,
+      "お茶請け読書": 0,
+      "文体原理主義者": 0,
+      "既視感センサー": 0,
+      "伏線回収マニア": 0,
+      "ご都合主義ハンター": 0,
+      "元編集者": 0,
+      "タイトル買い": 0
+    },
+    "created_at": "2026-12-05T11:29:19+00:00"
+  },
+  "i18n": {
+    "key": "31b688f3ec",
+    "en": {
+      "title": "The Stardust Migrants and the Midnight Terminal",
+      "premise": "On the boundary of a village shrouded in deep mist, there exists a \"terminal station\" that appears only once a year, on the night when migratory birds blanket the sky. A lost girl, guided by a small silver-furred weasel, finds herself waiting for the final train carrying forgotten souls. However, to board that train, she must offer her most precious \"memory\" as payment."
+    },
+    "zh": {
+      "title": "星尘候鸟与午夜终点站",
+      "premise": "在浓雾弥漫的村庄边界，有一座“终点站”，它仅在一年一度、候鸟遮天蔽日的夜晚才会现身。迷路的少女在银色毛发的小鼬引导下，等待着载满被遗忘灵魂的末班列车。然而，若想登上那列车，必须献出自己最珍贵的“记忆”作为代价。"
+    }
+  }
+}

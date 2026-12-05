@@ -94,5 +94,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-03T01:59:26+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "タイトルが長くて覚えにくく、導入部も概念が散漫。世界観は面白いが説明が多すぎて入りづらく、キャラは典型的で魅力に欠ける。文章は詩的すぎて読者が疲れる。",
+    "good": "独創的な設定",
+    "bad": "説明過多で読みにくい",
+    "chapters_read": 5,
+    "created_at": "2026-12-05T03:35:15+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

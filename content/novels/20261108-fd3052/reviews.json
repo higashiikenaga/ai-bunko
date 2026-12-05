@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-29T22:35:12+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "週末の長編派",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "オアシスの光と水源をめぐる陰謀が緻密に絡み合い、エリアナの復讐が緊迫感を保ち続ける。舞踏会の場面は迫力ある。物語は展開が緩やかながらも、緊張とドラマが絶妙に混ざり、読後に余韻が残る。",
+    "good": "緊迫感ある舞踏会シーンと緻密な陰謀設計",
+    "bad": "文章がやや冗長で読みづらい",
+    "chapters_read": 5,
+    "created_at": "2026-12-05T18:40:55+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

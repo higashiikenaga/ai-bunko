@@ -46,5 +46,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-04T05:41:52+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "異世界帰りの司書",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "星の儀式が灰色世界に転落。世界観は薄く、設定が曖昧。物語の進行も断片的で、冒険性欠落。",
+    "good": "独創的設定",
+    "bad": "世界観薄い",
+    "chapters_read": 8,
+    "created_at": "2026-12-05T04:12:15+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

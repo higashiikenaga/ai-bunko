@@ -110,5 +110,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-05T08:24:39+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "機械と桜が融合した都市の描写はとても美しく、読んでいて心が安らぎます。ただ、戦闘シーンが続くと少し緊張感が高まり、寝る前にはやや重く感じました。",
+    "good": "描写が美しく心地いい",
+    "bad": "展開がやや激しく睡眠妨げ",
+    "chapters_read": 5,
+    "created_at": "2026-12-05T15:33:02+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

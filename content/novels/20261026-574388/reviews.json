@@ -238,5 +238,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-04T04:45:31+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "桃色の霧と忘れ物の庭が織りなすゆるやかな世界に惹かれた。双子の不安と成長が丁寧に描かれ、心が和む。だが、物語の進行がやや遅く、途中で息が止まる感じも。",
+    "good": "心温まる世界観",
+    "bad": "ペースが遅い",
+    "chapters_read": 6,
+    "created_at": "2026-12-05T14:58:40+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

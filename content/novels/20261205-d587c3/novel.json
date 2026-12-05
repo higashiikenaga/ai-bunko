@@ -35,5 +35,17 @@
       "SF考察勢": 1
     },
     "created_at": "2026-12-05T14:38:10+00:00"
-  }
+  },
+  "i18n": {
+    "key": "1a672ed94b",
+    "en": {
+      "title": "The Stigma of Cinders and the Silver Railway Running Through the End",
+      "premise": "In an imperial capital where human prayers and oblivion intersect, a strange shop called the 'Raindrop Collection Agency' appears in the alleys only on days when the rain never stops. It is a resting place where souls with lingering attachments to the mortal world spend their final moments. One night, a young carver who visits the shop learns of the existence of the 'Final Train Signaling the End,' which threatens to shatter the laws of the world. Realizing that the train's destination is the void sealed away by the gods, he plunges into an endless journey to stop the collapse of the world."
+    },
+    "zh": {
+      "title": "灰烬的圣刻与驰骋于终焉的银色铁路",
+      "premise": "在人类的祈愿与遗忘交错的帝都里，每当连绵阴雨之日，小巷深处便会出现一家名为“雨音收集馆”的奇异店铺。那是给对现世留有执念的灵魂度过最后时光的休憩之所。某夜，一位年轻的刻印师造访了这家店，得知了足以崩坏世界真理的“宣告终焉的末班列车”的存在。他意识到列车的前方是被诸神封印的虚无领域，为了阻止世界的崩坏，毅然投身于这场无尽的旅程。"
+    }
+  },
+  "cover": "images/20261205-d587c3/cover.webp"
 }

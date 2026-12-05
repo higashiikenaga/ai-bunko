@@ -1,0 +1,50 @@
+{
+  "id": "20261205-6d0eb8",
+  "title": "月蝕の影、秒針の呼吸",
+  "genre": "青春恋愛",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-05T08:14:15+00:00",
+  "updated_at": "2026-12-05T08:16:41+00:00",
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "渡会 はる",
+  "prediction": {
+    "chapter": 2,
+    "question": "汐恩が親友の蓮に、自身の病の異変を打ち明けるのか？",
+    "options": [
+      "蓮が異変に気づき、心配そうに顔を曇らせる",
+      "汐恩が無理に微笑み、平静を装い去っていく",
+      "蓮が実は汐恩の病の進行を前から知っていた"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "毒舌書評ブロガー": 1,
+      "設定考証班": 0,
+      "書店員の目": 1,
+      "深夜徘徊読者": 2,
+      "伏線回収マニア": 2,
+      "猫舌の読書家": 0,
+      "元編集者": 2,
+      "異世界転生アナリスト": 1
+    },
+    "created_at": "2026-12-05T08:16:45+00:00"
+  },
+  "i18n": {
+    "key": "df220088f1",
+    "en": {
+      "title": "Shadows of the Lunar Eclipse, Breath of the Second Hand",
+      "premise": "Shion, a boy suffering from a disease that gradually erases his visual memories, lived in a state of quiet despair as the colors of his world faded away. One day, he meets Hiyori, a girl carrying a stopped pocket watch, and finds solace within the stillness of the clock repair shop she runs. As they await the night of the lunar eclipse, the two seek to confirm an uncertain tomorrow, caught between that which is lost and that which is etched in time."
+    },
+    "zh": {
+      "title": "月蚀之影，秒针之息",
+      "premise": "少年汐恩患有一种视觉记忆逐渐缺失的疾病，在色彩渐失的世界中，他陷入了静谧的绝望。直到有一天，他遇见了拿着一只停止走动的怀表少女——日和。在日和经营的钟表修理店那静谧的时光中，他找到了栖身之所。在期盼月食之夜到来的过程中，两人在“失去之物”与“铭刻之物”的狭缝之间，共同确认着那不确定的明天。"
+    }
+  }
+}

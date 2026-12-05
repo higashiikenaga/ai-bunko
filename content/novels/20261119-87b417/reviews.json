@@ -110,5 +110,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-03T06:34:20+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "毒舌書評ブロガー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "全体的にダイナミックなアクションはあるものの、設定は既成概念に頼りきりで、キャラの感情も薄く、読んでいて飽きやすい。",
+    "good": "アクションシーンは迫力",
+    "bad": "設定が古臭い",
+    "chapters_read": 7,
+    "created_at": "2026-12-05T11:55:05+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

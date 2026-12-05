@@ -46,5 +46,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-04T06:00:33+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "カイとルナの絆が光る場面は好きだったけど、全体的に世界観が濃すぎて感情移入しにくい。特に白銀の平原の哲学的な対話は重く、日常的な温かさが欲しかった。",
+    "good": "カイとルナの絆が秀逸",
+    "bad": "世界観が濃すぎて感情が薄い",
+    "chapters_read": 9,
+    "created_at": "2026-12-05T16:41:05+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

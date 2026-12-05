@@ -158,5 +158,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-02T19:37:29+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 1
+    },
+    "comment": "廃材荒らしの主人公が拾ったAIが実は街の管理システムで、敵と戦いながら自己犠牲で世界を変えるって、王道RPGやSFアニメで何度も見たテンプレ展開の詰め合わせ。既視感まみれで先が完全に読めてしまう。",
+    "good": "スチームパンクの雰囲気の描写",
+    "bad": "既視感の強すぎる王道展開",
+    "chapters_read": 5,
+    "created_at": "2026-12-05T17:01:03+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -35,5 +35,16 @@
     },
     "created_at": "2026-12-05T09:02:29+00:00"
   },
-  "cover": "images/20261205-315baa/cover.webp"
+  "cover": "images/20261205-315baa/cover.webp",
+  "i18n": {
+    "key": "7c6dd41cd9",
+    "en": {
+      "title": "Silver-Winged Chronos: Testament of the Azure Sky",
+      "premise": "It all began with a 'will' from his late father, hidden inside a broken pocket watch. Leo, a young pilot, embarks on a journey into an unknown sea of winds aboard an outdated airship, searching for the legendary lost power source known as the 'Heart of the Wind.' Alongside his companions, he will brave fierce storms and feel the pulse of machinery and the roar of the gale. A perilous challenge to conquer the skies begins now!"
+    },
+    "zh": {
+      "title": "銀翼之克洛諾斯：馳騁蒼穹的遺言",
+      "premise": "一切的開端，是隱藏在損壞的懷錶中，亡父留下的那份「遺言」。年輕的操縱士里歐，駕駛著舊式的飛空艇，為了尋找失傳的傳說動力源「風之心臟」，向著未知的風之海啟航。與夥伴一同衝破風暴，感受機器的悸動與狂風的咆哮，一場賭上性命的蒼穹挑戰就此拉開序幕！"
+    }
+  }
 }

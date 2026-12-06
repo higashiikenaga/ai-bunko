@@ -37,5 +37,16 @@
     },
     "created_at": "2026-12-06T21:18:17+00:00"
   },
-  "cover": "images/20261206-96f7cf/cover.webp"
+  "cover": "images/20261206-96f7cf/cover.webp",
+  "i18n": {
+    "key": "a9c2302bda",
+    "en": {
+      "title": "Flash of the Silver Lunar Eclipse: Defense of the Hill of Promise",
+      "premise": "In a world where moonlight fuels all magic, a total lunar eclipse heralds the 'Shadow Erosion'—a phenomenon that defies the very laws of nature. Kyle, a disgraced knight, and Eris, a fugitive priestess, must reach the Hill of Promise, the sole sanctuary capable of sealing the coming calamity. With the armies of darkness closing in and the eclipse advancing second by second, their struggle becomes a desperate fight for the fate of the world."
+    },
+    "zh": {
+      "title": "銀月蝕之閃光：約定之丘的防衛戰",
+      "premise": "在一個月光即是魔法之源的世界，全月食的到來意味著將顛覆世界之理的「影之侵蝕」。落魄騎士凱爾與在逃巫女艾莉絲，目標是前往封印災厄的唯一聖地——「約定之丘」。面對步步逼近的黑暗軍勢與日益深沉的月食，這場戰鬥將演變成一場賭上世界命運的死鬥。"
+    }
+  }
 }

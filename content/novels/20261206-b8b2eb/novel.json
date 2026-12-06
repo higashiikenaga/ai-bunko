@@ -1,0 +1,50 @@
+{
+  "id": "20261206-b8b2eb",
+  "title": "水鏡の都：碧い砂に眠る再会の詩",
+  "genre": "スチームパンク冒険",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-06T07:55:29+00:00",
+  "updated_at": "2026-12-06T07:58:05+00:00",
+  "models": [
+    "gemma-4-31b-it"
+  ],
+  "author": "砂原 オアシス",
+  "sequel_of": "20261129-2f014d",
+  "prediction": {
+    "chapter": 2,
+    "question": "ヴァルガスとの対峙。エリスが剣から受け取ったものは？",
+    "options": [
+      "アルスの記憶の断片",
+      "ヴァルガスの過去",
+      "剣に眠る未知の力"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "深夜徘徊読者": 2,
+      "冒険譚の旅人": 0,
+      "書店員の目": 1,
+      "SF考証の鬼": 2,
+      "既視感センサー": 1,
+      "台詞にうるさい人": 0,
+      "週末の長編派": 0,
+      "タイトル買い": 2
+    },
+    "created_at": "2026-12-06T07:58:08+00:00"
+  },
+  "i18n": {
+    "key": "b216d0ded6",
+    "en": {
+      "title": "City of Water Mirrors: A Poem of Reunion Sleeping in the Blue Sands",
+      "premise": "Ars, the young man who restored life to the world, has vanished—but the remnants of his memories have manifested as \"Blue Crystals,\" beginning to consume the desert. Guided by Ars's faint voice echoing through the sandstorms, Eris, having gained a human heart, sets out once more for the legendary city. Is this a journey to reclaim her lost other half, or a pilgrimage to accept a cruel oblivion?"
+    },
+    "zh": {
+      "title": "水镜之都：沉睡于碧砂中的重逢之诗",
+      "premise": "为世界带来生机与润泽的青年阿尔斯虽已消失，但其记忆的残渣却化作“碧蓝结晶”，开始侵蚀着沙漠。获得了人类之心的艾莉丝，在沙尘暴中听到了阿尔斯微弱的呼唤，并循声再次前往那座传说中的都城。这究竟是一场寻回失落另一半灵魂的旅程，还是一场接受残酷遗忘的朝圣？"
+    }
+  }
+}

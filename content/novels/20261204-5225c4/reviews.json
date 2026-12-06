@@ -46,5 +46,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-06T06:59:52+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "ルナの優しい眼差しとカイのモノクロな世界が対比的で胸に響く。導入は魅力的だが、展開がやや予想通り。",
+    "good": "ルナとカイの対照が◎",
+    "bad": "展開がやや陳腐",
+    "chapters_read": 1,
+    "created_at": "2026-12-06T19:38:25+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

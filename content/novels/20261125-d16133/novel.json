@@ -70,7 +70,8 @@
   "cover": "images/20261125-d16133/cover.webp",
   "illustrations": {
     "1": "images/20261125-d16133/ch-001.webp",
-    "3": "images/20261125-d16133/ch-003.webp"
+    "3": "images/20261125-d16133/ch-003.webp",
+    "4": "images/20261125-d16133/ch-004.webp"
   },
   "prediction_results": [
     {

@@ -34,5 +34,17 @@
       "休日の喫茶店": 0
     },
     "created_at": "2026-12-06T20:27:23+00:00"
-  }
+  },
+  "i18n": {
+    "key": "64a5095ff3",
+    "en": {
+      "title": "Continuing Yesterday at the Bookstore",
+      "premise": "In a society where people sell their emotional memories to earn a living or to erase painful pasts, Kanata runs a second‑hand shop that trades not the books themselves but the feelings that arise when they are read. When a woman who has sold away so many memories that she can no longer recall who she loved walks into his store, Kanata decides to hunt down books that can touch the fragments of her lost emotions and help fill the empty spaces in her life."
+    },
+    "zh": {
+      "title": "在书店里续写昨天",
+      "premise": "在这个人们为谋生或抹去痛苦过去而将“情感记忆”投放市场的时代，奏太经营着一家古董书店，买卖的不是书本本身，而是阅读时产生的情感。某天，一位因卖掉太多记忆甚至忘记自己曾爱过谁的女子走进店里。为了填补她失去的空白，奏太开始寻找能够触及记忆碎片的书籍。"
+    }
+  },
+  "cover": "images/20261206-4a91a6/cover.webp"
 }

@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-04T05:47:09+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "文章の密度が高くて、真鍮と蒸気の匂いが漂ってくる感覚が心地いい。ただ、5話で零式を調律まで持っていく展開の早さはどうなの？設定が凝ってる分、もっとじっくり世界に浸らせてほしい。キャラが役割通りに動きすぎてる感もあるな。",
+    "good": "質感の伝わる緻密な描写力",
+    "bad": "展開が急ぎすぎな印象",
+    "chapters_read": 5,
+    "created_at": "2026-12-06T21:10:42+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

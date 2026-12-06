@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-01T21:51:04+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 3
+    },
+    "comment": "同じ表現を何度も繰り返すな。「低く、冷たく、計算された」とか「白濁した闇」とか、語彙力が欠如しているのか？溜めに溜めて最後の一行で斬る演出のつもりだろうが、中身が空っぽで退屈だ。冗長すぎて読む気が失せる。もっと削れ。",
+    "good": "記憶を売る市場という設定",
+    "bad": "表現の重複が酷すぎる",
+    "chapters_read": 4,
+    "created_at": "2026-12-06T21:01:22+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-06T12:01:11+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "エリスの冷めた心に芽生える冒険心が魅力。折れた剣の謎とヴァルガスの追いかけは緊張感。物語はまだ始まったばかり。続きが楽しみです。",
+    "good": "冒険心と謎の剣",
+    "bad": "描写が多すぎ",
+    "chapters_read": 1,
+    "created_at": "2026-12-06T12:20:41+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

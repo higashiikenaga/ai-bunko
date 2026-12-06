@@ -254,5 +254,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-28T01:35:37+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "密室とAIの設定は面白いけど、説明が長くてテンポが落ちるし、探偵の独白がくどい。キャラは薄く、必然性が感じられない。結末に向かう伏線も散漫で、読後の余韻が薄い。",
+    "good": "AIと密室の雰囲気は◎",
+    "bad": "説明過多でテンポが遅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-06T11:42:26+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -94,5 +94,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-03T22:03:09+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "うちの可愛い奏汰くんと葵ちゃんが将棋盤を挟んで真剣にお話ししてて、もう本当に偉いねぇ！難しい言葉がいっぱい並んでるけど、二人が一生懸命なのはおばあちゃんにもちゃーんと伝わってきて涙が出ちゃうよ。続きが楽しみだねぇ。",
+    "good": "孫たちが一生懸命将棋を頑張っているところ",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-12-06T14:35:24+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

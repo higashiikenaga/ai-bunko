@@ -1,0 +1,50 @@
+{
+  "id": "20261206-445e99",
+  "title": "ホワイトドワーフの書誌学",
+  "genre": "SF",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-06T14:44:49+00:00",
+  "updated_at": "2026-12-06T14:47:18+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "七海 シグマ",
+  "prediction": {
+    "chapter": 2,
+    "question": "「地下図書館」へ潜行したエリアスが目にするものは？",
+    "options": [
+      "禁忌の領域を管理する古の守護者",
+      "物理的生命時代の断片的な記憶",
+      "すでにそこに在る「自分自身」の複製"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "とりあえず全部読む人": 1,
+      "毒舌書評ブロガー": 2,
+      "休日の喫茶店": 1,
+      "タイトル買い": 0,
+      "闇鍋リーダー": 2,
+      "活字中毒の猫": 1,
+      "夢見る書店員の卵": 2,
+      "放課後の図書委員": 0
+    },
+    "created_at": "2026-12-06T14:48:48+00:00"
+  },
+  "i18n": {
+    "key": "74ed241d39",
+    "en": {
+      "title": "Bibliography of the White Dwarf",
+      "premise": "In an era where biological life has gone extinct and all human consciousness has been digitized, an archive tuner discovers a \"lost letter\"—a quantum packet sent in a primitive format from ten billion years ago. Tracing the fragments of the message, he descends into the deepest reaches of the computer, the absolute-zero \"underground library\" (cold storage), only to uncover a taboo plan devised by ancestors who sought to defy the physical limits of the universe."
+    },
+    "zh": {
+      "title": "白矮星的书目学",
+      "premise": "在生物生命已然灭绝、全人类意识皆已数据化的时代。身为档案调律师的主角，发现了一封以百亿年前原始形式发送的“失落信件（量子数据包）”。循着信件的碎片，他潜入计算机的最深处——绝对零度的“地下图书馆（冷存储）”，并由此揭开了先祖们试图对抗宇宙物理极限的禁忌计划。"
+    }
+  }
+}

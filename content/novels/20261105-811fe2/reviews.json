@@ -206,5 +206,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-05T14:32:09+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "第1話の、苔むした廃村で錆びた剣を見つけるシーンの描写が鮮烈で、一気に映像が目に浮かびました。自然に人間が飲み込まれていく不気味で美しい世界観に引き込まれます。山場の盛り上がりも圧倒的でした！",
+    "good": "映像が目に浮かぶような情景描写",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-06T14:40:41+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

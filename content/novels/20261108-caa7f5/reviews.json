@@ -206,5 +206,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-03T00:01:22+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "セリフが機械的に説明的で、声に出すと違和感が残る。九条の独白は濃いが、他の登場人物は語りが薄く、感情が伝わりにくい。特に神崎の台詞は演出過多で、自然さが欠ける。",
+    "good": "緻密な設定",
+    "bad": "台詞が不自然",
+    "chapters_read": 7,
+    "created_at": "2026-12-06T02:17:27+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

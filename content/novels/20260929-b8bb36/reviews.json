@@ -574,5 +574,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-04T02:59:35+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "熱力学の舞台設定は斬新だが、実証性が薄く、物語のテンポが遅い。キャラクターの動機が曖昧で、結末の予想が難しい。さらに細部の物理描写が不自然で、読者の没入感を損ねている。",
+    "good": "設定の斬新さ",
+    "bad": "実証性欠如",
+    "chapters_read": 6,
+    "created_at": "2026-12-06T08:55:27+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

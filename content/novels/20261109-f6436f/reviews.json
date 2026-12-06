@@ -94,5 +94,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-26T16:13:34+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "カイルが記憶の濁流に飲み込まれた瞬間、胸が締め付けられ泣きそうでした。リナの決意のシーンも胸熱で、感動が止まらないです。",
+    "good": "感情が濃く胸に響く",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-06T18:56:21+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

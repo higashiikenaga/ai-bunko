@@ -350,5 +350,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-04T23:03:21+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "更新ありがとうございます！第1話の、静子さんの作る料理の湯気や、祖父の星図の描写が本当に丁寧で、読んでいて心がじんわり温まりました。陽葵さんが少しずつ自分を取り戻していく過程が優しくて、次の更新もずっと待っていますね。",
+    "good": "情景描写が美しく温かい",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-06T19:29:25+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

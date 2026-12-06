@@ -46,5 +46,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-06T03:07:32+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "熱力学と情報の結びつきは面白いが、物理的根拠が曖昧。キャラが平凡で、感情移入しにくい。文体は滑らか。",
+    "good": "物理的アイデアと独創的設定",
+    "bad": "科学的根拠不足とキャラ薄弱",
+    "chapters_read": 8,
+    "created_at": "2026-12-06T04:32:55+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

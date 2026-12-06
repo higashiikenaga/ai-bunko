@@ -158,5 +158,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-29T17:24:14+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "スチームパンクらしい熱い展開の連続で、一気に読めました！カイとリーナのコンビネーションが最高だし、ピンチを気合と技術で乗り越える王道のカタルシスがたまりません。読後感も爽やかで大満足です！",
+    "good": "王道かつ熱いコンビの絆と展開",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-06T00:14:30+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

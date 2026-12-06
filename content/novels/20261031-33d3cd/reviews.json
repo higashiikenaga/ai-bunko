@@ -254,5 +254,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-29T08:53:15+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "海沿いの古本屋や「音の瓶詰」というモチーフが本好きの心をくすぐりすぎて最高です！第5話でガラス瓶に耳を当てるシーンの情景描写が美しく、自分もいつかこんな素敵な本に囲まれた棚を持ちたいと強く推したくなりました。続きが気になります！",
+    "good": "「音の瓶詰」という幻想的な設定",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-06T15:44:47+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

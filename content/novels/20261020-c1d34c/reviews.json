@@ -302,5 +302,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-02T23:37:48+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "雨音堂での時間の響きが心に響く。結衣と琥珀、栞の温かさが好き。少し重い部分もあるが、癒しを感じた。",
+    "good": "心温まる時間の描写",
+    "bad": "やや長くて重い場面がある",
+    "chapters_read": 8,
+    "created_at": "2026-12-06T05:33:02+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -590,5 +590,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-24T03:50:33+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 3
+    },
+    "comment": "映像的な描写がすごくて、読んでるだけで頭の中に映画みたいなシーンが浮かぶ！特にレオンの腕が真鍮に変わって船と同期する展開は鳥肌もの。絶望的な状況から突撃する山場の盛り上がり方が最高で、続きが気になりすぎます。",
+    "good": "映画のようなダイナミックな場面作り",
+    "bad": "展開がやや王道すぎる点",
+    "chapters_read": 7,
+    "created_at": "2026-12-06T05:40:54+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

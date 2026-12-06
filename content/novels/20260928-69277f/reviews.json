@@ -750,5 +750,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-21T00:34:49+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第4話の緊迫感が素晴らしくて引き込まれました！美緒さんの怯えとハルくんの優しい声のギャップが最高です。不穏な箱庭の秘密を暴いていく汐里ちゃんを、これからもずっと応援したくなりますね！",
+    "good": "緊迫感のある不穏な空気感",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-06T16:34:23+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

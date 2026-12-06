@@ -208,5 +208,8 @@
     }
   ],
   "completed_at": "2026-11-28T12:38:25+00:00",
-  "sequel_id": "20261201-8b8f47"
+  "sequel_id": "20261201-8b8f47",
+  "illustrations": {
+    "6": "images/20261120-f26689/ch-006.webp"
+  }
 }

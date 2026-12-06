@@ -718,5 +718,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-04T20:43:28+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "雰囲気はあるが、物理的説明不足で不自然。登場人物も曖昧で共感しにくい。結末前の緊張感は薄い。",
+    "good": "雰囲気とミステリー",
+    "bad": "科学的根拠不足と人物薄さ",
+    "chapters_read": 9,
+    "created_at": "2026-12-06T22:57:26+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

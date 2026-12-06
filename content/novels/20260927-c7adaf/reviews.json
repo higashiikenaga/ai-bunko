@@ -670,5 +670,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-02T03:40:53+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "最初の鏡と霧の描写が新鮮で、遥希が鏡に触れた瞬間の凍える感覚が胸に刺さります。澤三の語り口も不気味で引き込まれました。特に第4話の『開かれた窓と血の宿命』で、血と鏡の結びつきがゾクッと来ました。",
+    "good": "鏡の描写が鮮烈",
+    "bad": "展開が遅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-06T22:54:05+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

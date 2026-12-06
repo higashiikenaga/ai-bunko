@@ -206,5 +206,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-06T09:15:02+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "凪が氷室と対局で空白を作り、波の読みへと転換するシーンが胸熱。陽葵の優しさと潮崎先生の導きも心に響くし、戦術と感覚の融合が新鮮。全体的に引き込まれた。",
+    "good": "凪と陽葵の絆が光る",
+    "bad": "やや説明が多い",
+    "chapters_read": 7,
+    "created_at": "2026-12-06T11:10:16+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

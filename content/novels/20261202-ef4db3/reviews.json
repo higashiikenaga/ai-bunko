@@ -62,5 +62,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-05T06:27:25+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "光と闇が混ざる村で、透明な美と恐怖が交錯。語り手の変貌は重いが、展開は遅く、感情移入しづらい。",
+    "good": "美と恐怖の融合",
+    "bad": "キャラ薄弱",
+    "chapters_read": 5,
+    "created_at": "2026-12-06T05:02:59+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

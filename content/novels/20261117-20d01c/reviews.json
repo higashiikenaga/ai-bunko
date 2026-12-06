@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-05T19:32:01+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "星一つの鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "雰囲気を重視しているのはわかるが、展開がステレオタイプで先の読める展開ばかり。佐藤さんのお節介から始まり、謎めいた青年の登場までが予定調和すぎて、驚きや深みが感じられない。ファンタジー要素もどこか既視感がある。",
+    "good": "情景描写の丁寧なところ",
+    "bad": "展開が安易でご都合主義的",
+    "chapters_read": 5,
+    "created_at": "2026-12-06T13:20:38+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "感情を数値化した未来で、双子の境界が溶け合う姿が新鮮。エナの独白と雨音の描写が特に心に残った。SF的ワクワク感はあるが、ドラマが前面で少し重く感じた。",
+    "good": "感情同期の設定が斬新",
+    "bad": "展開がやや遅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-06T12:52:13+00:00",
+    "model": "openai/gpt-oss-120b"
+  }
+]

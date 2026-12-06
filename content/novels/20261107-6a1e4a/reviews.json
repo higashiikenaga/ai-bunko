@@ -142,5 +142,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-06T09:39:22+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "歴史背景は活かせているが、物語は展開が遅く、登場人物も平凡。砂漠の商人の甘い飴に期待はしたが、感動は薄い。",
+    "good": "歴史設定が良い",
+    "bad": "人物が浅い",
+    "chapters_read": 4,
+    "created_at": "2026-12-06T12:52:49+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

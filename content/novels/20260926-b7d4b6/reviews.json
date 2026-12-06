@@ -702,5 +702,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-03T08:25:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "活字中毒の猫",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "魔法の代償に『記憶』を失う設定が切なくて素晴らしい。錆びついた世界観の描写も退廃的でリズムが良く、一気に引き込まれました。",
+    "good": "記憶を代償にする魔法の描写",
+    "bad": "戦闘描写がややテンプレ的",
+    "chapters_read": 6,
+    "created_at": "2026-12-06T10:43:59+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

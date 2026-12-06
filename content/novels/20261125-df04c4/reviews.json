@@ -78,5 +78,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-05T19:23:19+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "九条さんの論理的な説得力が最高です！エントロピーの増大で神崎さんの計画を論破するシーンは知性が光っていて痺れました。朝比奈さんを救う緊迫感のある展開もドラマチックで、危機を乗り越える二人の絆に胸が熱くなりました。本当にお見事です！",
+    "good": "熱力学を用いた論理的な反論と救出劇",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-06T10:06:05+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

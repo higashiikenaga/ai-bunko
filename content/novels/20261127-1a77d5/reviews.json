@@ -62,5 +62,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-06T00:26:34+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "地下図書館の薄暗い雰囲気が印象的で、白い本が示す記憶の揺れが心に響いた。人物間の距離感が淡いが、感情の揺れはリアル。",
+    "good": "雰囲気描写が丁寧",
+    "bad": "人物深掘り不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-06T21:34:09+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

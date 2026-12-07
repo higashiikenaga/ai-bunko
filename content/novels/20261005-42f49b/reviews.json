@@ -542,5 +542,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-05T03:24:55+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "「論理」や「美学」という言葉で装ってるが、中身は便利設定に頼っただけの安っぽいトリック。キャラもステレオタイプで、最後の手仕舞いも強引に感じた。設定の複雑さと謎解きの質が比例していない典型的な凡作。",
+    "good": "冬の館の雰囲気作り",
+    "bad": "衒学的な台詞回し",
+    "chapters_read": 9,
+    "created_at": "2026-12-07T02:50:11+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -78,5 +78,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-06T06:06:53+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "映像を思い浮かべるような描写が魅力で、特にハチミツ島の甘さとAIの葛藤が印象的。だが、山場がもう少し緊迫感が欲しいと感じた。",
+    "good": "映像描写とAIの葛藤",
+    "bad": "山場の緊迫感不足",
+    "chapters_read": 6,
+    "created_at": "2026-12-07T02:45:03+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -334,5 +334,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-02T00:41:57+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "蒸気機関とスパイスの香る世界観がすごく優しくて素敵！黄金煮込みの描写が美味しそうで、真鍮の風鈴が鳴るシーンは読んでいて心がじんわり温かくなりました。息抜きにぴったりの癒やし系旅物語です！",
+    "good": "温かくて美味しそうな世界観",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-07T04:24:49+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -1118,5 +1118,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-28T00:29:45+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "言葉が流れるほどの詩的な世界構築。ヘルマンと栞の葛藤が淡く揺れ、神秘的なラジオが光る。",
+    "good": "詩的な描写と独創的設定",
+    "bad": "キャラの深み不足",
+    "chapters_read": 10,
+    "created_at": "2026-12-07T03:50:15+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -382,5 +382,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-03T23:57:00+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "悠真くんが全部失っていくところ、切なすぎて号泣しました…！自分を捨てたいと思ってしまう絶望感と、水底の静けさが心に刺さります。冴子さんの儚い姿にも涙が止まりません。この喪失感、たまらなく好きです…！",
+    "good": "切なすぎて胸が締め付けられる",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-07T04:26:05+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

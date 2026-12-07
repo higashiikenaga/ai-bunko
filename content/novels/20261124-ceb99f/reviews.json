@@ -62,5 +62,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-02T06:17:53+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "設定考証班",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "黒猫が街灯を消すシーンや色彩が消える描写は圧倒的に惹き込まれましたが、光源や色彩変化の説明が曖昧で、世界観に矛盾を感じました。",
+    "good": "独特な雰囲気と描写",
+    "bad": "設定の整合性が甘い",
+    "chapters_read": 2,
+    "created_at": "2026-12-07T09:58:37+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

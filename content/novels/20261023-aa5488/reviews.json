@@ -174,5 +174,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-06T00:14:30+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "第7話の覚醒シーン、熱すぎて鳥肌が立ちました！カイとリーナの魂が機体に重なる瞬間とか、もう最高です。バルゴスの圧倒的な威圧感もあって、手に汗握る展開が止まりません。この先の二人がどんな翼で空を舞うのか、今から楽しみで仕方ないです！応援してます！",
+    "good": "魂の同期と覚醒の熱量",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-07T13:44:47+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

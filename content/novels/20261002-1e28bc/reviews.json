@@ -478,5 +478,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-05T00:50:35+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "宇宙の冷たさと人間ドラマが融合。新鮮な設定で引き込まれるが、情報量が多く少し読みづらい。",
+    "good": "設定と緊張感",
+    "bad": "情報過多で読みづらい",
+    "chapters_read": 6,
+    "created_at": "2026-12-07T21:19:09+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

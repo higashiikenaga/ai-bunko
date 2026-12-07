@@ -414,5 +414,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-05T06:39:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "王道の空戦SF。氷の城への突入シーンは描写がダイナミックで勢いがあり、バスティアンの登場も熱い。ただ、展開やセリフ回しがややテンプレ的で、今後の世界観の広がり方に期待したい。",
+    "good": "臨場感のある空戦描写",
+    "bad": "展開がやや王道すぎること",
+    "chapters_read": 6,
+    "created_at": "2026-12-07T21:30:47+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

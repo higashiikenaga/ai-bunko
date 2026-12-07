@@ -254,5 +254,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-06T22:35:15+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "「捕食者の視線」に「鈴を転がすような声」……どこかで見た表現の寄せ集めで、読んでいて退屈。設定は悪くないのに、あまりに紋切り型の描写が多すぎて没入できない。作者はもっと自分の言葉を探すべきだ。",
+    "good": "民俗ホラーとしての設定",
+    "bad": "陳腐な比喩と定型文の多用",
+    "chapters_read": 5,
+    "created_at": "2026-12-07T16:35:01+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -318,5 +318,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-01T07:09:10+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "バスケ×異能力バトル的な世界観は面白いけど、敵の「同期」の説明や心理描写がいちいち長くてテンポが止まる。せっかくのピンチの緊迫感が削がれるから、もっとスピーディに展開してほしい。引きは気になるだけに惜しい。",
+    "good": "嘘をつけない呪いという設定",
+    "bad": "説明ゼリフと展開の停滞",
+    "chapters_read": 7,
+    "created_at": "2026-12-07T16:25:05+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

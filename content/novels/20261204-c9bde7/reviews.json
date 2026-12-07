@@ -30,5 +30,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-06T07:30:32+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 1
+    },
+    "comment": "地図にない村、閉鎖的な村人、不気味な祭り、主人公が持ち込んだ呪いの品……と、お約束のホラー要素がてんこ盛りで、最初の数ページで展開が完全に読めてしまいました。もっと新鮮な驚きが欲しいところです。",
+    "good": "湿度の高い不穏な空気感",
+    "bad": "王道すぎて先が読める",
+    "chapters_read": 5,
+    "created_at": "2026-12-07T16:17:43+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

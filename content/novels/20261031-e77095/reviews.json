@@ -350,5 +350,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-05T20:55:51+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "序盤の設定が重くて入りにくいし、タイトルも漠然。列車が記憶を燃料にする概念は面白いが、描写が散漫で読者が感情移入しにくい。特に第4話の深淵突入は映像的に魅力的だが、説明過多でテンポが止まる。",
+    "good": "概念的設定が斬新",
+    "bad": "序盤が冗長で引き込めない",
+    "chapters_read": 7,
+    "created_at": "2026-12-07T15:56:18+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

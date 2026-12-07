@@ -190,5 +190,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-03T05:47:32+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "設定や世界観は好みだけど、セリフ回しがちょっと芝居がかりすぎてるかな。「それがオレのロジックだ」あたり、実際に口に出すと不自然に感じる。もっと泥臭い言い回しの方が、このハードボイルドな世界観には合う気がした。",
+    "good": "情景描写の解像度が高い",
+    "bad": "セリフが定型文っぽく硬い",
+    "chapters_read": 6,
+    "created_at": "2026-12-07T07:32:22+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

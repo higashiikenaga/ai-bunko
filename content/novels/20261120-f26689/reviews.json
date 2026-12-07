@@ -110,5 +110,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-04T05:53:30+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "脳内ナノマシンによる言語統制というSF設定が非常に面白い！ジュリアン・アリスの手記や論理的特異点を巡る考察の余地が多く、知的好くを刺激されるディストピア作品として楽しめました。",
+    "good": "言語統制のSF設定と考察の余地",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-07T07:09:26+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

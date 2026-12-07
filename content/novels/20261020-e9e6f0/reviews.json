@@ -270,5 +270,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-06T11:50:33+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "朝活読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "朝のひとときにぴったりのほっこりファンタジー。ルナ・マダムの優しい語りとスプーン君の明るさが心を温め、猫さんの名前探しが少しずつ進む様子が共感できた。でも第6話の選択シーンはやや急に感じた。",
+    "good": "ルナ・マダムの癒しが秀逸",
+    "bad": "第6話の展開がやや急",
+    "chapters_read": 7,
+    "created_at": "2026-12-07T07:04:47+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

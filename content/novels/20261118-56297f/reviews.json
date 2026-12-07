@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-04T05:01:23+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "エリアンとリィルの関係性が切なすぎて尊い……！記憶を失った少女と、彼女の中に亡き人の面影を見る彫刻師。二人の距離感や、触れた瞬間の「寂寥感」の描写が本当に好きです。ゼノスとの対峙も緊張感があって、このまま二人がどうなってしまうのか、目が離せません。",
+    "good": "儚く美しい関係性と文体",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-07T13:01:49+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -782,5 +782,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-02T05:09:06+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "熱い心と蒸気のイメージが鮮明で、海斗の孤独が胸に響く。観客の視点が斬新だが、展開はやや遅い。全体的に感情の揺れを繊細に描いているが、物語の進行がやや重たく感じる。",
+    "good": "熱意・観客視点・蒸気イメージ",
+    "bad": "進行が重い",
+    "chapters_read": 4,
+    "created_at": "2026-12-07T12:48:09+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

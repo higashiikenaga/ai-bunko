@@ -190,5 +190,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-01T07:55:18+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "雲海と廃墟の描写が心に残る。キャラの裏設定は面白いが、情報量が多くて時々追いにくい。途中で視点が頻繁に変わるのも影響。物語の核が見えにくい瞬間があるが、独創的な設定は魅力的。",
+    "good": "雰囲気描写が濃厚、空中都市の荒廃がリアル",
+    "bad": "物語の展開がやや複雑で読みにくい部分があるよ",
+    "chapters_read": 8,
+    "created_at": "2026-12-07T02:07:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

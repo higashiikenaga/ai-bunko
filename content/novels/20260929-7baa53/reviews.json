@@ -702,5 +702,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-02T11:01:26+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "設定の雰囲気は良いけど、論理の飛躍がひどすぎる。感情やノイズを物理的な武器にする展開は、SF的な整合性を放棄して情緒に逃げた印象。注釈による設定説明も、説明不足を誤魔化すための装置に見えて、理屈が通らない部分が多いのが非常にストレス。",
+    "good": "概念的な世界観の設定",
+    "bad": "情緒による論理の放棄",
+    "chapters_read": 9,
+    "created_at": "2026-12-07T23:47:07+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -270,5 +270,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-02T10:41:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "黄金の星図が示す謎や重力操作の描写は科学的に考えさせられ、かなり面白いです。ただ、展開がやや急ぎ足でキャラの内面が薄いのが残念です。",
+    "good": "装置と物理改変が斬新",
+    "bad": "キャラ掘り下げ不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-07T06:25:28+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

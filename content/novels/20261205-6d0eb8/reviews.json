@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-05T12:48:29+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "色彩が消えていく少年と、時計修理店で出会う少女の対話が重厚。だが、語り口がやや長く、ペースが遅い。",
+    "good": "対話と雰囲気が深い",
+    "bad": "ペースが遅くて退屈",
+    "chapters_read": 2,
+    "created_at": "2026-12-07T00:36:34+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

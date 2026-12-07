@@ -110,5 +110,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-02T13:07:39+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "佐久間の真実探しと雨宮栞の謎めいた存在に引き込まれる。雰囲気は濃く、少しだけ不安感も。でも、オリジナリティは高い！",
+    "good": "雰囲気と謎",
+    "bad": "キャラが薄い",
+    "chapters_read": 1,
+    "created_at": "2026-12-07T00:42:29+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

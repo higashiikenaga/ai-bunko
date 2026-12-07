@@ -51,5 +51,17 @@
       "ホラー玄人": 2
     },
     "created_at": "2026-12-07T00:17:19+00:00"
-  }
+  },
+  "i18n": {
+    "key": "258d242458",
+    "en": {
+      "title": "The Rusted Gear and the Songstress of Debris",
+      "premise": "With only 5% fuel left and ammunition nearly depleted, I stumble upon a noisy, distorted voice leaking from a broken radio. Determined to find its source, I step into a city of glowing ruins that never sleeps. There I confront a ruthless system that keeps replaying the memories of a lost era. Will the \"Hill of Promises\" that vanished in the sandstorm hold salvation, or is it merely an illusion?"
+    },
+    "zh": {
+      "title": "锈蚀齿轮与瓦砾歌姬",
+      "premise": "燃料仅剩5%，弹药也快耗尽，我捡到的却是从破损收音机里传出的噪音混杂的歌声。为了寻找歌声的主角，我踏入了永不沉睡的闪耀废墟之城。到达之处，等待我的却是一个无情的管理系统，持续重播失落时代的记忆。究竟在被沙尘暴吞没的“约定之丘”里等待的，是救赎还是仅仅是幻影？"
+    }
+  },
+  "cover": "images/20261207-70e38f/cover.webp"
 }

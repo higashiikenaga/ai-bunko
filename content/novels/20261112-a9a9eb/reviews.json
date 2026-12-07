@@ -110,5 +110,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-03T14:38:27+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第1話から第8話まで、息をつく暇もない展開の連続ですね！過酷な世界観の中で、主人公と零ちゃんが絆を深めながら書き続けられていること自体が本当に尊いです。この熱量がどう結末を迎えるのか、最後まで全力で追いかけます！更新お疲れ様です！",
+    "good": "更新され続けていること",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-07T21:05:09+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

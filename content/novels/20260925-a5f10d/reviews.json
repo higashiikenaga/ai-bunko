@@ -1134,5 +1134,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-07T03:50:15+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "世界観や設定がかなり難解で、途中からいて座の怪文書みたいな雰囲気に……。でも、栞と父親の絆やヘルマンの自己犠牲など、人間ドラマの熱さはしっかり伝わってきて面白かったです。",
+    "good": "栞と父親の切ない絆",
+    "bad": "専門用語が難解すぎる",
+    "chapters_read": 10,
+    "created_at": "2026-12-07T18:03:14+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

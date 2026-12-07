@@ -1,0 +1,51 @@
+{
+  "id": "20261207-e522a1",
+  "title": "重力圏の鏡像：忘却された星図の航跡",
+  "genre": "群像劇",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-07T17:38:38+00:00",
+  "updated_at": "2026-12-07T17:40:43+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "宇佐見 コウ",
+  "prediction": {
+    "chapter": 2,
+    "question": "エリアン少佐は次に何をするか？",
+    "options": [
+      "敵艦隊を迂回し、地図を守る",
+      "通信妨害を逆手に、罠を仕掛ける",
+      "味方の私掠船が裏切り、攻撃開始"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "朝ドラ好きの主婦": 0,
+      "異世界転生アナリスト": 1,
+      "全話精読の批評家": 2,
+      "初見さん": 2,
+      "通勤電車の常連": 1,
+      "台本読みの声優": 1,
+      "キャラ萌え研究家": 0,
+      "深夜徘徊読者": 2
+    },
+    "created_at": "2026-12-07T17:40:46+00:00"
+  },
+  "cover": "images/20261207-e522a1/cover.webp",
+  "i18n": {
+    "key": "943632e067",
+    "en": {
+      "title": "Mirror Image of the Gravity Well: Wake of the Forgotten Star Chart",
+      "premise": "In a neutral star system at the edge of the galaxy, a 'secret map' revealing a lost hyperspace route is discovered. The map charts a course to the 'Mirror Star System,' said to have once destroyed a civilization. A federal fleet eyeing territorial rights, an independent alliance driven by religious fanaticism, and a privateer fleet pursuing unknown technology clash on the boundary of the gravity well. The arrangement of the stars and the severing of communications throw the gears of fate out of alignment."
+    },
+    "zh": {
+      "title": "重力圈的镜像：被遗忘星图的航迹",
+      "premise": "位于银河边缘的中立星系中，一张标示着失落超空间航路的“秘密地图”被悄然发现。地图上记录着通往“镜像星系”的路线，据说该星系曾一度毁灭了整个文明。垂涎于利益的联邦舰队、陷入宗教狂热的独立同盟，以及追逐未知技术的私掠船团，在重力圈的边界线上激烈碰撞。群星的排列与通讯的断绝，正逐渐让命运的齿轮走向错位。"
+    }
+  }
+}

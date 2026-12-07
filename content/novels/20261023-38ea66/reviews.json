@@ -238,5 +238,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-27T05:32:03+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "蘭マリア先生、第1話から最高に惹き込まれました！冷徹なジュリアンと情熱的なエララの対比が美しく、歯車のモチーフやイザベラの登場シーンの描写も圧倒的で素敵です。これからの旅がどうなるのか本当に楽しみでワクワクしています！",
+    "good": "ジュリアンとエララの魅力的な対比",
+    "bad": "",
+    "chapters_read": 3,
+    "created_at": "2026-12-07T18:00:57+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

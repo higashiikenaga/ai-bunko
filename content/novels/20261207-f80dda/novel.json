@@ -34,5 +34,17 @@
       "深夜テンションの読者": 0
     },
     "created_at": "2026-12-07T05:19:51+00:00"
+  },
+  "cover": "images/20261207-f80dda/cover.webp",
+  "i18n": {
+    "key": "dcb7eceee8",
+    "en": {
+      "title": "Undefined Respiration; or, The Terminal Station of the End",
+      "premise": "In a world where the right to survival is strictly governed by the Central Computer's 'Utility Index,' Kai leads a monotonous life as a low-tier laborer salvaging the wrecks of flying cargo ships to fuel the city. One night, deep within the disposal layer, he discovers the rusted tracks of a silent 'final train' that was supposed to have been erased from all administrative records. It was the sole pathway to a 'freedom' that had slipped through the cracks of the calculation formulas."
+    },
+    "zh": {
+      "title": "未定义的呼吸，亦或终末的车站",
+      "premise": "在这个生存权由中央运算机计算出的“有用指数”进行严格管理的世界上，主人公凯过着波澜不惊的每一天——他是一名从事低价值工作的劳工，靠回收飞空货船的残骸来为城市转化能源。一天夜里，他在废弃层最深处，发现了本该从管理记录中被抹去的、无声行驶的“末班列车”那生锈的铁轨。那是从计算公式中漏出、通往唯一的“自由”的路径。"
+    }
   }
 }

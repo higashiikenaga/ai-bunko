@@ -126,5 +126,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-06T04:50:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "黒猫の静かな視線や水鏡の描写は好きだけど、会話がほとんどなく説明が長くて息苦しい。特に黒猫が喉を鳴らす場面は雰囲気がいいが、主人公の独白が続きすぎてリズムが崩れる。",
+    "good": "水鏡の情景描写が美しい",
+    "bad": "会話がほぼ無い",
+    "chapters_read": 2,
+    "created_at": "2026-12-07T21:49:57+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

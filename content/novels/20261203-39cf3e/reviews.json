@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-07T12:05:09+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "星一つの鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "SNSホラーのテンプレをなぞっただけの既視感がすごい。インプレッション数が物理的な質量になる設定だけは面白いが、失踪した兄を追う展開や掲示板の煽り文句が陳腐。文章も雰囲気作りを意識しすぎていて鼻につく。ここからどう個性を出すつもりか。",
+    "good": "インプレッションの質量化設定",
+    "bad": "ありがちすぎる展開と構成",
+    "chapters_read": 1,
+    "created_at": "2026-12-07T22:11:36+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

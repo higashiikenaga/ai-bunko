@@ -286,5 +286,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-07T03:32:00+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "活字中毒の猫",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "星の喰い村の蒸気機構と人間の身体が混ざり合う描写は緻密で、比喩も豊かだが、物語のテンポがやや遅く、途中で息切れを感じた。",
+    "good": "比喩豊富で緊張感",
+    "bad": "テンポが遅い",
+    "chapters_read": 10,
+    "created_at": "2026-12-07T19:54:36+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

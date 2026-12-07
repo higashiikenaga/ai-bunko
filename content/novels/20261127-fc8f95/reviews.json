@@ -62,5 +62,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-04T06:19:57+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "完全管理社会と物理的書籍という対比が鮮やかで好み！第7話のエリアスとカイの別れ、非同期プロトコルを託すシーンの緊迫感が素晴らしかった。新作の掘り出し物として満足。",
+    "good": "管理社会と紙の本の対比",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-07T20:28:27+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -254,5 +254,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-06T10:00:58+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "元編集者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "映像的描写は派手だが、プロットが散漫で感情移入できず、読者が飽きる展開が多い。設定は面白いが、説明過多でテンポが止まり、結局何が言いたいのか曖昧だ。",
+    "good": "映像描写が鮮やか",
+    "bad": "プロットが散漫",
+    "chapters_read": 5,
+    "created_at": "2026-12-07T19:52:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

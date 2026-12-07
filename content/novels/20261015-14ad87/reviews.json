@@ -366,5 +366,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-29T03:34:56+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "タイトルと雰囲気で決めて読んだが、空飛ぶ古本屋の冒険とパンの情熱は面白い。だが展開はやや予測しやすく、キャラの成長も浅い。書体は流麗で情景描写が良い。全体としては可愛らしいが、深みが足りないと感じた。",
+    "good": "情景描写が良い",
+    "bad": "展開が予測しやすい",
+    "chapters_read": 8,
+    "created_at": "2026-12-07T23:02:40+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -208,5 +208,8 @@
     "to": 5,
     "avg": 2.2
   },
-  "completed_at": "2026-12-06T19:47:52+00:00"
+  "completed_at": "2026-12-06T19:47:52+00:00",
+  "illustrations": {
+    "4": "images/20261129-8d783c/ch-004.webp"
+  }
 }

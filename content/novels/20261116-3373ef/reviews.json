@@ -110,5 +110,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-04T19:21:09+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 1
+    },
+    "comment": "地下書庫の描写はとても雰囲気があって好きだったけど、政略結婚や禁断の恋の設定が丸呑みで既視感が強すぎる。展開も予想通りで新鮮さに欠ける。",
+    "good": "書庫の描写が秀逸",
+    "bad": "既視感が強い",
+    "chapters_read": 6,
+    "created_at": "2026-12-07T14:02:16+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

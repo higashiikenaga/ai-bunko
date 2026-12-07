@@ -606,5 +606,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-06T05:40:54+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 1
+    },
+    "comment": "レオンが真鍮の腕で都市と同化するシーンは迫力あるけど、設定が既視感だらけで新しさが感じられない。空賊やオートマタの出番も使い古されたパターンで、展開が予測可能。文体は割と読みやすいが説明過多。",
+    "good": "世界観が壮大",
+    "bad": "独創性が足りない",
+    "chapters_read": 9,
+    "created_at": "2026-12-07T14:41:14+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

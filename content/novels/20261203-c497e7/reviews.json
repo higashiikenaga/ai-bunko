@@ -46,5 +46,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-06T11:58:31+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "量子デコヒーレンスとかのガチな用語を混ぜた文体は没入感あって好き。ただ、展開が早すぎて設定の深さに感情が追いつかない。最後の方は精神論的な同期で押し切ってる感があるし、SFとしての理詰めの絶望感をもう少し味わいたかった。",
+    "good": "緻密で硬質なSF設定",
+    "bad": "急ぎ足な展開と精神論傾向",
+    "chapters_read": 9,
+    "created_at": "2026-12-07T15:00:30+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

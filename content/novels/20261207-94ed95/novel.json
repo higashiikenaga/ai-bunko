@@ -1,0 +1,67 @@
+{
+  "id": "20261207-94ed95",
+  "title": "潮騒の断層：欠けた銀の軌跡",
+  "genre": "本格ミステリー",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-07T03:24:39+00:00",
+  "updated_at": "2026-12-07T03:27:13+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "群青 リク",
+  "inspired_by": [
+    {
+      "novel": "20261118-3be1e6",
+      "title": "不眠の都市と、綴じられた記憶の断片",
+      "author": "神楽坂 探",
+      "chapter": 1,
+      "goods": [
+        "独創的な世界観とトリック",
+        "情報の物理化という独創的な設定",
+        "情報レイヤーと都市設計の独創的構想",
+        "斬新な情報レイヤー描写",
+        "斬新な設定、九条の造形、美麗な描写"
+      ],
+      "at": "2026-12-07T03:24:39+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "折れた剣の破片は誰の手がかりか？",
+    "options": [
+      "雫の家系に残された呪いの証",
+      "榎本が隠す古文書の暗号",
+      "桐島が取材した海底遺跡の影"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "ジャンル横断者": 2,
+      "ホラー玄人": 1,
+      "ゆるふわSF好き": 2,
+      "台詞にうるさい人": 1,
+      "推しが尊い民": 0,
+      "応援団長": 0,
+      "ホラー夜更かし勢": 0,
+      "拍手係": 1
+    },
+    "created_at": "2026-12-07T03:27:17+00:00"
+  },
+  "cover": "images/20261207-94ed95/cover.webp",
+  "i18n": {
+    "key": "25bdc81335",
+    "en": {
+      "title": "Fault Lines of the Roaring Tide: Traces of the Broken Silver",
+      "premise": "In a secluded seaside town, an inexplicable locked-room murder occurs within a mansion at the foot of an old lighthouse. The only clue left at the scene is a fragment of a 'broken sword' emitting a dull luster. As the perspectives of the town's disconnected residents intersect, past incidents and present atrocities converge toward a single truth. An ensemble drama that uncovers the cruel and beautiful lie hidden beneath the quiet sea."
+    },
+    "zh": {
+      "title": "潮汐断层：残缺银色的轨迹",
+      "premise": "在一个封闭的海滨小镇，一座位于古老灯塔脚下的宅邸内发生了不可思议的密室杀人案。现场留下的，唯有一块闪烁着暗淡光芒的“断剑”碎片。随着各怀心思的居民视角交织，过去的案件与当下的凶行逐渐汇聚成唯一的真相。这是一部揭开静谧大海下隐藏的、残酷而美丽的谎言的群像剧。"
+    }
+  }
+}

@@ -158,5 +158,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-01T00:55:16+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "商人とのやり取りや記憶を失うシーンは斬新だけど、設定が散漫で感情移入しにくく、売れ筋にはなりにくいです。特に第6話の結末で商人が笑うシーンは演出過多で、読者を置き去りにする感が否めません。",
+    "good": "独自の記憶市場設定",
+    "bad": "展開が散漫で分かりにくい",
+    "chapters_read": 6,
+    "created_at": "2026-12-07T18:33:28+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

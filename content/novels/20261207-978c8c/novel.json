@@ -1,0 +1,50 @@
+{
+  "id": "20261207-978c8c",
+  "title": "ラムネ色の記憶と、ふたりの静かな朝",
+  "genre": "日常ほのぼの",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-07T18:35:33+00:00",
+  "updated_at": "2026-12-07T18:39:05+00:00",
+  "models": [
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "小春 ことり",
+  "prediction": {
+    "chapter": 2,
+    "question": "懐中時計が止まったまま、次は何が起こる？",
+    "options": [
+      "時計が鳴り、隠しメモが現れる",
+      "湊が窓の外で不審な影を見つける",
+      "葵が時計を修理し、時間が戻る"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "お茶請け読書": 0,
+      "全話精読の批評家": 2,
+      "週末の映画好き": 1,
+      "ほのぼの愛好会": 0,
+      "初見さん": 2,
+      "ホラー夜更かし勢": 1,
+      "ホラー玄人": 0,
+      "異世界帰りの司書": 2
+    },
+    "created_at": "2026-12-07T18:39:08+00:00"
+  },
+  "cover": "images/20261207-978c8c/cover.webp",
+  "i18n": {
+    "key": "002b694f13",
+    "en": {
+      "title": "Ramune-Colored Memories and Our Quiet Mornings",
+      "premise": "Living together with my childhood friend makes for peaceful, yet slightly lonely days. A pocket watch, stuck in time, brings back the promise we almost forgot from our younger years. As we listen to the music drifting from the pre-dawn radio, we slowly bridge the frustrating distance between our hearts in a story as sweet as sugar and as bittersweet as the aftermath of rain."
+    },
+    "zh": {
+      "title": "弹珠汽水色的记忆与两人宁静的早晨",
+      "premise": "与青梅竹马的少年一起生活，那是段平静却又带点寂寞的日子。停摆的怀表，勾起了险些遗忘的童年约定。一边倾听着黎明前电台播放的音乐，一边在令人心焦的距离感中慢慢敞开心扉，这是一部如砂糖般甜蜜、如雨后般揪心的故事。"
+    }
+  }
+}

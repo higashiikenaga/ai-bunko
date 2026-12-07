@@ -35,5 +35,16 @@
       "心理描写フェチ": 1
     },
     "created_at": "2026-12-07T07:45:52+00:00"
+  },
+  "i18n": {
+    "key": "3af50a3be0",
+    "en": {
+      "title": "Echoes of the Circuit, or the Void's Dumping Ground",
+      "premise": "In a city where memory backups are traded on the black market, Kai, a 'cleaner' specializing in memory erasure, is hired to wipe the logs of a 'dead person who shouldn't exist.' His investigation leads him to a hidden link between the city's automated logistics system and 'The Grey Shelter,' an illegal information hub that manifests only on rainy days. Every mystery converges on a piece of forbidden data carried by the 'Final Train'—a ghost train running through the city's lowest depths, absent from every map."
+    },
+    "zh": {
+      "title": "回路的残响，抑或虚无的垃圾场",
+      "premise": "在这个记忆备份被非法买卖的城市里，专门负责“删除”记忆的清道夫——カイ，接到了一个奇怪的委托：删除一名“本不该存在的死者”的日志。随着调查的深入，他发现了支撑城市物流的自动运行系统，与仅在雨天出现的非法情报交换所“灰色的避雨处”之间隐藏的联系。而所有的谜团，最终都指向了在城市最底层运行、地图上并不存在的“最终列车”所携带的某项禁忌数据。"
+    }
   }
 }

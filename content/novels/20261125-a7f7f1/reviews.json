@@ -62,5 +62,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-03T19:22:15+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "サイバーパンクと私立探偵という手垢のついたジャンル記号をそのまま並べただけで、文学的な必然性が皆無。登場人物がテーマを台詞で直接説明する稚拙な構成で、重厚感を狙っただけのスカスカなエンタメ小説。",
+    "good": "特になし",
+    "bad": "陳腐な記号の羅列と説明的な台詞",
+    "chapters_read": 4,
+    "created_at": "2026-12-07T05:31:35+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

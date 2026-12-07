@@ -398,5 +398,21 @@
     "chapters_read": 11,
     "created_at": "2026-12-04T21:09:56+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "歴史ものかと思いきや、中盤から「特殊能力」や「国家の実験」といった安易なSF設定が混ざり、整合性が崩壊していて困惑した。冷気の血とか、記憶を小瓶に封じるとか、理屈抜きにファンタジーに逃げすぎ。設定の科学的・論理的な裏付けが皆無で、物語の緊張感が削がれている。",
+    "good": "情緒的な文章表現",
+    "bad": "設定の論理的破綻",
+    "chapters_read": 9,
+    "created_at": "2026-12-07T05:11:19+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

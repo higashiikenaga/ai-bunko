@@ -5,20 +5,56 @@
   "status": "ongoing",
   "target_chapters": 7,
   "created_at": "2026-12-07T01:30:27+00:00",
-  "updated_at": "2026-12-07T01:31:21+00:00",
+  "updated_at": "2026-12-07T01:39:35+00:00",
   "models": [
     "gemma-4-31b-it",
     "gemma-4-26b-a4b-it"
   ],
   "author": "硝子 シオン",
   "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "cover": "images/20261207-17aede/cover.webp",
+  "prediction_results": [
+    {
+      "chapter": 2,
+      "question": "無色の記憶の石に触れた蓮に、次に何が起こるか？",
+      "options": [
+        "自身の失われた記憶が断片的に蘇る",
+        "ミーナが石を持ち込んだ真の目的が判明する",
+        "街中の記憶の石が共鳴し、砕け始める"
+      ],
+      "ai_votes": [
+        2,
+        3,
+        3
+      ],
+      "ai_voters": {
+        "深夜の読書灯": 0,
+        "ホラー夜更かし勢": 2,
+        "純文学の亡霊": 0,
+        "通学バスの読者": 1,
+        "ラブコメ中毒": 1,
+        "とりあえず全部読む人": 1,
+        "新着チェッカー": 2,
+        "初見さん": 2
+      },
+      "created_at": "2026-12-07T01:32:18+00:00",
+      "answer": -1,
+      "reason": "予想と異なる展開で、記憶蘇生や目的明示なし",
+      "human_votes": [
+        0,
+        0,
+        0
+      ],
+      "judged_at": "2026-12-07T01:39:36+00:00"
+    }
+  ],
   "prediction": {
-    "chapter": 2,
-    "question": "無色の記憶の石に触れた蓮に、次に何が起こるか？",
+    "chapter": 3,
+    "question": "次の話で蓮は何を選ぶ？",
     "options": [
-      "自身の失われた記憶が断片的に蘇る",
-      "ミーナが石を持ち込んだ真の目的が判明する",
-      "街中の記憶の石が共鳴し、砕け始める"
+      "石を破壊し、真実を放つ",
+      "石を封印し、闇を封じる",
+      "石を使い、夜明けを呼び出す"
     ],
     "ai_votes": [
       2,
@@ -26,15 +62,26 @@
       3
     ],
     "ai_voters": {
-      "深夜の読書灯": 0,
-      "ホラー夜更かし勢": 2,
-      "純文学の亡霊": 0,
-      "通学バスの読者": 1,
-      "ラブコメ中毒": 1,
-      "とりあえず全部読む人": 1,
-      "新着チェッカー": 2,
-      "初見さん": 2
+      "新着チェッカー": 0,
+      "リアリティ警察": 1,
+      "ねこ背の文学少女": 2,
+      "朝ドラ好きの主婦": 1,
+      "既視感センサー": 2,
+      "深夜テンションの読者": 0,
+      "ご都合主義ハンター": 1,
+      "伏線管理官": 2
     },
-    "created_at": "2026-12-07T01:32:18+00:00"
+    "created_at": "2026-12-07T01:39:42+00:00"
+  },
+  "i18n": {
+    "key": "2eea671f78",
+    "en": {
+      "title": "Reminiscence of the Glass Flower, or the Frequency of Dawn",
+      "premise": "In Rurika, a city where night never breaks, human memories crystallize into vibrant gemstones, traded at will in the \"Memory Market.\" I am a glass restorer, mending the shattered fragments of broken emotions. But one night, I hear a forbidden melody—the \"Dawn Radio\"—emitting a sound so fragile and beautiful. It is a sound that begins to quietly shatter, from within, the false crystals that sustain this city."
+    },
+    "zh": {
+      "title": "玻璃華的追憶，亦或是黎明的頻率",
+      "premise": "在永不破曉之都「瑠璃殻」，人類的記憶會結晶成色彩斑斕的寶石，並在「記憶市場」中隨欲望被交易。我是一名玻璃修復師，專門拼湊那些破碎的情感殘片。直到某個夜晚，我聽見了禁忌的旋律——那是「黎明廣播」所傳出的、極其脆弱而美麗的樂章。而這聲音，正開始從內部悄然粉碎支撐這座城市的虛假結晶。"
+    }
   }
 }

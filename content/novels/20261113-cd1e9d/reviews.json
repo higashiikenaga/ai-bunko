@@ -126,5 +126,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-05T16:19:34+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "写真館の薄暗い灯りと、古き港町のガス灯が交わる雰囲気がとても魅力的。特に、光と影の境界に溶ける瞬間の描写は忘れ難い。物語の流れは少しゆっくりと感じるが、全体としては印象的だった。",
+    "good": "雰囲気と情景描写が素晴らしい",
+    "bad": "キャラの深みがやや不足",
+    "chapters_read": 8,
+    "created_at": "2026-12-07T01:40:45+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

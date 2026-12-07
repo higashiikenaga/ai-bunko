@@ -1,0 +1,51 @@
+{
+  "id": "20261207-90b5d0",
+  "title": "蒸気笛の子守唄と凍れる銀河",
+  "genre": "日常ほのぼの",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-07T09:41:47+00:00",
+  "updated_at": "2026-12-07T09:45:56+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "月城 すばる",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "prediction": {
+    "chapter": 2,
+    "question": "蒸気リフトを降りた蓮を待ち受けていたものは？",
+    "options": [
+      "管理人の思いがけない過去の告白",
+      "凍りついた望遠鏡と謎の少女",
+      "淹れたての紅茶と星の記憶の音"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "伏線管理官": 1,
+      "深夜の読書灯": 2,
+      "元新人賞下読み": 0,
+      "タイトル買い": 2,
+      "ラブコメ中毒": 1,
+      "SF考察勢": 0,
+      "締切の鬼編集": 0,
+      "週末の映画好き": 2
+    },
+    "created_at": "2026-12-07T09:46:28+00:00"
+  },
+  "i18n": {
+    "key": "c7f1e95c7a",
+    "en": {
+      "title": "Lullaby of the Steam Whistle and the Frozen Galaxy",
+      "premise": "Exhausted by the grind of city life, a young man visits a mountaintop observatory accessible only by an archaic steam-powered lift. There, he meets an eccentric caretaker who spends their days recording the memories of the stars. Amidst the silence of a freezing night, over cups of warm tea, the two converse about the far reaches of the cosmos and the depths of the human heart."
+    },
+    "zh": {
+      "title": "蒸汽笛之摇篮曲与冻结的银河",
+      "premise": "一名被都市生活折磨得精疲力竭的青年，造访了一座只能通过古旧蒸汽升降机才能抵达的山顶天文台。在那里，他遇见了一位持续记录着星辰记忆的古怪管理员。在寒夜的静谧之中，两人一边品着温热的红茶，一边探讨着宇宙的尽头与内心的深渊。"
+    }
+  }
+}

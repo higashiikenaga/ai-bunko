@@ -110,5 +110,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-01T09:05:31+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "嘘をつけない呪いという不自由さをスポーツの駆け引きに絡める設定が絶妙！　合理的なAIシステムと泥臭い人間ドラマの対比も熱く、続きが気になる展開でした。",
+    "good": "呪いを活かした熱い人間ドラマ",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-07T09:36:14+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

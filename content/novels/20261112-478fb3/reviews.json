@@ -206,5 +206,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-06T18:36:03+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "休日の喫茶店",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "氷と雪の静寂が漂う描写がとても心地よく、シロの冷徹な語り口とリノの不安が対照的で雰囲気に深みを与えている。少し展開が急ぎすぎる箇所もあるが、全体的にゆっくりとした空気感を楽しめた。",
+    "good": "雰囲気描写が秀逸",
+    "bad": "展開がやや急",
+    "chapters_read": 4,
+    "created_at": "2026-12-07T11:31:59+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

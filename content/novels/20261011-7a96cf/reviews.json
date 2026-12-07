@@ -446,5 +446,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-06T12:23:55+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 3
+    },
+    "comment": "全体的に音響比喩が多過ぎ、情景より音の説明に偏っている。物語は静寂を破るという必要性はあるが、展開は単調で深み不足。",
+    "good": "音響比喩が豊か",
+    "bad": "文体が過剰で読みにくい",
+    "chapters_read": 7,
+    "created_at": "2026-12-07T11:33:05+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

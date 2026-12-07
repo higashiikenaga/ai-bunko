@@ -350,5 +350,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-30T14:07:30+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "剣と魔法じゃないけど、消えそうな女の子を必死に救おうとする展開はまさに王道で最高！悠真が空白に手を突っ込むシーンの熱量にグッときました。デジタルな設定は少し難しいけど、二人の絆が描かれていればOK。この後の展開も楽しみにしてます！",
+    "good": "ヒロインを救う王道展開",
+    "bad": "専門用語が少し難しい",
+    "chapters_read": 5,
+    "created_at": "2026-12-07T12:11:03+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

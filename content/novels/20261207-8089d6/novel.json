@@ -51,5 +51,16 @@
       "毒舌書評ブロガー": 2
     },
     "created_at": "2026-12-07T11:54:30+00:00"
+  },
+  "i18n": {
+    "key": "57f71ef330",
+    "en": {
+      "title": "Afterglow of the Ice Castle: An Edo Summer Breeze",
+      "premise": "Genji, a peddler living in an Asakusa tenement, quietly makes a living in a corner of Edo, carrying the memory of his hometown—a \"vanished village\" that was erased from maps during his childhood. On a summer festival night, the townspeople are captivated by a translucently beautiful \"ice castle\" that suddenly appears in the city square. When Genji learns that the master of the castle holds the key to the perplexing mystery surrounding his hometown, the story begins to unfold. A tale depicting the beauty of ice, lost memories, and the human warmth flowing through the undercurrents of Edo."
+    },
+    "zh": {
+      "title": "冰城残照，江户夏风",
+      "premise": "在浅草的长屋里经营着肩挑贩卖生计的源次，胸怀幼年时从地图上彻底消失的“消失之村”的记忆，在江户的角落里平静地生活着。夏日祭典之夜，人们被突然出现在城市广场上、美得近乎透明的“冰城”夺去了视线。当得知该城的城主掌握着与源次故乡相关的难解之谜时，故事由此拉开帷幕。这是一部描绘冰之美、失落记忆，以及流淌在江户底色中的人情冷暖的故事。"
+    }
   }
 }

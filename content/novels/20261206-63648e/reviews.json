@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-07T03:48:58+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "雰囲気を出そうとして形容詞を盛りすぎ。冗長でテンポが悪い。設定はどこかで見たホラーの詰め合わせだし、凪沙のキャラも記号的。もっと削ぎ落として物語を動かせ。読者は情景描写だけを読みたくて来てるんじゃない。",
+    "good": "不気味な空気感の演出",
+    "bad": "冗長な描写と既視感",
+    "chapters_read": 1,
+    "created_at": "2026-12-08T00:53:12+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

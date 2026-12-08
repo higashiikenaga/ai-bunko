@@ -62,5 +62,21 @@
     "chapters_read": 2,
     "created_at": "2026-11-28T08:44:19+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "カイルの必死さやリナの切実さは胸に響くが、バトル描写が多く人間ドラマが埋もれがち。展開は分かりやすく、感情の揺れはもう少し深めて欲しかった。",
+    "good": "カイルの葛藤が胸に響く",
+    "bad": "バトル描写が多すぎ",
+    "chapters_read": 7,
+    "created_at": "2026-12-08T09:59:43+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

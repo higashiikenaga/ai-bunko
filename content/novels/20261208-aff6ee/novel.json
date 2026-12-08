@@ -34,5 +34,16 @@
       "SF考証の鬼": 0
     },
     "created_at": "2026-12-08T09:47:34+00:00"
+  },
+  "i18n": {
+    "key": "2a0912c6b5",
+    "en": {
+      "title": "Chrome Venom: The Death Throes of Truth",
+      "premise": "I'm a diver scraping by in the digital gutters. One day, I stumble upon a girl cursed with the inability to tell a lie. Etched into her mind is a forbidden code capable of toppling the megacorporation that rules the city. Enveloped by rain, neon, and steam, we begin a desperate flight, carrying a lethal poison known as the truth."
+    },
+    "zh": {
+      "title": "铬色之毒：真理的断末魔",
+      "premise": "我是一个生活在电脑垃圾场中的潜行者。某天，我捡到了一个身中“无法撒谎”诅咒的少女。她的脑海中刻着一段禁忌代码，足以撼动统治这座城市的巨型企业的根基。在雨水、霓虹与蒸汽的烟雾中，我们怀揣着名为“真理”的猛毒，开始了逃亡之旅。"
+    }
   }
 }

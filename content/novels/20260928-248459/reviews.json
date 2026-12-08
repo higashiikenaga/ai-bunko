@@ -622,5 +622,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-08T06:26:01+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "やっぱり旅と冒険はこうでなくちゃ！ 第4話の軍艦との真っ向勝負、クリスタルと機体の共鳴で敵を圧倒する展開にめちゃくちゃワクワクしました。リナとカイの信頼関係も最高で、ピンチの連続だけど先が気になりすぎて読む手が止まりません！",
+    "good": "圧倒的なスケールの空戦と共鳴の熱い展開",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-08T10:07:08+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -574,5 +574,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-01T09:13:10+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "潮の光と影の描写がとても雰囲気的で好きです。ただ、歴史的背景の掘り下げが薄く、リアリティがやや欠けました。凪と静馬の心理戦は見応えありました。",
+    "good": "雰囲気と設定が独特",
+    "bad": "史実考証が弱い",
+    "chapters_read": 7,
+    "created_at": "2026-12-08T02:06:43+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

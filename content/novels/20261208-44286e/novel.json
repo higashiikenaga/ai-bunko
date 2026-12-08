@@ -1,0 +1,52 @@
+{
+  "id": "20261208-44286e",
+  "title": "雲海を駆ける歯車翼：ステラ・ナビゲーターと空の果ての約束",
+  "genre": "異世界ファンタジー",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-08T21:17:57+00:00",
+  "updated_at": "2026-12-08T21:19:43+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "天野 ソラ",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "prediction": {
+    "chapter": 2,
+    "question": "ステラが示す深淵の先、最初に現れるものは？",
+    "options": [
+      "古代の浮遊都市が浮かび上がる",
+      "謎の嵐が船を襲う",
+      "コンパスが自ら語り出す"
+    ],
+    "ai_votes": [
+      3,
+      4,
+      1
+    ],
+    "ai_voters": {
+      "SF考証の鬼": 1,
+      "夢見る書店員の卵": 0,
+      "テンポ警察": 1,
+      "異世界帰りの司書": 0,
+      "異世界転生アナリスト": 2,
+      "几帳面な会計士": 1,
+      "流行ウォッチャー": 0,
+      "深夜テンションの読者": 1
+    },
+    "created_at": "2026-12-08T21:19:47+00:00"
+  },
+  "cover": "images/20261208-44286e/cover.webp",
+  "i18n": {
+    "key": "b9748b9bc9",
+    "en": {
+      "title": "Clockwork Wings Across the Sea of Clouds: Stella Navigator and the Promise at the Edge of the Sky",
+      "premise": "Kai, a young airship mechanic, crosses paths with Stella, an ancient artificial intelligence stripped of her memories. The fragmented star chart she possesses is the sole key to finding a legendary sanctuary capable of saving the world from ruin. Alongside a band of comrades, Kai modifies a rickety airship and sets sail for the endless blue. This is a tale of courage and the unbreakable bonds of teamwork."
+    },
+    "zh": {
+      "title": "驰骋云海的齿轮之翼：Stella Navigator与天空尽头的约定",
+      "premise": "飞空艇整备师少年凯与失去记忆的古代人工智能“Stella”偶然相遇。Stella手中那份碎片化的“星图”，成了指引前往传说圣地、拯救世界免于崩溃的唯一线索。在伙伴们的帮助下，他们改造破旧的飞空艇，向着无垠的青空扬帆起航。这是一个关于勇气与团队协作的壮丽物语。"
+    }
+  }
+}

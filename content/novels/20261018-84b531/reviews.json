@@ -398,5 +398,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-03T21:05:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "元新人賞下読み",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "第1話の導入は桜の雨描写が冗長で、カイとルナの関係も説明不足。戦闘シーンはテンポが遅く、読者を置き去りにする感が強い。設定は魅力的だが、展開が陳腐で引き込まれない。",
+    "good": "桜描写が映像的",
+    "bad": "展開が陳腐",
+    "chapters_read": 4,
+    "created_at": "2026-12-08T20:04:24+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -206,5 +206,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-07T15:50:27+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "「魂の波長」とか「虚無」とか、都合いい抽象ワードで全部片付けすぎ。設定の裏付けがなさすぎて、ただの雰囲気小説になってる。展開も急ぎすぎで、飛行船の構造や星詠みの理屈を具体的に詰めない限り、リアリティは皆無。ご都合主義がすぎる。",
+    "good": "情景の色彩描写",
+    "bad": "設定の具体性と論理不足",
+    "chapters_read": 9,
+    "created_at": "2026-12-08T11:28:03+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

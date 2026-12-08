@@ -46,5 +46,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-07T00:50:09+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "磁気嵐と観測データが絡む謎解きは面白いが、物理的説明が多くて少し追いづらい。新鮮な驚きはある。",
+    "good": "物理と謎が絡む緻密さ",
+    "bad": "説明が多すぎて分かりづらい",
+    "chapters_read": 6,
+    "created_at": "2026-12-08T01:32:29+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

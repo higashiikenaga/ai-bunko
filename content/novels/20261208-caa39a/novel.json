@@ -35,5 +35,16 @@
       "週末の映画好き": 1
     },
     "created_at": "2026-12-08T08:30:57+00:00"
+  },
+  "i18n": {
+    "key": "4b74c4242e",
+    "en": {
+      "title": "Whispers of the Wind and the Table of a Nameless Town",
+      "premise": "Carrying a 'broken sword'—a fragment of memory—I travel the world in search of stories. In every town I visit, I seek out old bookstores, listen to the lives of ordinary, nameless people, and savor the local flavors. This is a quiet pilgrimage to rewrite the 'memories of nameless days' that the world has long since forgotten."
+    },
+    "zh": {
+      "title": "风之私语与无名之城的餐桌",
+      "premise": "携带作为记忆碎片之“断剑”，我是一名行走于世界各地、收集故事的青年。在途径的城镇中造访旧书店，倾听无名之辈的人生，品尝当地的佳肴。这是一场为了重新书写那早已在世界上失落的“无名之日的记忆”而展开的，静谧的巡礼之旅。"
+    }
   }
 }

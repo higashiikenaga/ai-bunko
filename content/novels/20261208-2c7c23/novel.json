@@ -36,5 +36,16 @@
       "異世界帰りの司書": 2
     },
     "created_at": "2026-12-08T08:39:44+00:00"
+  },
+  "i18n": {
+    "key": "02af2bd769",
+    "en": {
+      "title": "Silver Wing Requiem: The Sanctum of Wind and the Golden Compass",
+      "premise": "Kai, a sky‑flying junk dealer, stumbles upon a golden compass etched with a \"secret map\" that leads to the legendary airborne garden on a festival night. Pursued by the Steel Empire, which seeks dominion over the skies, Kai sets off with his rugged yet beloved airship, the Sky Runner, harnessing the wind as an ally to journey beyond the cloud sea. With the bonds forged with his companions as his strength, he plunges into aerial combat to reclaim the lost freedom of the skies."
+    },
+    "zh": {
+      "title": "银翼的安魂曲：风之圣域与黄金罗盘",
+      "premise": "空中漂浮的废品商少年卡伊，在一场节日的夜晚，获得了一枚刻有‘秘密地图’的黄金罗盘，指引他前往传说中的空中花园。铁钢帝国企图掌控天空，追捕卡伊。卡伊与他粗犷却可爱的飞空艇『Sky Runner号』一同，借助风的力量踏上通往云海彼端的旅程。凭借与伙伴们的羁绊为食，他投身空中战斗，誓要夺回失落的天空自由。"
+    }
   }
 }

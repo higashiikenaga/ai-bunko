@@ -35,5 +35,16 @@
       "毒舌書評ブロガー": 2
     },
     "created_at": "2026-12-08T09:12:27+00:00"
+  },
+  "i18n": {
+    "key": "9fa6632cef",
+    "en": {
+      "title": "The Rose Blooming in the Golden Birdcage",
+      "premise": "Erara, a fallen noblewoman, returns to high society with her family heirloom, the \"Broken Sword.\" Hidden within its scabbard is a \"secret map\" that touches the empire’s taboo. At a dazzling ball she meets the lonely second prince Julian, and as they are swept into a whirl of politics and passion, the two fall in love defying fate."
+    },
+    "zh": {
+      "title": "黄金鸟笼中绽放的玫瑰",
+      "premise": "没落贵族的女儿埃拉拉携带家传宝物——“折剑”，重返社交界。剑鞘中隐藏着触及帝国禁忌的“秘密地图”。在一场华丽舞会上，她遇见孤独的第二王子朱利安，随着政治与热情的漩涡将两人卷入，二人最终在命运面前相爱。"
+    }
   }
 }

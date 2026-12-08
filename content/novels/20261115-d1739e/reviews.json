@@ -94,5 +94,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-05T12:36:40+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "毒舌書評ブロガー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "記憶を売るって語るも、場面は退屈。感情失いの描写は薄く、読後の余韻も無い。物語は歴史設定だけに頼り、主人公の葛藤も浅く、結末は曖昧。読者を引き込む力が足りない。",
+    "good": "情愛失い描写",
+    "bad": "場面退屈・深み欠如",
+    "chapters_read": 4,
+    "created_at": "2026-12-08T16:39:01+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

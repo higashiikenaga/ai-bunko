@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-08T18:19:29+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "カイルとエリスの光の戦いが熱く描かれ、ノクティスの闇が迫る展開が緊張感を高める。だが、文章はやや平凡で深みが足りない気も。",
+    "good": "光と闘いの描写",
+    "bad": "文章が薄い",
+    "chapters_read": 2,
+    "created_at": "2026-12-08T20:45:17+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

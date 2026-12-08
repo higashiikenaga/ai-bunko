@@ -94,5 +94,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-27T03:59:57+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "佐藤がパン屋へメモ届けるだけなのに、店主や警官が一気に聖者化。心理描写は五郎の狂った想像にとどまり、静かさが欠ける。",
+    "good": "独創的な誤解展開",
+    "bad": "派手すぎて余韻が薄い",
+    "chapters_read": 8,
+    "created_at": "2026-12-08T10:44:57+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

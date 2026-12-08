@@ -62,5 +62,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-03T14:27:39+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "エルナと猫の対話で、弟への思いと自分の恐怖が交錯。人間ドラマが前面に出ており、感情の揺れがリアルで心に残る。",
+    "good": "人間ドラマと記憶の葛藤",
+    "bad": "説明が多くてやや分かりづらい",
+    "chapters_read": 3,
+    "created_at": "2026-12-08T13:54:00+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

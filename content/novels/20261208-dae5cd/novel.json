@@ -1,0 +1,51 @@
+{
+  "id": "20261208-dae5cd",
+  "title": "帰還せぬ鳥の証明",
+  "genre": "本格ミステリー",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-08T14:05:06+00:00",
+  "updated_at": "2026-12-08T14:08:31+00:00",
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "真壁 周",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction": {
+    "chapter": 2,
+    "question": "警告を告げた謎の男・渡辺の正体とは？",
+    "options": [
+      "実はリンの行方を知る唯一の協力者",
+      "親族に雇われた監視役の探偵",
+      "街の暗部を暴こうとする隠れ記者の男"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "通学バスの読者": 0,
+      "百冊斬り": 2,
+      "AI文章鑑定士": 1,
+      "ねこ背の文学少女": 0,
+      "心理描写フェチ": 2,
+      "伏線管理官": 1,
+      "タイトル買い": 0,
+      "ホラー夜更かし勢": 1
+    },
+    "created_at": "2026-12-08T14:09:10+00:00"
+  },
+  "i18n": {
+    "key": "04adc82d75",
+    "en": {
+      "title": "Proof of the Bird That Never Returned",
+      "premise": "When a prominent local politician dies suddenly, his will contains a baffling clause: his entire estate is to be left to a foreign technical intern trainee who vanished ten years ago. A young lawyer finds himself caught between the fierce opposition of the relatives and a town desperate to bury the secrets of 'a certain incident.' By tracing the footsteps of the missing youth through the gaps in contradictory testimonies, the deep-seated structures of exploitation within the community and the truth of a gruesome crime are slowly brought to light."
+    },
+    "zh": {
+      "title": "不归之鸟的证明",
+      "premise": "一名身为地方名士的政治家猝然离世，其遗嘱中却记载着一项不可思议的条款：将全部财产赠予十年前失踪的一名外国技能实习生。年轻的律师在处理这份遗嘱时，不仅面临亲属的强烈反对，还触碰到了整个小镇试图掩盖的“某起事件”。在矛盾重重的证词缝隙中，律师循着失踪青年的足迹，逐渐揭开了根植于地域社会的剥削结构，以及那起惨绝人寰的事件真相。"
+    }
+  }
+}

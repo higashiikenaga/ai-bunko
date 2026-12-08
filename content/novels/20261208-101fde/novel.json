@@ -35,5 +35,17 @@
       "冒険譚の旅人": 1
     },
     "created_at": "2026-12-08T05:06:26+00:00"
+  },
+  "cover": "images/20261208-101fde/cover.webp",
+  "i18n": {
+    "key": "0288d34950",
+    "en": {
+      "title": "Nocturne of Smoke in Glass Fragments",
+      "premise": "In a corner of a city where smoke falls like snow, I run a used‑book shop to keep lost memories together. One day, a cursed blueprint of a steam engine arrives—its design turns the soul of anyone who touches it into a glass flower. I chase the fragile, beautiful fragments of memory, and I fall into a night of smoke and oil, glittering like jewels in the abyss."
+    },
+    "zh": {
+      "title": "玻璃碎片中的烟雾夜曲",
+      "premise": "在一座烟雾像雪一样飘落的城市角落，我经营着一家古书店，试图把失落的记忆拼凑在一起。一天，一份诅咒的蒸汽机蓝图送到我手中，它能把触碰者的灵魂变成玻璃花。追寻那脆弱而美丽的记忆碎片，我坠入被烟雾与油污染的夜色深渊，像宝石般闪耀。"
+    }
   }
 }

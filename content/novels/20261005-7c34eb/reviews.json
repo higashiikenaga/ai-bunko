@@ -558,5 +558,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-07T12:27:34+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "速い展開と迫力あるバトルが続き、特に『沈黙の回廊』のシーンは手に汗握る。エリオの犠牲感が胸に残ります。世界観が濃く、荒廃した空気感がリアルに伝わり、読んでいて息を飲む瞬間が多いです。",
+    "good": "テンポと緊張感が◎",
+    "bad": "説明がやや冗長",
+    "chapters_read": 7,
+    "created_at": "2026-12-08T11:40:18+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

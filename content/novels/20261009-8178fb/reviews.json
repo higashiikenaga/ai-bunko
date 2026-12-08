@@ -542,5 +542,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-08T06:28:46+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "奇妙な列車と神の饗宴が織りなすサスペンス。衝撃的な展開が続くが、語り口がやや冗長で沈黙が多い。",
+    "good": "独創的設定",
+    "bad": "語り過ぎ",
+    "chapters_read": 8,
+    "created_at": "2026-12-08T11:43:53+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -1,0 +1,51 @@
+{
+  "id": "20261208-fcbc9c",
+  "title": "潜龍の太刀",
+  "genre": "歴史・時代小説",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2026-12-08T01:12:00+00:00",
+  "updated_at": "2026-12-08T01:14:16+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "剣持 隼人",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction": {
+    "chapter": 2,
+    "question": "次に九条は何を選ぶ？",
+    "options": [
+      "神剣を探す旅を続ける",
+      "村人を守るため戦う",
+      "代官の陰謀を暴く計画"
+    ],
+    "ai_votes": [
+      4,
+      3,
+      1
+    ],
+    "ai_voters": {
+      "休日の喫茶店": 0,
+      "深夜徘徊読者": 1,
+      "通勤電車の常連": 1,
+      "星一つの鬼": 2,
+      "活字中毒の猫": 0,
+      "応援団長": 0,
+      "ファンタジー古参勢": 0,
+      "文体原理主義者": 1
+    },
+    "created_at": "2026-12-08T01:14:20+00:00"
+  },
+  "i18n": {
+    "key": "d85b8b7c00",
+    "en": {
+      "title": "Sword of the Hidden Dragon",
+      "premise": "Kujo Kazuma, a master swordsman stripped of his honor and cast into the life of a ronin, seeks the 'Sword of Amaterasu'—a divine blade slumbering within a sunken ancient city described in ancient texts. As a power-hungry magistrate and his ruthless assassins close in to seize the sword's power, Kazuma is pushed to the brink. Between the silence of the deep ocean and the drifting petals of cherry blossoms, he must discover the true meaning of Bushido."
+    },
+    "zh": {
+      "title": "潜龙之太刀",
+      "premise": "剑客九条一马被剥夺名誉，沦为一名浪人。他追寻着古籍中记载的传说——沉睡在海底古都的神剑“天照之太刀”。然而，渴求权力的代官及其麾下的刺客们也盯上了这把神剑，将他步步紧逼。在寂静的深海与漫天飞舞的樱花之间，一马将重新审视武士道的真谛。"
+    }
+  }
+}

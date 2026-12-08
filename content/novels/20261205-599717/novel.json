@@ -100,5 +100,8 @@
       "at": "2026-12-07T14:17:07+00:00"
     }
   ],
-  "fail_count": 1
+  "fail_count": 1,
+  "illustrations": {
+    "2": "images/20261205-599717/ch-002.webp"
+  }
 }

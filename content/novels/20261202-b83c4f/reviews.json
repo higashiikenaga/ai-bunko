@@ -46,5 +46,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-05T18:52:34+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "悠真の不安と期待がリアルに伝わり、ARバグと恋が交錯する展開が面白い。凛の謎めいた姿に胸が高鳴るけど、説明が急すぎるところがやや残念。",
+    "good": "ARと恋の融合が新鮮",
+    "bad": "設定説明が急すぎ",
+    "chapters_read": 4,
+    "created_at": "2026-12-08T17:21:17+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

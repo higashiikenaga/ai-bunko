@@ -894,5 +894,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-05T12:38:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "膝の痛みと闘いながら不格好なリズムで相手を翻弄するシーンがめっちゃ映像的で、緊張感がすごい。キャラの衝突も胸に響くが、説明的な部分がやや多い。",
+    "good": "映像的な描写が秀逸",
+    "bad": "説明が多くテンポが遅い",
+    "chapters_read": 8,
+    "created_at": "2026-12-08T13:01:40+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

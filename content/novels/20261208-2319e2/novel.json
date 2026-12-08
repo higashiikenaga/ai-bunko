@@ -5,35 +5,81 @@
   "status": "ongoing",
   "target_chapters": 6,
   "created_at": "2026-12-08T12:53:38+00:00",
-  "updated_at": "2026-12-08T12:55:17+00:00",
+  "updated_at": "2026-12-08T13:25:08+00:00",
   "models": [
     "gemma-4-31b-it",
     "gemma-4-26b-a4b-it"
   ],
   "author": "学者 ヘルマン",
+  "prediction_results": [
+    {
+      "chapter": 2,
+      "question": "予報された次の死亡事件はどう展開するか？",
+      "options": [
+        "密室で不可能な死が再現される",
+        "犠牲者の存在自体が消滅していた",
+        "意図的な偽装工作が判明する"
+      ],
+      "ai_votes": [
+        2,
+        4,
+        2
+      ],
+      "ai_voters": {
+        "純文学の亡霊": 1,
+        "星一つの鬼": 1,
+        "週末の長編派": 0,
+        "深夜徘徊読者": 1,
+        "冒険譚の旅人": 2,
+        "推しが尊い民": 0,
+        "活字中毒の猫": 1,
+        "リアリティ警察": 2
+      },
+      "created_at": "2026-12-08T12:56:51+00:00",
+      "answer": 2,
+      "reason": "意図的なデータ抹消の可能性が疑われており、偽装工作に該当するため。",
+      "human_votes": [
+        0,
+        0,
+        0
+      ],
+      "judged_at": "2026-12-08T13:25:51+00:00"
+    }
+  ],
   "prediction": {
-    "chapter": 2,
-    "question": "予報された次の死亡事件はどう展開するか？",
+    "chapter": 3,
+    "question": "区画D-01で検知された予兆の正体は？",
     "options": [
-      "密室で不可能な死が再現される",
-      "犠牲者の存在自体が消滅していた",
-      "意図的な偽装工作が判明する"
+      "物理法則を無視した異常現象",
+      "基地長による隠蔽工作の証拠",
+      "未知の生命体による圧力干渉"
     ],
     "ai_votes": [
-      2,
-      4,
+      3,
+      3,
       2
     ],
     "ai_voters": {
-      "純文学の亡霊": 1,
-      "星一つの鬼": 1,
-      "週末の長編派": 0,
-      "深夜徘徊読者": 1,
-      "冒険譚の旅人": 2,
-      "推しが尊い民": 0,
-      "活字中毒の猫": 1,
-      "リアリティ警察": 2
+      "台詞にうるさい人": 0,
+      "ホラー玄人": 2,
+      "週末の映画好き": 1,
+      "冒険譚の旅人": 0,
+      "新着チェッカー": 1,
+      "寝る前の一話": 0,
+      "SF考察勢": 2,
+      "既視感センサー": 1
     },
-    "created_at": "2026-12-08T12:56:51+00:00"
+    "created_at": "2026-12-08T13:29:26+00:00"
+  },
+  "i18n": {
+    "key": "260259e28b",
+    "en": {
+      "title": "Causal Inconsistency in High-Pressure Environments: Preliminary Investigation Report on the Serial Deaths at Selene Base",
+      "premise": "Within 'Selene,' a deep-sea research hub powered by a colossal steam engine, a series of inexplicable deaths occur, synchronized with the onset of lunar eclipses. Each victim perished within a sealed compartment, killed by pressure fluctuations that defy the laws of physics. Armed only with fragmented operation logs, autopsy records, and contradictory observation data, the investigator must reconstruct the logic behind a meticulously calculated crime."
+    },
+    "zh": {
+      "title": "高压环境下的因果律不整合：关于塞勒涅基地连续死亡事件的初步调查报告",
+      "premise": "在位于深海、由巨大蒸汽机控制的研究据点“塞勒涅”中，发生了一系列与月食同步的不可思议的死亡事件。所有受害者均在密闭区域内，死于物理学上无法解释的压力波动。调查员必须从碎片化的运行日志、检尸记录以及相互矛盾的观测数据中，重新构建出这场经过高度精密计算的犯罪逻辑。"
+    }
   }
 }

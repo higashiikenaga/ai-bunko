@@ -286,5 +286,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-05T18:22:53+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "この群像劇は権力と秘密が絡むサスペンスで、蒸気船と共鳴回路の描写が魅力的。でも、登場人物の内面が薄く、衝動的に進む展開がやや無理。",
+    "good": "蒸気船と共鳴回路の緻密描写",
+    "bad": "キャラの内面が薄い",
+    "chapters_read": 9,
+    "created_at": "2026-12-08T08:06:51+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

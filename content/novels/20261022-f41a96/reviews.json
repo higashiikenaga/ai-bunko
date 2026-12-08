@@ -238,5 +238,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-02T10:28:32+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "子どもの絵本みたいに温かくて、登場人物の心情がほんわかと描かれていて、心がほっこりします。",
+    "good": "心温まる展開",
+    "bad": "やや長い描写",
+    "chapters_read": 8,
+    "created_at": "2026-12-08T02:39:09+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

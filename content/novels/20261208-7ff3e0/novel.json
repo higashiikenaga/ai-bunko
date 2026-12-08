@@ -35,5 +35,17 @@
       "文体原理主義者": 2
     },
     "created_at": "2026-12-08T17:45:08+00:00"
+  },
+  "cover": "images/20261208-7ff3e0/cover.webp",
+  "i18n": {
+    "key": "2dd0b1f369",
+    "en": {
+      "title": "The Lighthouse of Oblivion and the Lingering Scent of Digital Memories",
+      "premise": "In a city where advanced memory backup technology is commonplace, people sustain their lives by selling the memories they no longer need. A young man runs a small repair shop housed in a converted old lighthouse, spending his days working with electronic components and fragments of human recollections. One day, at the 'Memory Market,' he comes across an unclaimed memory: the sound of the tide. In a world of excessive technological progress, it is a memory that awakens the tangible pain and warmth that people have begun to lose."
+    },
+    "zh": {
+      "title": "忘却之灯塔与数字记忆的余香",
+      "premise": "在一个先进的记忆备份技术普及、人们通过出售不需要的记忆来维持生活的城市。主角是一名青年，在由旧灯塔改造的小修理店里，日复一日地处理着电子零件与人们回忆的碎片。某日，他在“记忆市场”中拾到了一段无主之物——“潮汐之声的记忆”。在这个技术过度发达的世界里，这段记忆唤醒了人们正逐渐失去的、名为“真实痛楚与温暖”的触感。"
+    }
   }
 }

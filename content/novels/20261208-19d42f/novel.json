@@ -51,5 +51,16 @@
       "毒舌書評ブロガー": 1
     },
     "created_at": "2026-12-08T17:34:23+00:00"
+  },
+  "i18n": {
+    "key": "2bfb15ea9d",
+    "en": {
+      "title": "Sea Breeze Maintenance Logs: The Forgotten Lighthouses and Our Map",
+      "premise": "As a rookie assigned to a regional conservation center, I begin learning the intricacies of lighthouse maintenance from a group of seasoned engineers. One day, I discover a 'secret nautical chart' hidden in a corner of the warehouse—one that exists in no official record. This discovery sparks a project to relight the region's ancient lighthouses. A story where professional pride and the heartfelt memories of the local community intertwine."
+    },
+    "zh": {
+      "title": "潮风的点检记录：被遗忘的灯塔与我们的地图",
+      "premise": "被分配到地方保全中心的新人“我”，在资深技术人员的指导下，逐渐学习灯塔维护管理的专业知识。某天，我在仓库角落发现了一张不在官方记录中的“秘密海图”，由此开启了一场旨在让地区古老灯塔重新点亮的计划。这是一个关于职业自豪感与当地居民之情交织的故事。"
+    }
   }
 }

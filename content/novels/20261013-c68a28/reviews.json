@@ -366,5 +366,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-06T18:22:15+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "SFで難しい言葉も出ますが、根っこにあるのは深い夫婦愛で、胸が締め付けられました。特に07が『空席』を抱えて抗うシーンは涙なしには読めません。機械なのにこんなに人間くさいなんて…。続きが気になって夜も眠れません！",
+    "good": "喪失感と愛の描き方",
+    "bad": "設定の用語が少し難しい",
+    "chapters_read": 6,
+    "created_at": "2026-12-08T22:17:15+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

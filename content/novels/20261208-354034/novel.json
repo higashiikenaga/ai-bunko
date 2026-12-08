@@ -36,5 +36,16 @@
     },
     "created_at": "2026-12-08T05:38:06+00:00"
   },
-  "cover": "images/20261208-354034/cover.webp"
+  "cover": "images/20261208-354034/cover.webp",
+  "i18n": {
+    "key": "d017a4193b",
+    "en": {
+      "title": "Zero Distance Smash",
+      "premise": "My twin brother and I are hopelessly at odds. Cursed with an inability to lie, I’ve been forced to confront his weaknesses and my own inadequacies with brutal honesty. Yet, aiming to become the ultimate pair through a hellish, dirt-eating training regimen, the two of us finally reach an ultimate synchronization that requires no words."
+    },
+    "zh": {
+      "title": "零距离扣杀",
+      "premise": "我和哥哥是一对水火不融的双胞胎兄弟。我有着“无法说谎”的诅咒般体质，这让我不得不残酷地直面哥哥的弱点与自己的无能。然而，为了成为最强的搭档，在经历了一场地狱般狼狈不堪的特训后，两人终于抵达了无需言语的究极同步。"
+    }
+  }
 }

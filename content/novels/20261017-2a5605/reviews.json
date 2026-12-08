@@ -446,5 +446,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-02T01:53:05+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "甘い描写がリアルでついつい読んでしまうが、物語の進行が遅くてテンポが悪い。キャラは個性はあるが、深みが足りない。さらに、伏線が散らばりすぎて結末に結びつかないと感じた。",
+    "good": "甘い描写がリアル",
+    "bad": "物語の進行が遅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-08T16:03:41+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

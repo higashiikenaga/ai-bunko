@@ -1,0 +1,51 @@
+{
+  "id": "20261209-80ecad",
+  "title": "琥珀色のページと、君を映さない鏡",
+  "genre": "青春恋愛",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-09T10:04:58+00:00",
+  "updated_at": "2026-12-09T10:08:20+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "小春 ことり",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction": {
+    "chapter": 2,
+    "question": "陽葵は、言葉を持たない湊にどう歩み寄る？",
+    "options": [
+      "本を通じて、彼との対話を試みる",
+      "鏡の秘密を問い詰め、距離を縮める",
+      "湊が突然、陽葵にだけ声をかける"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "初見さん": 2,
+      "ラブコメ中毒": 1,
+      "異世界転生アナリスト": 0,
+      "寝る前の一話": 0,
+      "書店員の目": 2,
+      "歴史散歩の人": 0,
+      "朝ドラ好きの主婦": 1,
+      "冒険譚の旅人": 2
+    },
+    "created_at": "2026-12-09T10:09:06+00:00"
+  },
+  "i18n": {
+    "key": "2fd5e8c94f",
+    "en": {
+      "title": "Amber Pages and the Mirror That Doesn't Reflect You",
+      "premise": "At a second-hand bookstore after school, I met a mysterious transfer student who had 'lost his words.' There was a rumor that the old books he held contained the memories of others every time they were read. When I touched the true loneliness he hid—visible only within a mirror—my world began to color in, sweetly and painfully. With every page turned, the distance between us draws closer, only to drift further apart."
+    },
+    "zh": {
+      "title": "琥珀色的书页与不映出你的镜子",
+      "premise": "在放学后的旧书店里，我遇见了一位“失去了语言”的神秘转校生。传闻他所翻阅的古旧书籍中，每次阅读都会寄宿着某个人的记忆。当我触碰到他隐藏在镜中、真实的孤独时，我的世界开始染上甜美而又痛彻心扉的色彩。随着书页的一页页翻开，两人的距离时而靠近，时而疏远。"
+    }
+  }
+}

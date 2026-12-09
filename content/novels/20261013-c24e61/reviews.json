@@ -334,5 +334,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-07T16:58:43+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "レオンとアリアの心臓と音の共鳴シーンが胸に響きました。氷の城の描写も美しく、ゼロ式の緊迫感がたまらないです。クララの機転と熱交換器の描写も圧巻で、全体が蒸気と氷のハーモニーに包まれています。",
+    "good": "共鳴シーンが感動的",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T09:49:00+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -1,0 +1,51 @@
+{
+  "id": "20261209-a0af38",
+  "title": "深海機関のレクイエム",
+  "genre": "スチームパンク冒険",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-09T07:28:54+00:00",
+  "updated_at": "2026-12-09T07:33:53+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "鉄 ハガネ",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction": {
+    "chapter": 2,
+    "question": "巨大な鉄の門の先、一行を待ち受けていたものは？",
+    "options": [
+      "未知の言語で刻まれた警告文",
+      "休眠していた防衛機構の再起動",
+      "かつての仲間との再会"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "深夜の読書灯": 0,
+      "雨の日の積読家": 0,
+      "ファンタジー古参勢": 1,
+      "毒舌書評ブロガー": 2,
+      "書店員の目": 1,
+      "冒険譚の旅人": 1,
+      "ゆるふわSF好き": 2,
+      "異世界転生アナリスト": 0
+    },
+    "created_at": "2026-12-09T07:33:57+00:00"
+  },
+  "i18n": {
+    "key": "d169c5d083",
+    "en": {
+      "title": "Requiem of the Deep Sea Engine",
+      "premise": "Sneaking through the rubble of an undersea city where steam engines roar, we chase the heritage of a lost civilization. At the bottom of the abyss, where hydraulic pipes shriek, slumbers an underground library that will rewrite human history. Breaking through the baring fangs of old-world defense mechanisms, we plunge into the deepest depths alongside our comrades."
+    },
+    "zh": {
+      "title": "深海机关的安魂曲",
+      "premise": "穿梭于蒸汽机轰鸣的海底都市废墟之中，我们追寻着失落文明的遗产。在水压铁管发出悲鸣的深渊底部，沉睡着足以改写人类历史的地下图书馆。突破露出獠牙的旧时代防御机构，我们与伙伴们一同突入最深处。"
+    }
+  }
+}

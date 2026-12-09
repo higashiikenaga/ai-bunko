@@ -974,5 +974,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-30T21:27:35+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "雨の停留所でのデータ同期は映像的に派手だが、感情の描写が薄く必然性に欠ける。蓮の犠牲が突如過剰で、読者に納得させる根拠が足りない。",
+    "good": "ビジュアルと設定は魅力的",
+    "bad": "感情描写が浅い",
+    "chapters_read": 9,
+    "created_at": "2026-12-09T07:18:49+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

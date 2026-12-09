@@ -478,5 +478,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-29T18:19:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "第1～8話はスケール感と緊張感が保たれ、特に第6話の白銀の核での駆け引きが秀逸。ただ、説明が多くてやや読みにくい箇所もあり。。",
+    "good": "スリリングな空戦描写",
+    "bad": "説明過多",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T13:10:13+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -126,5 +126,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-08T11:10:02+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "風に乗った旅と手鏡の少女が織りなす、やさしい冒険。追跡シーンもあるが、日常の温もりが残る。静かな雲の谷でのひとときや、甘いハチミツ島の風味が印象的だ。",
+    "good": "やさしい冒険と温かい雰囲気",
+    "bad": "暗い展開がちょっと多い",
+    "chapters_read": 10,
+    "created_at": "2026-12-09T23:01:43+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

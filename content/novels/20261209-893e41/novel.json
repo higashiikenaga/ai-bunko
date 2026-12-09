@@ -35,5 +35,16 @@
       "伏線回収マニア": 0
     },
     "created_at": "2026-12-09T11:24:24+00:00"
+  },
+  "i18n": {
+    "key": "638d79383a",
+    "en": {
+      "title": "Glass Rain and the Unfinished Promise",
+      "premise": "\"I'm not looking for a culprit. I'm looking for the words from that day—words I thought were lost forever.\" Into a smoke-filled office comes an elderly woman, bringing with her a letter addressed to a man, left behind decades ago on 'Promise Hill.' Amidst the endless rain and the silence following a festival's end, a detective known only as 'I' begins to trace a truth—beautiful yet cruel—buried deep within the city's memories."
+    },
+    "zh": {
+      "title": "玻璃之雨与未完的约定",
+      "premise": "“我要寻找的不是犯人，而是那天本该丢失的，那些话语。”在烟雾缭绕的事务所里，一位老妇人带来了一封信，那是她几十年前遗留在“约定之丘”，写给某个男人的信。在连绵的雨中，在喧嚣散去后的祭典之夜，身为侦探的“我”，将追寻沉在城市记忆深处，那段美丽而残酷的真相。"
+    }
   }
 }

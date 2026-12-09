@@ -622,5 +622,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-25T02:09:08+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 3
+    },
+    "comment": "派手な桃色の幻影から、最後にあの一本の小さな緑に辿り着く流れが本当にいい。レイのぶっきらぼうな独白が、かえって切なさを引き立ててて最高でした。『エラー』が希望になる皮肉な構造に、読後感が心地いいです。",
+    "good": "色彩の対比と静かな余韻",
+    "bad": "王道すぎて展開が読める",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T21:11:55+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -174,5 +174,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-07T23:34:26+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "状況が切羽詰まっているのにルルが常にお腹を空かせていて、その焦りと食欲のギャップの動機がコミカルで納得感があった。黒蜜羊羹の描写もこだわりを感じて面白い。",
+    "good": "動機とコミカルさのバランス",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-09T14:23:26+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

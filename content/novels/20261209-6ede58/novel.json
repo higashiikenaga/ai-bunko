@@ -1,0 +1,50 @@
+{
+  "id": "20261209-6ede58",
+  "title": "蒼天の軌道：渡り鳥の逆襲",
+  "genre": "スポーツ青春",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-09T14:05:53+00:00",
+  "updated_at": "2026-12-09T14:10:07+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "甲斐 走",
+  "prediction": {
+    "chapter": 2,
+    "question": "神代の挑発を受けた湊が、最初に取る行動は？",
+    "options": [
+      "震える足で神代を睨みつける",
+      "陽葵の言葉で再び走り出す",
+      "あえて神代の言葉を無視する"
+    ],
+    "ai_votes": [
+      1,
+      4,
+      3
+    ],
+    "ai_voters": {
+      "ミステリー初心者": 1,
+      "元編集者": 2,
+      "キャラ萌え研究家": 1,
+      "伏線管理官": 0,
+      "闇鍋リーダー": 2,
+      "朝活読書": 1,
+      "毒舌書評ブロガー": 2,
+      "新着チェッカー": 1
+    },
+    "created_at": "2026-12-09T14:10:10+00:00"
+  },
+  "i18n": {
+    "key": "1631391d9b",
+    "en": {
+      "title": "Orbit of the Azure Sky: Counterattack of the Migratory Birds",
+      "premise": "Facing the reigning champions \"Eclipse,\" known for their overwhelming speed and coordination, stands \"Skyway,\" an underdog team led by Minato, a once-broken prodigy. As the league finals kick off on the night of a lunar eclipse, the stadium is wrapped in a feverish, surreal atmosphere. In this ruthless world where only the victors claim the summit, they risk everything on a single, fleeting flight—much like migratory birds."
+    },
+    "zh": {
+      "title": "苍天轨迹：候鸟的反击",
+      "premise": "面对以压倒性速度与默契傲视群雄的王者“日蚀”，曾遭遇挫折的天才少年凑所率领的弱小队伍“天路”向其发起了挑战。在月食之夜举行的联赛决赛上，体育场弥漫着异样的狂热。在这个唯有胜者方能登顶的残酷世界里，他们犹如候鸟一般，将一切赌在了那仅此一次的翱翔之上。"
+    }
+  }
+}

@@ -142,5 +142,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-04T23:34:03+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "時計が感情で止まる設定は情緒的で好きだけど、時間が機械的に凍結する根拠が全く示されず、SF的に納得できません。マルタの茶のシーンは雰囲気が良く、作品全体の温かさは伝わりますが、科学的説得力に欠ける点が目立ちます。",
+    "good": "雰囲気は良い",
+    "bad": "科学的根拠がない",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T04:09:58+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

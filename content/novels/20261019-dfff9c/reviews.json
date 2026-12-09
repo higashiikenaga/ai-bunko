@@ -382,5 +382,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-08T07:48:24+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "雰囲気は濃厚だが、描写が過度で感情移入しにくい。死者の記憶を紙に変える設定は面白いが、展開が単調。",
+    "good": "雰囲気濃厚",
+    "bad": "描写過度",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T21:21:03+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

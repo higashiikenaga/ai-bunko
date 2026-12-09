@@ -94,5 +94,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-05T14:21:11+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "湿った羽音や鏡の遅延描写は怖くて引き込まれたけど、家族や人間関係の温かさがほとんどなくて、感情移入しづらかった。内藤の謎めいた言動は面白いが、展開が急でやや戸惑う。",
+    "good": "内藤の謎と雰囲気",
+    "bad": "家族描写が薄い",
+    "chapters_read": 3,
+    "created_at": "2026-12-09T15:29:47+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

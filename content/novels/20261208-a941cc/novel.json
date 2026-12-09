@@ -1,0 +1,51 @@
+{
+  "id": "20261208-a941cc",
+  "title": "ことのは本屋の、おやすみ前の迷子探し",
+  "genre": "日常ほのぼの",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-08T23:55:24+00:00",
+  "updated_at": "2026-12-08T23:56:54+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "猫柳 すず",
+  "prediction": {
+    "chapter": 2,
+    "question": "蓮見蓮の詩集に隠された手紙の宛先は？",
+    "options": [
+      "古い恋人への未送信ラブレター",
+      "次の列車に乗る謎の客への警告",
+      "店主の過去を映す鏡の中のメッセージ"
+    ],
+    "ai_votes": [
+      3,
+      4,
+      1
+    ],
+    "ai_voters": {
+      "異世界転生アナリスト": 1,
+      "朝ドラ好きの主婦": 0,
+      "ご都合主義ハンター": 2,
+      "拍手係": 0,
+      "新着チェッカー": 1,
+      "文体原理主義者": 1,
+      "ほのぼの愛好会": 0,
+      "流行ウォッチャー": 1
+    },
+    "created_at": "2026-12-08T23:56:57+00:00"
+  },
+  "cover": "images/20261208-a941cc/cover.webp",
+  "i18n": {
+    "key": "c035d4ba13",
+    "en": {
+      "title": "Searching for the Lost at Kotonoha Bookstore: A Bedtime Tale",
+      "premise": "In a quiet bookstore by the station, I welcome a series of peculiar 'lost things.' Sometimes they are forgotten trinkets; other times, letters with no known recipient. From mysterious guests arriving on the final train to visitors who return only once a year like migratory birds—I spend my evenings slowly unraveling the small mysteries they leave behind, one cup of warm tea at a time."
+    },
+    "zh": {
+      "title": "言叶书店的睡前寻物之旅",
+      "premise": "在车站前的一家静谧书店里，店主『我』迎来了许多不可思议的“迷路之物”。它们有时是被人遗忘的物件，有时是不知寄往何处的信笺。这里还有乘坐末班车而来的神秘客，以及一年仅访一次、如候鸟般的人们。在温热的茶香中，我将缓缓解开他们所留下的那些小小谜团。"
+    }
+  }
+}

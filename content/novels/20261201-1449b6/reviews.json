@@ -110,5 +110,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-08T22:41:06+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ご都合主義ハンター",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "星の儀式が運命で決めつけられ、律の抵抗がほぼ無意味に映り、動機が薄い。描写は美しいが展開は都合良すぎ。世界観は独特で陰鬱だが、登場人物が運命に操られるだけで深みが足りず、読後に残る余韻も薄い。残念。",
+    "good": "描写が美しい",
+    "bad": "運命に流され過ぎ",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T16:45:10+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

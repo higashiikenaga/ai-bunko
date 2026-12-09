@@ -606,5 +606,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-07T15:39:24+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "鏡を禁じる設定や血の巡りは神話的だが、現実的な物理法則や因果関係が全く説明されず、無理が目立つ。登場人物の動機も薄く、読者を納得させにくい。",
+    "good": "雰囲気と描写は凝っている",
+    "bad": "科学的根拠が全く欠如",
+    "chapters_read": 9,
+    "created_at": "2026-12-09T01:29:17+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

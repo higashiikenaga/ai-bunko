@@ -254,5 +254,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-24T14:41:49+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "魅力的な舞踏会と黒猫の導きは印象的だが、展開がやや予測しやすく、キャラの深みが足りない。全体的に飽和感を感じる。しかし、音楽と光の比喩は美しく、終盤のクライマックスは緊張感がある。",
+    "good": "舞踏会と黒猫の魅力",
+    "bad": "展開が予測しやすい",
+    "chapters_read": 4,
+    "created_at": "2026-12-09T19:42:56+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

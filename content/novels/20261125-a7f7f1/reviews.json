@@ -78,5 +78,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-07T05:31:35+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 2
+    },
+    "comment": "深夜に掘り当てたけど、雰囲気は最高。特にジャンク屋の描写とか、サイバーパンク特有の退廃感が心地いい。ただ、展開が王道すぎて先が読めすぎるし、5話で完結させるには詰め込みすぎな感があるな。文章力はあるだけに、もう一捻り欲しかった。",
+    "good": "退廃的な世界観の描写",
+    "bad": "設定と展開が王道すぎる",
+    "chapters_read": 5,
+    "created_at": "2026-12-09T02:22:47+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

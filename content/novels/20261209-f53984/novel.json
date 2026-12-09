@@ -1,0 +1,50 @@
+{
+  "id": "20261209-f53984",
+  "title": "演算される孤独と、最果ての終電",
+  "genre": "SF",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-09T06:10:38+00:00",
+  "updated_at": "2026-12-09T06:12:01+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "久遠 アイ",
+  "prediction": {
+    "chapter": 2,
+    "question": "手紙の宛名カイトを追いかけた結果は?",
+    "options": [
+      "カイトは実体化したAI",
+      "廃墟の地下駅で再会",
+      "手紙は誤送信で過去呼び戻"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "几帳面な会計士": 1,
+      "心理描写フェチ": 2,
+      "ほめ上手な先輩": 0,
+      "冒険譚の旅人": 1,
+      "台本読みの声優": 0,
+      "文体原理主義者": 1,
+      "猫舌の読書家": 2,
+      "元編集者": 0
+    },
+    "created_at": "2026-12-09T06:12:02+00:00"
+  },
+  "cover": "images/20261209-f53984/cover.webp",
+  "i18n": {
+    "key": "d754be1acc",
+    "en": {
+      "title": "Computed Solitude and the Last Train at the World's End",
+      "premise": "All of humanity has migrated to a paradise in the cloud, leaving only 'I'—a management AI—behind on Earth. One day, I pick up a 'lost letter,' a physical relic that escaped digitization. Driven by the destination written on this logically worthless scrap of paper, I restart the failing 'last train' and embark on a journey toward the terminus of memories once cherished by humans."
+    },
+    "zh": {
+      "title": "计算出的孤独与世界尽头的末班车",
+      "premise": "全人类都已迁移至云端的乐园，地上只剩下作为管理AI的“我”。某天，我捡到了一封未被数字化、被物理遗留在世间的“遗失信件”。为了追寻那片在逻辑上毫无价值的纸片上所记载的收件地址，我重启了即将停止运行的“末班车”，踏上了前往人类曾经深爱之记忆终点的旅程。"
+    }
+  }
+}

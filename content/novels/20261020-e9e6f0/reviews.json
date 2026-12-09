@@ -286,5 +286,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-07T07:04:47+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "リスの調合所シーンは香りで感情を表現していて好きだけど、全体的に展開がゆっくりすぎて、売れ筋の読者を引きつけにくい印象です。",
+    "good": "温かい絆描写",
+    "bad": "展開が緩慢",
+    "chapters_read": 5,
+    "created_at": "2026-12-09T06:06:59+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "SF考察勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "AIの星図と風晶石の不安定さが物語に緊張を与えているが、冒険の展開がまだ薄く感じる。カイの機械への熱意は魅力的。",
+    "good": "光とAIの融合が印象的",
+    "bad": "結末が曖昧",
+    "chapters_read": 1,
+    "created_at": "2026-12-09T00:26:04+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

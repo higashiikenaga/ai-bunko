@@ -318,5 +318,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-08T02:12:48+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "エリオスが情報に昇華するシーンは壮大だけど、説明が長過ぎて入り込みにくい。カエレンの生存本能もやや説得力に欠け、全体的に哲学的すぎて読者が引き込まれにくい。",
+    "good": "独創的概念",
+    "bad": "タイトルが冗長",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T17:54:02+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

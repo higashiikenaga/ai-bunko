@@ -894,5 +894,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-08T03:57:15+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "森の静かな雰囲気は好きだが、ホラー要素が全く無く、期待していた緊張感が感じられない。キャラクターも表層的。もう少し深みが欲しい。",
+    "good": "心温まる絵描き",
+    "bad": "怖さが足りない",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T08:12:50+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

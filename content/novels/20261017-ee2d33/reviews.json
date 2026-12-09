@@ -382,5 +382,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-08T06:54:46+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "タイトル通りのネオンと雨の雰囲気がすごく好き。第2話の感情ゴミ溜めでの白銀執行官との駆け引きや、雨翁との出会いが新鮮で引き込まれた。主人公の冷徹さとルナのポンコツ感が絶妙に笑える。",
+    "good": "雨の店とAIの謎が魅力",
+    "bad": "文体がやや散漫",
+    "chapters_read": 6,
+    "created_at": "2026-12-09T08:07:44+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

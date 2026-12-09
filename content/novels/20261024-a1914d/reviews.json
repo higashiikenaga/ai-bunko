@@ -206,5 +206,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-09T10:28:07+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元編集者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "星図の動的座標は斬新だが、展開は陳腐で、人物の動機が曖昧。会話はぎこちなく、読んでいるうちに時間が無駄に感じる。読者の期待を裏切り、終盤でのクライマックスは薄っぺらい。",
+    "good": "星図の斬新な設定",
+    "bad": "陳腐な展開と人物深さ不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-09T18:36:38+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

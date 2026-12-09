@@ -174,5 +174,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-29T14:58:01+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "展開はスピーディで蒸気機関の描写は面白いが、演算機＝AIの扱いが陳腐で感情移入しにくいです。特に第7話の灯台起動シーンは映像的に魅力的だが、結末に向かうまでの緊張感が緩く、ハラハラ感が足りない。",
+    "good": "蒸気機関描写が秀逸",
+    "bad": "AI設定が陳腐",
+    "chapters_read": 9,
+    "created_at": "2026-12-09T21:56:59+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -46,5 +46,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-08T12:39:20+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "第2話のニクスとの掛け合いは胸に響くし、雨の中でのレンの葛藤がリアル。でも全体的に家族的温かさが足りず、暗すぎて感情移入がしにくい。",
+    "good": "ニクスの掛け合いが魅力的",
+    "bad": "家族感が全くなく冷酷",
+    "chapters_read": 5,
+    "created_at": "2026-12-09T19:02:09+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

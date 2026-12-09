@@ -52,5 +52,16 @@
     },
     "created_at": "2026-12-09T18:34:48+00:00"
   },
-  "cover": "images/20261209-f467db/cover.webp"
+  "cover": "images/20261209-f467db/cover.webp",
+  "i18n": {
+    "key": "3c9ee25c6b",
+    "en": {
+      "title": "The Heat Haze Map and the Roaring Gears",
+      "premise": "A few years have passed since the reboot of the world. Living under a vast blue sky, Lyra and I chase rumors of the 'Primal Oasis,' said to be the key to controlling the new world's ecosystem. Along the way, we encounter a pair of amnesiac twins and discover that the 'Split Activation Key' in their possession is being hunted by the remnants of the Empire. At the edge of the dust-blown horizon, the fangs of steel are once again pressed against our throats."
+    },
+    "zh": {
+      "title": "阳炎之图与咆哮的齿轮",
+      "premise": "世界重启数年后。在蓝天之下生活的我和莱拉，追寻着关于“原初绿洲”的传闻——据说那是控制新世界生态系统的关键。途中，我们遇到了一对失去记忆的双胞胎，并得知他们持有的“分割启动密钥”正被帝国的残党觊觎。在黄沙漫天的地平线尽头，钢铁之牙再次抵住了我们的咽喉。"
+    }
+  }
 }

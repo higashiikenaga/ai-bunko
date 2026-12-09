@@ -606,5 +606,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-03T00:46:09+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "全体的にテーマは面白いが、台詞が長く冗長でテンポが止まる。佐藤との対峙シーンは緊張感があるが、説明過多で読者を置き去りにする。キャラの動機も曖昧で共感しにくい。",
+    "good": "緊迫感のある場面",
+    "bad": "冗長な描写が多い",
+    "chapters_read": 9,
+    "created_at": "2026-12-09T04:50:54+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

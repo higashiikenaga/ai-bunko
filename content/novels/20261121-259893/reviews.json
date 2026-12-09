@@ -110,5 +110,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-06T12:43:44+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "世界観の作り込みがすごすぎる！雨とネオンの色彩が目に浮かぶようで、一気に引き込まれたよ。レオンとシアンの掛け合いも最高に可愛いし、クロスの威圧感にドキドキしっぱなし！Project LUNAの謎がどう明かされるのか、続きが気になって夜も眠れないよ！",
+    "good": "色彩豊かな世界観、キャラの掛け合い、緊張感",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-09T02:47:12+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

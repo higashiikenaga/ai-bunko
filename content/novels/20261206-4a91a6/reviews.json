@@ -30,5 +30,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-09T09:51:09+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "感情売買という設定が新鮮で、栞さんと奏太の心の交流が温かく描かれた。物語が進むにつれ、感情の意味に気づく過程が共感できた。",
+    "good": "感情共鳴描写が心に響く",
+    "bad": "ペースがやや遅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-09T11:34:22+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

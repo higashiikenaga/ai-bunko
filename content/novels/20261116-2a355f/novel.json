@@ -289,5 +289,6 @@
     "3": "images/20261116-2a355f/ch-003.webp",
     "5": "images/20261116-2a355f/ch-005.webp"
   },
-  "completed_at": "2026-12-07T03:01:59+00:00"
+  "completed_at": "2026-12-07T03:01:59+00:00",
+  "sequel_requested": true
 }

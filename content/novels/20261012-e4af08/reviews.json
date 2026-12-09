@@ -494,5 +494,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-06T09:22:03+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 2,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "設定やメタ展開は凝ってるけど、セリフが全部「説明台本」みたいで不自然。特にソーンの言い回しとか、口に出すとかなり白けるタイプ。報告書形式だから仕方ない面はあるけど、キャラの体温が低すぎて、声優視点だと演じ甲斐がないな。",
+    "good": "読者を巻き込む構成",
+    "bad": "セリフの口調が不自然",
+    "chapters_read": 9,
+    "created_at": "2026-12-09T11:40:59+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

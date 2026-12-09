@@ -126,5 +126,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-05T02:02:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "タイトルは長すぎて目立たない。物語はデジタル設定過多で散漫。キャラも浅く、感情移入しづらい。",
+    "good": "独創的なデジタル遺言設定",
+    "bad": "導入が曖昧で内容が散漫",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T17:23:59+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

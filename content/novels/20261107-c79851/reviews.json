@@ -254,5 +254,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-09T11:36:18+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "父と娘が錆びた刀を通して向き合うシーンが胸に響くし、料理シーンでほっこりした。でも全体的にSF的なワクワク感はなく、私の好みにはちょっと外れたかな。",
+    "good": "感情描写が温かい",
+    "bad": "SF要素がない",
+    "chapters_read": 9,
+    "created_at": "2026-12-09T17:22:54+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

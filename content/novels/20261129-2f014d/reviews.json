@@ -78,5 +78,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-05T18:14:26+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "アルスが記憶の欠片を追いながら自分と向き合う姿が胸に響く。蒸気船の描写や沈黙の領域の緊張感も秀逸だが、文体がやや硬くて読みづらいところがある。",
+    "good": "アルスの成長が感動的",
+    "bad": "文体が硬く読みにくい",
+    "chapters_read": 7,
+    "created_at": "2026-12-09T03:02:50+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

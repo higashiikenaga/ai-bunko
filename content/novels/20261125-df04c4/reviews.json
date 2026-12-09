@@ -110,5 +110,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-07T19:23:31+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "蒸気と情報が交錯する世界観が斬新だ。九条と朝比奈の緊迫感はあるが、物語の展開がやや遅い印象。",
+    "good": "独創的設定",
+    "bad": "展開が遅め",
+    "chapters_read": 5,
+    "created_at": "2026-12-09T15:02:45+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -46,5 +46,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-08T09:25:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "レオとミラの掛け合いが熱くて、ゼファーの奇抜なキャラも抜群に楽しいです。ただ、情報量が多くてやや説明過多に感じました。でも、次の展開が楽しみです。",
+    "good": "レオとミラの掛け合いが最高",
+    "bad": "説明が多くやや冗長",
+    "chapters_read": 3,
+    "created_at": "2026-12-09T15:00:39+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -46,5 +46,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-05T22:14:42+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "最初の街の雰囲気から急に記憶が具現化するシーンまで、予想外の展開が次々に来てドキドキしました。エリアスの学者っぽさとカイルンの荒々しさがうまく対比されていて、読んでいて新鮮な驚きを感じました。",
+    "good": "記憶の書庫の描写が斬新",
+    "bad": "展開がやや急ぎすぎ",
+    "chapters_read": 5,
+    "created_at": "2026-12-09T14:58:40+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

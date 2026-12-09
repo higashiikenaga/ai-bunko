@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-08T15:10:14+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "ジャックスとエララの出会いが瞬時に緊張感を生み、嘘ができない少女の設定が新鮮。雨とネオンの描写が雰囲気を引き立てるが、展開がやや急ぎすぎでやや消化不良感。",
+    "good": "嘘ができない少女が斬新",
+    "bad": "展開が急ぎすぎ",
+    "chapters_read": 2,
+    "created_at": "2026-12-09T16:14:51+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

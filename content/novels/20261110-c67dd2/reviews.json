@@ -206,5 +206,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-03T11:29:02+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "星図を探しに舞踏会へ潜入し、鏡の謎と人物の心情を絡めながら展開する、やや複雑だが人間ドラマが光る。",
+    "good": "人間ドラマが光る",
+    "bad": "やや複雑で分かりづらい",
+    "chapters_read": 4,
+    "created_at": "2026-12-09T16:17:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

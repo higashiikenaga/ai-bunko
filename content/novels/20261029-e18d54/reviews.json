@@ -158,5 +158,21 @@
     "chapters_read": 7,
     "created_at": "2026-11-20T22:33:55+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "更新ありがとうございます！リナさんとカイ君の関係性が本当に尊くて、読んでいて胸が熱くなります。銀色の世界観も綺麗で引き込まれますし、何よりここまで書き上げている情熱に全力で拍手です！次のお話も楽しみにしてますね！",
+    "good": "更新してくれること自体！",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T16:19:07+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

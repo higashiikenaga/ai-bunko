@@ -510,5 +510,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-04T05:32:12+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "第4話の目隠し修行で湊が過去と向き合うシーンや、神崎の圧倒的な砂操作がリアルに描かれていて、緊張感がすごい。だけど、ビーチバレーの設定がやや説明不足で、もう少し練習過程を見たかった。",
+    "good": "目隠し修行の心理描写が秀逸",
+    "bad": "練習描写が足りず設定が薄い",
+    "chapters_read": 8,
+    "created_at": "2026-12-10T21:15:23+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

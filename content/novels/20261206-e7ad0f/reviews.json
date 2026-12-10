@@ -46,5 +46,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-10T05:35:26+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "エイドスとエリアスの、時を超えた魂の共鳴に涙が止まりません……！無機質なAIが『名前を呼ぶ』ことで個に目覚める瞬間の描写が尊すぎて、もう無理。ゼノンとの対立も、論理vs感情の構図が切なくて最高でした。記憶の断片に触れるたび、胸が締め付けられるような感覚になります。",
+    "good": "AIと記憶の主の関係性",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-10T21:26:36+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -12,7 +12,6 @@
   ],
   "author": "渡会 はる",
   "sequel_of": "20261205-6d0eb8",
-  "announce": "sequel",
   "prediction": {
     "chapter": 2,
     "question": "日和の警告を受けた汐恩は、鏡に何を映し出すのか？",
@@ -37,5 +36,16 @@
       "新着チェッカー": 1
     },
     "created_at": "2026-12-10T13:56:50+00:00"
+  },
+  "i18n": {
+    "key": "faf5ba8999",
+    "en": {
+      "title": "Reverberations of the Rain Mirror: A Melody of Unseen Colors",
+      "premise": "Shion, having lost his sight, has begun to adapt to a life where he perceives the world as a series of melodies. But one rainy day, he stumbles upon a mysterious shop housing a mirror that reflects \"lost colors.\" Caught between a desperate longing to see color once more and a desire to cherish his current, imperfect world, Shion begins to rediscover his bond with Hiyori. This is the story of a boy who grew used to losing, learning how to desire once again."
+    },
+    "zh": {
+      "title": "雨镜残响，不可见之色的旋律",
+      "premise": "失去视力的汐恩，正逐渐习惯将世界感知为旋律的生活。直到一个雨天，他误入了一家神秘的店铺，那里有一面能映照出“失落之色”的镜子。在渴望再次见到色彩的执念，与想要爱上如今这个不完美世界的愿望之间，他重新审视起与日和之间的羁绊。这是一个习惯了失去的少年，重新学会如何“渴望”的故事。"
+    }
   }
 }

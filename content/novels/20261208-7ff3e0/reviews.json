@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-09T10:01:47+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "灯台での記憶が揺らぐシーンが胸に刺さった。カイの“壊れたまま持つ”姿勢が新鮮で、ソラの葛藤も共感できた。世界観は緻密だけど、やや説明が冗長なところがある。",
+    "good": "カイの姿勢が新鮮",
+    "bad": "説明がやや冗長",
+    "chapters_read": 3,
+    "created_at": "2026-12-10T12:26:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

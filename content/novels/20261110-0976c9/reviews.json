@@ -174,5 +174,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-02T22:13:21+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "翡翠と黄金が交錯する光景は詩的で胸を打つが、やや冗長な描写が散在し読みにくさも。エリスとジュリアンの感情の揺らぎが印象的。余韻が残る。",
+    "good": "詩的な光景描写が美しい",
+    "bad": "描写が冗長で読みにくい",
+    "chapters_read": 8,
+    "created_at": "2026-12-09T23:37:06+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

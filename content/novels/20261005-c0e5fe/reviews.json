@@ -398,5 +398,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-30T08:22:18+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "密室トリックと渡り鳥の謎にこだわりすぎて、展開が冗長。九条の論理は魅力的だが、感情描写が薄く読者が入りにくい。結末の余韻も薄く、記憶売買という設定は面白いが、全体的に散漫な印象。",
+    "good": "論理的な謎解きが秀逸",
+    "bad": "感情描写が極端に不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-10T19:11:10+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

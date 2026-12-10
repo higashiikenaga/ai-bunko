@@ -286,5 +286,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-10T18:39:16+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "感情シミュレーターで失われた痛みを取り戻す旅が、街の秩序と衝突。海底の記憶に引き込まれつつも、終盤は重くなる。短く区切られた章で読んで眠れそう。",
+    "good": "痛みの再発見とビジュアル描写",
+    "bad": "キャラの深み不足",
+    "chapters_read": 10,
+    "created_at": "2026-12-10T21:52:05+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

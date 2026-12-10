@@ -238,5 +238,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-03T07:54:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "設定考証班",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "「ガベージコレクタ」などの用語を散りばめてるが、中身は都合の良い魔法に過ぎない。懐中時計がOSとして機能する論理的飛躍が酷いし、地の文にBGM指示を入れる演出も没入感を削ぐ。設定の整合性よりエモさを優先しすぎた典型的な作品。",
+    "good": "配信形式を絡めた構成案",
+    "bad": "専門用語の使い方が表面的な点",
+    "chapters_read": 6,
+    "created_at": "2026-12-10T22:00:02+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

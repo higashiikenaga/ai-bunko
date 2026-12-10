@@ -49,5 +49,16 @@
       "ホラー夜更かし勢": 0
     },
     "created_at": "2026-12-10T21:37:52+00:00"
+  },
+  "i18n": {
+    "key": "e25a6992c8",
+    "en": {
+      "title": "The Unslumbering Sacrifice on a Night of Rising Tide",
+      "premise": "On Narumi Island, a colossal stone ruin lies submerged beneath the sea—known as the \"Undersea Shrine\"—and a taboo forbids anyone from sleeping there. To quell the songs that echo from the depths, the villagers perform an \"Awakening Ritual\" once a year on the night the tide rises. Tō, a young man who fled the city, finds himself drawn into a night of strange heat rising from the sea and the villagers' madness that refuses to sleep. Something crawling up from the underwater ruins threatens to swallow the island and the minds of its people."
+    },
+    "zh": {
+      "title": "潮滿夜的未眠祭獻",
+      "premise": "在鳴海島，海底沉沒著一座巨大的石造遺構——被稱為「海之下的社」——並有禁忌禁止任何人於此沉睡。為了平息從海中回響的歌聲，島民每年在潮水滿潮之夜舉行「不眠儀式」。逃離都市的青年透，在祭典之夜被海中升起的奇異熱氣與拒絕沉睡的村民狂亂所吸引，漸漸陷入其中。從海底遺跡中爬升的「某物」正吞噬著島嶼與人們的意識。"
+    }
   }
 }

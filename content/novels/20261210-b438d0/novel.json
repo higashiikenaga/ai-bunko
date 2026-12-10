@@ -35,5 +35,16 @@
     },
     "created_at": "2026-12-10T01:15:41+00:00"
   },
-  "cover": "images/20261210-b438d0/cover.webp"
+  "cover": "images/20261210-b438d0/cover.webp",
+  "i18n": {
+    "key": "97545251d3",
+    "en": {
+      "title": "Singularity of Steam Pressure Laws",
+      "premise": "Elio, a scrap collector, picks up an unidentified radio broadcast that can only be heard in the silence of dawn. The signal is a logically impossible distress call from the 'Forbidden Engine Room,' said to be located in the city's lowest depths. Using forbidden parts obtained from a black market shop that opens only on rainy days, he embarks on a perilous journey to breach the city's vertical structure."
+    },
+    "zh": {
+      "title": "蒸汽压律的奇点",
+      "premise": "废品回收商埃利奥在黎明时分的寂静中，接收到了一段身份不明的无线电广播。那信号竟是来自传闻中位于城市最底层的“禁忌机房”发出的、在逻辑上绝不可能存在的求救信号。凭借在仅在雨天开张的黑市商店中获得的禁忌零件，他踏上了一场突破城市垂直结构的危险旅程。"
+    }
+  }
 }

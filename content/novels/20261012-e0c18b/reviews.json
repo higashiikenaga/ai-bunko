@@ -494,5 +494,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-05T04:37:09+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "凪が蜂蜜を手にした瞬間の光や、パン雲が漂うシーンがとても心に残ります。カイトの切ない視線やシオンの毒舌が、静かな余韻を作り出してくれました。",
+    "good": "蜂蜜の描写と匂いが鮮やか",
+    "bad": "展開がやや派手過ぎ",
+    "chapters_read": 7,
+    "created_at": "2026-12-10T01:36:22+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

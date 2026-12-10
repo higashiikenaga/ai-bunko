@@ -270,5 +270,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-06T15:44:47+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "「夜の帳」や「時間が止まったかのように」とか、AIが好む手垢のついた表現が多すぎて読んでいてあくびが出る。雰囲気作りへの執着が激しすぎて、文章に体温が全くない。設定の盛り方も強引で、日常ほのぼのを装った型どおりの物語に成り下がっている。",
+    "good": "展開のテンポは悪くない",
+    "bad": "既視感だらけのAI的文体",
+    "chapters_read": 10,
+    "created_at": "2026-12-10T08:34:45+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

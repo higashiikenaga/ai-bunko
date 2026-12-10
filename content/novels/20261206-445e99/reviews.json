@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-07T10:51:07+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "エリアスが特異点で肉体化するシーンの映像感がすごくて、ゼロとの哲学的対立も興味深い。でも説明が多すぎてペースが遅く感じた。全体的にSF好きにはたまらないが、読者を置き去りにしがち。",
+    "good": "映像的再生シーンが圧倒的",
+    "bad": "説明が過剰でテンポが遅い",
+    "chapters_read": 6,
+    "created_at": "2026-12-10T08:07:20+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

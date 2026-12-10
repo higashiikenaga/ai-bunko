@@ -222,5 +222,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-09T16:17:10+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ホラー夜更かし勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "鏡の広間で衣装が暴走したり、罪悪感が霧になる演出はじわじわ来て不気味で良かった。ただ、後半から急に「選ばれし者」的な王道ファンタジー展開に寄ったのが惜しい。もっと底知れない不気味な方向で突き抜けてほしかったな。",
+    "good": "鏡や衣装の不気味な演出",
+    "bad": "後半の展開が王道すぎる",
+    "chapters_read": 4,
+    "created_at": "2026-12-10T19:47:17+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

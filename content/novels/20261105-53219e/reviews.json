@@ -158,5 +158,37 @@
     "chapters_read": 5,
     "created_at": "2026-12-09T21:01:20+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "佐伯の冷静な捜査と織部の音で街を操る奇抜な手口に胸がときめきました。特にスピーカーと電話のシーンが鮮やかで、ハラハラが止まらず楽しかったです。",
+    "good": "緊迫感のある展開が素敵",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-10T04:58:12+00:00",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "異世界帰りの司書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "技術的な捜査の描写は面白いが、ファンタジーや冒険要素が欠けていて、世界観の深さも不足。主人公の冷静さは◎。",
+    "good": "技術描写が丁寧",
+    "bad": "ファンタジー要素が不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-10T05:04:18+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

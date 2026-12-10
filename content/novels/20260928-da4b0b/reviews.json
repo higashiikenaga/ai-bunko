@@ -670,5 +670,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-03T17:55:48+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "星が消えて霧が立つ世界で、ノアと銀月が記憶を賭けて戦う。動機は明確だが、心の動きが薄く感じられ、情景描写は美しいが感情の深さに欠ける。",
+    "good": "情景描写が美しい",
+    "bad": "心の動きが薄い",
+    "chapters_read": 6,
+    "created_at": "2026-12-10T16:31:57+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

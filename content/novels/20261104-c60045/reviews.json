@@ -270,5 +270,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-09T20:07:27+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "感情シミュレーターの世界に没入できる一方、家族の温かさを感じられず、物語が重く感じた。カイの苦悩は共感できるが、設定が難解で読みづらい。",
+    "good": "情の深さと苦悩描写が秀",
+    "bad": "設定が難解で読みづらい",
+    "chapters_read": 10,
+    "created_at": "2026-12-10T18:39:16+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

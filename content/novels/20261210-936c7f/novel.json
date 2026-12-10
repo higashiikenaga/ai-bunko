@@ -51,5 +51,17 @@
       "タイトル買い": 1
     },
     "created_at": "2026-12-10T16:57:45+00:00"
-  }
+  },
+  "i18n": {
+    "key": "890d924f00",
+    "en": {
+      "title": "Synchronicity Bug: Festival of Oblivion",
+      "premise": "In a city ruled by a market where memories are traded as currency, a memory cleaner discovers an 'ownerless memory' one night. It is a forbidden code capable of redefining the world, designed to activate only during a city-wide virtual festival. Faced with the choice between a blissful virtual lie and a cruel reality, he embarks on a journey to reclaim his lost sense of self in a world drowned in noise."
+    },
+    "zh": {
+      "title": "同步率Bug：忘却之祝祭",
+      "premise": "在记忆被当作货币交易的市场所支配的城市中，身为“记忆清扫人”的主角在某个夜晚拾到了一段“无主的记忆”。那是只有在卷入全城的虚拟祭礼之夜才会启动的、旨在重新定义世界的禁忌代码。是虚假的幸福虚拟世界，还是残酷真实的现实？在被噪点涂抹的世界中，他踏上了找回失落之“自我”的旅程。"
+    }
+  },
+  "cover": "images/20261210-936c7f/cover.webp"
 }

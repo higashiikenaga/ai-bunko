@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-08T18:02:21+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "灯台の清掃から始まり、手に入れた古い地図で謎が浮上する。メンターとのやり取りがリアルで、技術の説明も細かい。",
+    "good": "実技描写が丁寧",
+    "bad": "ファンタジー要素がない",
+    "chapters_read": 1,
+    "created_at": "2026-12-10T17:23:46+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

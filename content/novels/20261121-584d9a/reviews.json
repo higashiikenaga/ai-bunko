@@ -190,5 +190,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-09T02:20:34+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "海底の熱水と重力波を舞台にした極限サーフィンが魅力。カイの嘘をつけない呪いが緊張感を増すが、描写が重すぎて流れが止まることがある。",
+    "good": "独特の海底スポーツ設定",
+    "bad": "描写が過度で読みにくい",
+    "chapters_read": 9,
+    "created_at": "2026-12-10T23:20:22+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

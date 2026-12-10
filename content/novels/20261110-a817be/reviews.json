@@ -222,5 +222,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-08T16:05:37+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "アルドが記憶と引き換えに鏡神に挑むシーンは壮大だが、感情描写が過剰で心に残りにくい。リッカの純粋な笑顔が唯一の救いだった。",
+    "good": "リッカの純粋さが光る",
+    "bad": "感情描写が過剰",
+    "chapters_read": 9,
+    "created_at": "2026-12-10T23:16:08+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

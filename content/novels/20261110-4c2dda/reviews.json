@@ -158,5 +158,21 @@
     "chapters_read": 8,
     "created_at": "2026-11-29T14:20:11+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "活字中毒の猫",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "一花と如月のやり取りが軽快で楽しいし、月食のシーンの比喩が光ってる。でも展開がやや定番で、もう少しリズムが欲しい。特に蓮の毒舌がツッコミと相まってテンポが抜群。",
+    "good": "軽快な掛け合い",
+    "bad": "展開がやや定番",
+    "chapters_read": 6,
+    "created_at": "2026-12-10T06:13:29+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

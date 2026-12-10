@@ -190,5 +190,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-02T23:26:14+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "壮大な宇宙戦と哲学的対話が魅力的だけど、情報量が多くて区切りが長く感じる。エピソードが密すぎて眠りにくいかも。でも最後の余韻は意外に落ち着く。",
+    "good": "緊迫感ある戦闘描写",
+    "bad": "長さと情報量が多すぎ",
+    "chapters_read": 5,
+    "created_at": "2026-12-10T04:16:13+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -654,5 +654,21 @@
     "chapters_read": 11,
     "created_at": "2026-12-10T02:00:04+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "深夜に読んだらエモすぎて泣いた…！展開早くて一気に読めちゃうし、料理で感覚を取り戻す演出が最高に盛り上がりますね。カエルさんのツンデレ感もいいし、最深部で何が起きるのか気になりすぎて夜も眠れません！",
+    "good": "食と記憶の演出と疾走感",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-10T04:50:08+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

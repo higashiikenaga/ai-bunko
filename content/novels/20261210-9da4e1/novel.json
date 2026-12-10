@@ -1,0 +1,51 @@
+{
+  "id": "20261210-9da4e1",
+  "title": "正直すぎる司書は、地下図書館で聖人として崇められる",
+  "genre": "日常ほのぼの",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-10T04:25:31+00:00",
+  "updated_at": "2026-12-10T04:28:39+00:00",
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gemma-4-31b-it"
+  ],
+  "author": "真鍋 コト",
+  "prediction": {
+    "chapter": 2,
+    "question": "次回、佐藤の正直すぎる言動はどう展開する？",
+    "options": [
+      "崇拝者が増え、さらに状況が悪化する",
+      "彼の本性を暴こうとする人物が現れる",
+      "呪いが突然解け、嘘をつけるようになる"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "ゆるふわSF好き": 2,
+      "リアリティ警察": 1,
+      "文体原理主義者": 2,
+      "ハッピーエンド信者": 0,
+      "朝ドラ好きの主婦": 0,
+      "毒舌書評ブロガー": 1,
+      "猫舌の読書家": 0,
+      "締切の鬼編集": 1
+    },
+    "created_at": "2026-12-10T04:30:37+00:00"
+  },
+  "i18n": {
+    "key": "ae5b35b1da",
+    "en": {
+      "title": "The Too-Honest Librarian is Revered as a Saint in the Underground Library",
+      "premise": "Sato is an unlucky young man cursed with a peculiar affliction: he is physically unable to tell a lie. When he is assigned to the city hall's underground library, his blunt—and often rude—honesty is unexpectedly misinterpreted by those around him as a \"noble pursuit of truth\" or \"guidance filled with deep compassion.\" While Sato is simply speaking his mind, he finds himself unexpectedly worshipped as the spiritual pillar of the community. This is a heartwarming tale of a comedy of errors and a chain of misunderstandings."
+    },
+    "zh": {
+      "title": "過於正直的圖書管理員在地下圖書館被崇拜為聖人",
+      "premise": "不幸的青年佐藤中了「無法撒謊的詛咒」，被分配到了市政府的地下圖書館。然而，他那過於率直（甚至有些失禮）的發言，卻被周圍的人擅自解讀為「對高潔真理的追求」或「充滿深切慈愛的指點」。明明只是在誠實地說話，回過神來他竟成了當地社會的精神支柱——這是一個關於誤會連鎖的溫馨故事。"
+    }
+  },
+  "cover": "images/20261210-9da4e1/cover.webp"
+}

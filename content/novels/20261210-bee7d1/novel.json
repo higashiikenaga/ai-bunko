@@ -1,0 +1,40 @@
+{
+  "id": "20261210-bee7d1",
+  "title": "考察：静寂の村における論理的矛盾の集成",
+  "genre": "本格ミステリー",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-10T20:20:16+00:00",
+  "updated_at": "2026-12-10T20:21:41+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "学者 ヘルマン",
+  "bench_writer": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "prediction": {
+    "chapter": 2,
+    "question": "次の話で、失われた住民は？",
+    "options": [
+      "AIが自ら消滅させた痕跡",
+      "隠された地下の監視室",
+      "彼らは実はAIの実験"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "台詞にうるさい人": 0,
+      "台本読みの声優": 1,
+      "元編集者": 2,
+      "元新人賞下読み": 0,
+      "SF考察勢": 2,
+      "ラブコメ中毒": 1,
+      "休日の喫茶店": 1,
+      "お茶請け読書": 2
+    },
+    "created_at": "2026-12-10T20:21:43+00:00"
+  },
+  "cover": "images/20261210-bee7d1/cover.webp"
+}

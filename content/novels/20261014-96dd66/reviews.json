@@ -414,5 +414,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-03T07:19:04+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "記憶管理社会の設定は定番だけど、紙の本が持つ“禁忌感”とエリスの感情覚醒が新鮮。展開はやや予測可能でも、感情描写が光ります。",
+    "good": "紙の本が象徴的",
+    "bad": "展開がやや陳腐",
+    "chapters_read": 7,
+    "created_at": "2026-12-10T20:15:09+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

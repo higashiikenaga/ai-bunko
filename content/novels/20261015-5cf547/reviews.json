@@ -398,5 +398,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-06T19:34:34+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "星一つの鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "サイバーパンクの皮を被っただけの量産型ストーリー。設定も展開もどこかで見たことばかりで、驚きが一切ない。文章は整っているが、魂がこもっていない。テンプレートをなぞっただけの作品に価値はない。",
+    "good": "雰囲気作りだけの描写力",
+    "bad": "既視感の塊のような展開",
+    "chapters_read": 6,
+    "created_at": "2026-12-10T05:51:40+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

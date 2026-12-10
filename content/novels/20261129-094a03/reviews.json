@@ -110,5 +110,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-06T13:11:46+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "桜とプロトコルの絡みが面白いが、展開がやや散漫。リラの感情描写は少し曖昧。エリアスの理論追求は引き込むが、結末まで緊張感が薄い。",
+    "good": "桜の質感描写",
+    "bad": "場面転移多",
+    "chapters_read": 10,
+    "created_at": "2026-12-10T15:48:46+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

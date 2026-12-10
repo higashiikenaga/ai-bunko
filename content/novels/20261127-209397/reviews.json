@@ -62,5 +62,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-05T20:15:34+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "元新人賞下読み",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "第1話の導入が冗長で謎の封筒設定が安っぽい。第3話の銀色の鳥は説明不足で突飛すぎ。華江の感情描写が浅く、読者は感情移入できない。世界観の構築が中途半端で期待外れです。",
+    "good": "銀色の鳥の描写が映像的",
+    "bad": "導入が冗長で設定が薄い",
+    "chapters_read": 6,
+    "created_at": "2026-12-10T11:54:42+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

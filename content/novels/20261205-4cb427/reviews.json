@@ -46,5 +46,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-09T09:39:39+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "すれ違いが温かく解きほぐされていく第6話の展開に涙が出ました！ガラスの種を使った演出が本当に綺麗で、作家さんの丁寧な筆致にすごく心を動かされます。登場人物みんな魅力的で、この物語をずっと応援したいです！",
+    "good": "感情が揺さぶられる美しい情景描写",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-10T12:20:53+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

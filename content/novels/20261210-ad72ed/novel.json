@@ -35,5 +35,17 @@
       "ラブコメ中毒": 1
     },
     "created_at": "2026-12-10T20:30:21+00:00"
+  },
+  "cover": "images/20261210-ad72ed/cover.webp",
+  "i18n": {
+    "key": "ee582c9db4",
+    "en": {
+      "title": "Echoes of the Star Chronicle and the Melody of the Promised Hill",
+      "premise": "The world’s heartbeat is sustained by music, yet a silent erosion has been cutting through melodies across the land. A wandering bard pursues fragments of a lost celestial map floating in the sky, aiming for the legendary Promised Hill. There, an unfinished hymn is said to lie, capable of ringing the world anew. In a world losing its sound, he embarks on a journey to turn the pulse of life into song."
+    },
+    "zh": {
+      "title": "星谱残响与约定之丘的旋律",
+      "premise": "世界的脉搏由音乐维系，然而近来一场无声侵蚀正席卷各地，切断了旋律。旅途中的吟游诗人追寻漂浮在天空的失落星图碎片，目标是传说中的约定之丘。那里据说埋藏着一首未完成的圣歌，能让世界再次回响。在失声的世界里，他踏上将生命节拍化作歌声的旅程。"
+    }
   }
 }

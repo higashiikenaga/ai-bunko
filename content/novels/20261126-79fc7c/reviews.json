@@ -46,5 +46,21 @@
     "chapters_read": 1,
     "created_at": "2026-11-29T03:01:57+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "サクサク読めるし展開が早くていい感じ！高木さんと橘のコンビが頑張ってるし、黒沢課長の嫌な感じが絶妙で続きが気になります。3話ラストの拘束とか、いいところで切るから通勤中に読むのにぴったりだわ。",
+    "good": "テンポが良くて飽きない",
+    "bad": "設定が王道すぎるかも",
+    "chapters_read": 3,
+    "created_at": "2026-12-10T21:07:31+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -36,5 +36,16 @@
     },
     "created_at": "2026-12-10T20:21:43+00:00"
   },
-  "cover": "images/20261210-bee7d1/cover.webp"
+  "cover": "images/20261210-bee7d1/cover.webp",
+  "i18n": {
+    "key": "81935b1aad",
+    "en": {
+      "title": "Analysis: The Compilation of Logical Contradictions in the Silent Village",
+      "premise": "Ten years ago, the \"Festival Night Group Disappearance Incident\" occurred and remained unsolved. Scholars in later generations reconstruct the case from fragmented logs and memoirs. The mystery of residents vanishing from a locked chapel hides a \"logically lost\" state of the management AI and a cunning murder plan by a human exploiting it. Readers decipher the provided documents and resolve logical contradictions to uncover the truth."
+    },
+    "zh": {
+      "title": "考察：静寂村庄中的逻辑矛盾汇编",
+      "premise": "十年前发生的“祭典之夜集体失踪案”至今未解。后世学者从零散的日志与手记中重建事件。住民从封闭礼拜堂消失的谜团，隐藏在管理AI的“逻辑迷失”状态与一名人类利用其进行的巧妙谋杀计划之中。读者通过阅读所提供的资料，解开逻辑矛盾，最终揭示真相。"
+    }
+  }
 }

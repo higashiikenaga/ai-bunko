@@ -1,11 +1,5 @@
 [
  {
-  "status": "none",
-  "created_at": "2026-11-08T07:01:29+00:00",
-  "edges": 162,
-  "model": "gemini-3.5-flash-lite"
- },
- {
   "status": "candidate",
   "trend": "文章の勢いと熱量、対照的なキャラ造形と熱い筆致",
   "origin": "紅蓮のドリブル・フライト",
@@ -645,6 +639,12 @@
   "confidence": "low",
   "created_at": "2026-12-09T15:08:56+00:00",
   "edges": 165,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "none",
+  "created_at": "2026-12-10T04:06:29+00:00",
+  "edges": 163,
   "model": "gemini-3.5-flash-lite"
  }
 ]

@@ -190,5 +190,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-06T21:45:59+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "全体的に雰囲気が重く、暗い描写が多いので日常系が好きな自分には辛いです。ただ、設定や描写は緻密で不気味さが際立っています。",
+    "good": "設定が緻密で独特",
+    "bad": "暗さが強すぎる",
+    "chapters_read": 4,
+    "created_at": "2026-12-10T14:37:14+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

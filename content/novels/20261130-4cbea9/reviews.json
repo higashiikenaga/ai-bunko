@@ -94,5 +94,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-07T01:10:48+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "設定は独創的だが、途中で読者を引き込むためのテンポが欠けている。戦闘描写が淡白でテンポ不足。",
+    "good": "リナの機知と独創的設定",
+    "bad": "戦闘描写が淡白でテンポ不足",
+    "chapters_read": 6,
+    "created_at": "2026-12-10T22:22:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

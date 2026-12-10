@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-09T04:01:02+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "葵と湊の微妙な距離感や懐中時計の象徴的な描写は好みだが、日常描写が冗長でテンポが遅く、読了までの期待感が薄い。全体的に雰囲気は好きだが、物語の進行が緩やかすぎて引き込まれにくい。",
+    "good": "雰囲気と描写が丁寧",
+    "bad": "展開が遅く新鮮さに欠ける",
+    "chapters_read": 3,
+    "created_at": "2026-12-10T06:56:05+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

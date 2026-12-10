@@ -46,5 +46,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-09T12:52:32+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "静かに揺れる心理描写が心に響く。エナと双子の微妙な距離感が丁寧に描かれ、余韻が残る。",
+    "good": "心理描写と余韻が◎",
+    "bad": "アクションがやや多い",
+    "chapters_read": 7,
+    "created_at": "2026-12-10T00:07:35+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

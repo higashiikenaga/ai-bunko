@@ -270,5 +270,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-07T14:05:17+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "ノクトピアの落下で始まる音と闇の旅が斬新。キャラの葛藤はリアルだが、展開がやや混乱しやすい。特にライラの旋律が描く音響世界は感動的。だが、物語の起伏が予測しづらい点が残る。",
+    "good": "独創的世界観",
+    "bad": "展開がやや混乱しやすい",
+    "chapters_read": 6,
+    "created_at": "2026-12-11T03:19:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

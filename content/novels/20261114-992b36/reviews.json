@@ -126,5 +126,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-10T12:12:36+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 2,
+      "writing": 2,
+      "originality": 1
+    },
+    "comment": "型に嵌まった娯楽小説の域を出ない。都合よく時間を止める猫など、安易な解決策に頼りすぎだ。装飾過剰な文体で文学を気取っているが、内実には必然性がなく、ただ記号的な展開をなぞっているに過ぎない。空虚な追想劇だ。",
+    "good": "風景描写の色彩感",
+    "bad": "物語の必然性の欠如",
+    "chapters_read": 6,
+    "created_at": "2026-12-11T05:53:52+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

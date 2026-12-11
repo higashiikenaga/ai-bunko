@@ -350,5 +350,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-10T03:09:03+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 1,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "八五郎の無駄な熱血語りや、市松の謎めいた存在が淡白で、記憶売却の設定も浅く、感情描写に説得力がない。鍋を囲んで大根を押し込むシーンは、情け深さを演出しすぎて嘘っぽく、読者を置き去りにする。",
+    "good": "情の揺れが描かれる",
+    "bad": "設定が陳腐で説得力欠如",
+    "chapters_read": 8,
+    "created_at": "2026-12-11T05:45:23+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

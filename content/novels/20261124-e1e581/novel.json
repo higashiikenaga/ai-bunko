@@ -410,5 +410,8 @@
     }
   ],
   "fail_count": 0,
-  "completed_at": "2026-11-28T02:22:34+00:00"
+  "completed_at": "2026-11-28T02:22:34+00:00",
+  "illustrations": {
+    "10": "images/20261124-e1e581/ch-010.webp"
+  }
 }

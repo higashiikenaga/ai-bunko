@@ -302,5 +302,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-07T10:17:21+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "時代劇かと思ったら、地下に巨大な歯車の装置があるなんてワクワクします！三郎さんの圧倒的な強さと、久我の理屈っぽさがいい対比になってて読みやすかったです。あの蒸気機関の不気味な感じ、SFっぽくて最高に好きです！",
+    "good": "蒸気機関×時代劇のワクワク感",
+    "bad": "理屈の言い合いが少し長いかも",
+    "chapters_read": 6,
+    "created_at": "2026-12-11T12:04:12+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

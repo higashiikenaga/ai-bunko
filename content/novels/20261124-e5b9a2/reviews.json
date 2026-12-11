@@ -94,5 +94,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-05T12:07:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "湊と栞の絆や詠美への想いが織り成すサイコホラー。推しできるキャラが多く、心に刺さる描写が魅力。海と砂漠の対比で緊張感が倍増し、伏線も巧妙に回収される点が印象的。",
+    "good": "詠美と栞の関係魅力",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-11T10:08:59+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

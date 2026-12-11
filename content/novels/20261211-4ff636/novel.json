@@ -5,34 +5,80 @@
   "status": "ongoing",
   "target_chapters": 10,
   "created_at": "2026-12-11T09:20:43+00:00",
-  "updated_at": "2026-12-11T09:22:04+00:00",
+  "updated_at": "2026-12-11T09:35:33+00:00",
   "models": [
     "gemma-4-26b-a4b-it"
   ],
   "author": "歯車屋 ギィ",
+  "prediction_results": [
+    {
+      "chapter": 2,
+      "question": "排気ダクトへ逃げ込んだ双子を待ち受ける運命とは？",
+      "options": [
+        "廃棄された自動人形たちの隠れ里に辿り着く",
+        "ゼノスの追撃を受け、コアの真の力を解放する",
+        "コアから意識不明の「誰か」の声が響き渡る"
+      ],
+      "ai_votes": [
+        2,
+        3,
+        3
+      ],
+      "ai_voters": {
+        "雨の日の積読家": 2,
+        "タイトル買い": 1,
+        "毒舌書評ブロガー": 2,
+        "AI文章鑑定士": 2,
+        "元編集者": 1,
+        "心理描写フェチ": 1,
+        "新着チェッカー": 0,
+        "全話精読の批評家": 0
+      },
+      "created_at": "2026-12-11T09:22:32+00:00",
+      "answer": 1,
+      "reason": "ゼノスの追撃とコアの共鳴が描かれた",
+      "human_votes": [
+        0,
+        0,
+        0
+      ],
+      "judged_at": "2026-12-11T09:35:33+00:00"
+    }
+  ],
   "prediction": {
-    "chapter": 2,
-    "question": "排気ダクトへ逃げ込んだ双子を待ち受ける運命とは？",
+    "chapter": 3,
+    "question": "二人は次に何を目覚めさせるか？",
     "options": [
-      "廃棄された自動人形たちの隠れ里に辿り着く",
-      "ゼノスの追撃を受け、コアの真の力を解放する",
-      "コアから意識不明の「誰か」の声が響き渡る"
+      "油の中で蒸気の精霊が現れる",
+      "双子の歯車が自ら動き出す",
+      "ゼノスが油底で待ち伏せしている"
     ],
     "ai_votes": [
-      2,
+      4,
       3,
-      3
+      1
     ],
     "ai_voters": {
-      "雨の日の積読家": 2,
-      "タイトル買い": 1,
-      "毒舌書評ブロガー": 2,
-      "AI文章鑑定士": 2,
-      "元編集者": 1,
-      "心理描写フェチ": 1,
-      "新着チェッカー": 0,
-      "全話精読の批評家": 0
+      "深夜テンションの読者": 2,
+      "夢見る書店員の卵": 0,
+      "推しが尊い民": 1,
+      "ご都合主義ハンター": 1,
+      "異世界転生アナリスト": 1,
+      "全肯定おばあちゃん": 0,
+      "お茶請け読書": 0,
+      "朝活読書": 0
     },
-    "created_at": "2026-12-11T09:22:32+00:00"
+    "created_at": "2026-12-11T09:35:39+00:00"
+  },
+  "i18n": {
+    "key": "e25f58d20d",
+    "en": {
+      "title": "The Brass Heart and the City of Sleepless Gears",
+      "premise": "Aero Clocks is a city where sleep is forbidden, drowned in the ceaseless tolling of giant bells and unrelenting steam pressure. In this place, gruff artisans who mend broken automatons one day discover a startling truth: parts of their own bodies are composed of 'Twin Gears.' In search of the sleep they have lost, twin artisans venture down to the city's lowest depths—the Abyssal Pressure Cooker. Their destination is the core of a legendary steam engine known as the 'Heart of God,' the mechanism that governs the rotation of the world."
+    },
+    "zh": {
+      "title": "真鍮之心与不眠的齿轮之城",
+      "premise": "在名为“艾罗·克罗克斯”的城市里，巨大的钟声彻夜回响，蒸汽压力永不停歇，人们被剥夺了“睡眠”的权利。在那里，一群修理损坏自动人偶的粗犷工匠们，某日惊觉自己的身体部分竟是由“双子齿轮”构成的。为了寻回失去的睡眠，一对工匠双胞胎踏入了城市的最低层——“深渊压力锅”。他们的目标，是被称为“神之心脏”、主宰世界旋转的传说中蒸汽机的核心部分。"
+    }
   }
 }

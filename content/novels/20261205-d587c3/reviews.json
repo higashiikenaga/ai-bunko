@@ -78,5 +78,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-11T07:10:38+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "雨音の蒐集館で芽生える絆と運命の重みが、緊張と感動を混ぜてくれる。恋愛感情が薄いが、心揺さぶる場面が多い。雨と列車のシンボルが物語を彩る。",
+    "good": "感情の絡み合う緊迫感",
+    "bad": "恋愛要素が薄い",
+    "chapters_read": 5,
+    "created_at": "2026-12-11T09:36:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

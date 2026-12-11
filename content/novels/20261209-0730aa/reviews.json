@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-10T17:16:14+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "休日の喫茶店",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "オアシスの風味と夏の匂いが心地よい。ハル君のギャップが楽しいが、物語の展開は少し遅い。全体的にリラックスできる作品で、夏の余韻が残る。",
+    "good": "雰囲気と味が合う",
+    "bad": "物語展開がやや遅い",
+    "chapters_read": 4,
+    "created_at": "2026-12-11T13:39:22+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

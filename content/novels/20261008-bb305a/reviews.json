@@ -446,5 +446,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-08T22:37:33+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ご都合主義ハンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "記憶売買の禁足村と深海の死闘は迫力あるが、動機が薄く展開が都合良く感じる。凪の犠牲は感動的だが、物語全体に緩い。さらに、海鳴の哲学は薄く、読者を引き込む力に欠ける。",
+    "good": "迫力あるアクション",
+    "bad": "動機の薄さと展開の都合良さ",
+    "chapters_read": 5,
+    "created_at": "2026-12-11T19:47:53+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

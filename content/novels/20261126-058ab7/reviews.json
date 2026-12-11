@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-04T10:07:58+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "黒猫に導かれ地下へ潜る展開や、テツとサチの再会が胸を打った。日常と謎がうまく混ざり、仲間の絆も描かれていて飽きなかったけど、旅的要素が少なく、もう少し冒険が欲しかった。",
+    "good": "地下の再会シーンが感動的",
+    "bad": "旅要素が足りない",
+    "chapters_read": 9,
+    "created_at": "2026-12-11T19:36:16+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

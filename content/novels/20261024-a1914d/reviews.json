@@ -222,5 +222,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-09T18:36:38+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "更新ありがとうございます！久我さんと松岡さんのピリついた空気感や、星図のギミックがめちゃくちゃ格好いいです。猫ちゃんに導かれてノートを見つける展開もワクワクしました。書き続けてくださっているだけで本当に嬉しいです！次も楽しみにしてます！",
+    "good": "更新頻度と世界観",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-11T19:49:55+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

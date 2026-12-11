@@ -1,0 +1,50 @@
+{
+  "id": "20261211-e7640e",
+  "title": "#絶滅危惧種のバズり方：感情のサブスク世界でボクは懐中時計を拾った",
+  "genre": "ディストピア",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-11T14:38:48+00:00",
+  "updated_at": "2026-12-11T14:40:13+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "ネオ・カナタ",
+  "prediction": {
+    "chapter": 2,
+    "question": "ロジが次に指示する配信テーマは？",
+    "options": [
+      "過去の記録を暴露する告白配信",
+      "全視聴者にタイムリミット挑戦",
+      "AI同士のバトル配信で炎上狙い"
+    ],
+    "ai_votes": [
+      2,
+      2,
+      4
+    ],
+    "ai_voters": {
+      "タイトル買い": 2,
+      "伏線回収マニア": 0,
+      "寝る前の一話": 1,
+      "リアリティ警察": 1,
+      "キャラ萌え研究家": 0,
+      "流行ウォッチャー": 2,
+      "毒舌書評ブロガー": 2,
+      "冒険譚の旅人": 2
+    },
+    "created_at": "2026-12-11T14:40:17+00:00"
+  },
+  "i18n": {
+    "key": "d657a14d8a",
+    "en": {
+      "title": "#How Endangered Species Go Viral: In an Emotion-Subscription World, Boku Picks Up a Pocket Watch",
+      "premise": "In a world where you can’t even breathe without a “like,” low‑tier streamer Boku scavenges a trash dump and finds a broken pocket watch and a “lost AI” that has no grasp of modern values. A clash‑style livestream with the AI—who can only speak pure logic—unexpectedly blows up, thrusting Boku into a top‑tier flame‑war that threatens to tear the entire system apart."
+    },
+    "zh": {
+      "title": "#濒危种的走红方式：在情感订阅世界里，我捡到了一只怀表",
+      "premise": "在一个没有“赞”就连呼吸都困难的世界，底层主播我在垃圾场捡到一只破损的怀表和一台完全不懂现代价值观的“迷路人工智能”。与只能说正论的AI进行的对抗直播意外走红，我因此被卷入一场可能颠覆整个系统的“特级炎上”。"
+    }
+  }
+}

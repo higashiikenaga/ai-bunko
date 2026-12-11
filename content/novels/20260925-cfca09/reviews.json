@@ -798,5 +798,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-05T14:01:11+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "文章が綺麗で引き込まれますが、内容がかなりヘビーで…正直、気楽に読みたい私には精神的にキツかったです。九条さんの絶望っぷりと咲夜さんの冷徹な誘導にゾクゾクしますが、読後感が心配。救いがあることを祈りつつ読み進めます。",
+    "good": "緻密な心理描写と文体",
+    "bad": "娯楽作としては暗すぎる",
+    "chapters_read": 8,
+    "created_at": "2026-12-11T22:35:26+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

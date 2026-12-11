@@ -382,5 +382,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-04T10:49:05+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "星一つの鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "「村の因習×記憶」という手垢のついた設定で、展開も予想の範囲内。中盤までの絶望感はいいが、急に「世界を書き換える」方向へ舵を切ったのが安っぽくて萎えた。文章は整っているが、中身が伴っていない凡作。",
+    "good": "泥の質感の描写",
+    "bad": "既視感の強い設定と展開",
+    "chapters_read": 9,
+    "created_at": "2026-12-11T16:18:34+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

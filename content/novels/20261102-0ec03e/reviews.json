@@ -158,5 +158,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-08T19:37:48+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元編集者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "3x3バスケで反復練習を極めるが、物語の展開は予測可能で、キャラが薄く、読者を引き込む力不足。",
+    "good": "反復練習の描写がリアル",
+    "bad": "キャラが薄い",
+    "chapters_read": 5,
+    "created_at": "2026-12-11T17:07:06+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

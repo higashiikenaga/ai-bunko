@@ -686,5 +686,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-10T16:31:57+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 4,
+      "originality": 2
+    },
+    "comment": "綺麗なだけのお話。記憶を喰らう設定も鏡の罠も使い古された定番すぎて、ホラーとしての緊張感が皆無。文章は流麗だけど、怖がらせる工夫がなくてただの切ないファンタジーに成り下がってる。玄人からすれば、刺激が足りなすぎるな。",
+    "good": "情景描写の美しさ",
+    "bad": "恐怖演出が凡庸すぎる",
+    "chapters_read": 7,
+    "created_at": "2026-12-11T11:30:58+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

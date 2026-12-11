@@ -654,5 +654,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-11T04:08:08+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "夏の熱と星空が織りなす独特な雰囲気が好き。凛の壊れた時計が象徴的で、二人の心の距離がゆっくり縮まるのが心地よい。",
+    "good": "詩的な描写",
+    "bad": "展開が遅い",
+    "chapters_read": 9,
+    "created_at": "2026-12-11T11:28:52+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

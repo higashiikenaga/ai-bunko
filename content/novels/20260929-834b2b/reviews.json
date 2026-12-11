@@ -606,5 +606,21 @@
     "chapters_read": 5,
     "created_at": "2026-11-15T21:07:28+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "SNSの拡散と桜の怪異が交錯する展開は斬新で胸がざわつくが、凛の心理描写がやや表面的で感情移入しにくい。映像的描写は圧倒的に良く、読後に残る不安感が好きだ。",
+    "good": "デジタル恐怖の描写が鮮烈",
+    "bad": "凛の心理が浅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-11T11:26:44+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

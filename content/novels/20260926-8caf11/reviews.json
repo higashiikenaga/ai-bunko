@@ -654,5 +654,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-05T12:28:33+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "なんて優しくて切ないお話かしら。ハチくんが涙を流したシーンでは、おばあちゃんも思わず目頭が熱くなってしまいました。記憶を売るなんて悲しいけれど、身体が覚えている「残滓」という考え方が本当に素敵ね。続きが気になって、もう待ちきれないわ。",
+    "good": "情緒的な世界観と美しい表現",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-11T00:47:17+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

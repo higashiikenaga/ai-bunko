@@ -142,5 +142,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-08T05:15:17+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "レイさんの狂気的な執着が最高に尊い…！ルリエさんとガレオンさんが、お互いだけを頼りに結晶化しながら変貌していく関係性にもめちゃくちゃ萌えます。世界観はハードだけど、キャラたちが最高すぎて全部許せちゃう。もう二人が幸せになってほしい…！",
+    "good": "キャラ同士の共依存感",
+    "bad": "",
+    "chapters_read": 12,
+    "created_at": "2026-12-11T00:42:48+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

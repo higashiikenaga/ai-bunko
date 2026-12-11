@@ -1,0 +1,51 @@
+{
+  "id": "20261211-2b5589",
+  "title": "銀河の涙と、雨音のプリズム",
+  "genre": "青春恋愛",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-11T19:18:59+00:00",
+  "updated_at": "2026-12-11T19:22:03+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "星見 ユラ",
+  "prediction": {
+    "chapter": 2,
+    "question": "ルネがカイルに見せた「雨粒の星座」は、次にどう変化する？",
+    "options": [
+      "失われた星の姿を映し出す",
+      "カイルの記憶を呼び覚ます",
+      "店を包む光となって消える"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "ミステリー初心者": 0,
+      "異世界転生アナリスト": 1,
+      "深夜の読書灯": 0,
+      "お茶請け読書": 1,
+      "朝活読書": 1,
+      "書店員の目": 2,
+      "元編集者": 2,
+      "キャラ萌え研究家": 0
+    },
+    "created_at": "2026-12-11T19:22:22+00:00"
+  },
+  "i18n": {
+    "key": "8ce021972e",
+    "en": {
+      "title": "Tears of the Galaxy and the Prism of Raindrops",
+      "premise": "In a sleepless city overflowing with light, a boy named Kyle, who has lost the brilliance of the stars, wanders into a mysterious jewelry shop that appears only on rainy days. There, he meets Rene, a girl who uses magic to trap constellations within raindrops. Together, they weave a tale of untouchable light and the memories of fading stars, whispered softly amidst the sound of the rain."
+    },
+    "zh": {
+      "title": "银河之泪与雨声棱镜",
+      "premise": "在光芒溢出的不夜城中，失去了星辰光辉的少年凯尔，误入了一家只在雨天现身的神秘珠宝店。在那里，他遇见了拥有将星座封存在雨滴中的魔法的少女蕾妮。两人共同编织的，是掩藏在雨声中的、关于消逝星辰的记忆，以及一段触不可及的光之恋曲。"
+    }
+  },
+  "cover": "images/20261211-2b5589/cover.webp"
+}

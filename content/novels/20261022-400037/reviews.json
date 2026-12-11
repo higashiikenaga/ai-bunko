@@ -286,5 +286,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-10T02:04:25+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "砂漠と氷の世界を行き来する冒険で、時間を操る懐中時計が物語を彩る。人物の葛藤が描かれ、雰囲気はしっかりと作られている。",
+    "good": "時間感覚とディテールの描写",
+    "bad": "人物間の深み不足",
+    "chapters_read": 8,
+    "created_at": "2026-12-11T06:55:42+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -366,5 +366,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-09T18:02:38+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "古本屋と桜の不気味さが緊張感を保ちつつ、デジタル恐怖を新鮮に描く。読者を引き込むサスペンスフルな雰囲気と、謎解き要素が混ざっているが、人物背景が薄く感じる。",
+    "good": "独創的設定",
+    "bad": "人物背景薄",
+    "chapters_read": 4,
+    "created_at": "2026-12-11T01:58:48+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -350,5 +350,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-11T11:34:44+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "第9話の鏡が割れるシーンは映像的にすごく迫力があって、栞の『凪斗さん、離さないで…』は胸に刺さります。でも台詞がやや説明的で、声に出すとちょっと不自然です。",
+    "good": "映像的な迫力と栞の叫び",
+    "bad": "台詞が説明的で不自然",
+    "chapters_read": 9,
+    "created_at": "2026-12-11T20:38:33+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

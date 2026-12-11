@@ -46,5 +46,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-11T00:21:34+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "初めての異世界ファンタジーに新鮮さを感じた。ガロウとリラの緊張感や音のない旋律が印象的だが、まだ世界観が浅く、展開が速い。",
+    "good": "音のない旋律と緊迫感",
+    "bad": "世界観の浅さと展開の速さ",
+    "chapters_read": 2,
+    "created_at": "2026-12-11T20:39:38+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -174,5 +174,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-09T16:19:07+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "銀色の結晶が街を変える描写は奇想天外だが、登場人物が浅く、科学的根拠が薄い。アクションはテンポ良くも、感情描写が乏しい。",
+    "good": "銀色の結晶で街を再構築、想像力豊かで！！",
+    "bad": "キャラ浅く感情描写不足、科学的根拠薄い。",
+    "chapters_read": 6,
+    "created_at": "2026-12-11T04:30:00+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

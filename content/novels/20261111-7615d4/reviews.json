@@ -254,5 +254,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-07T11:09:16+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "重いテーマと長い構成は眠れないほど緊張感が続く。感情の波が強烈だが、短い区切りが無いと読みづらい。",
+    "good": "独創的な共鳴設定",
+    "bad": "読みづらい長文",
+    "chapters_read": 9,
+    "created_at": "2026-12-10T23:51:57+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

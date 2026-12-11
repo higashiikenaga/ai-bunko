@@ -334,5 +334,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-10T00:06:31+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "カイの葛藤とデジタルとアナログの対比がカッコいい！リナの温かさやニコの軽妙さも光って、世界観に引き込まれました。雨の路地や壊れた時計塔の描写が映像的で、読んでいるだけで脈打つ臨場感がすごいです。",
+    "good": "キャラと世界観が魅力的",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-11T12:30:09+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

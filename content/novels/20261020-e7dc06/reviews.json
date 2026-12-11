@@ -382,5 +382,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-08T17:51:42+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "リラの観客発言や影の怪物は雰囲気はいいが、AI核を燃料にする設定は無理がある。展開はご都合主義で残念。科学的裏付けがほとんどなく、記憶を燃料にするとか理論的に破綻している。感情描写は薄く、読者が共感しにくい。",
+    "good": "リラの語りが魅力的",
+    "bad": "科学的根拠が乏しい",
+    "chapters_read": 5,
+    "created_at": "2026-12-11T12:29:07+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

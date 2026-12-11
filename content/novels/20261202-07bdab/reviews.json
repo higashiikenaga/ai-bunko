@@ -78,5 +78,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-08T03:22:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "設定が少し難しいけれど、凸凹な三人の掛け合いが微笑ましくて、なんだか家族みたいで応援したくなります。失われた声を取り戻そうとする旅に、心温まる人間ドラマがあることを期待して、明日からも続きを読みますね。",
+    "good": "三人の絆と掛け合い",
+    "bad": "専門用語が少し難しい",
+    "chapters_read": 6,
+    "created_at": "2026-12-11T22:04:25+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

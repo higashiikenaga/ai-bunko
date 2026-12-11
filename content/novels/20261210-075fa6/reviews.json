@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "島の不気味な灯火と「潮の主」の呪いがすぐに引き込む。九条の微笑と凪沙の警告が新鮮で、祭りの裏側が覗けそうで次が気になる。暗い海の囁きまで感じられ、胸が高鳴る。",
+    "good": "雰囲気と謎が魅力的",
+    "bad": "テンポがやや遅い",
+    "chapters_read": 1,
+    "created_at": "2026-12-11T01:22:54+00:00",
+    "model": "openai/gpt-oss-120b"
+  }
+]

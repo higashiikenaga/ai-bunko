@@ -51,5 +51,16 @@
       "お茶請け読書": 0
     },
     "created_at": "2026-12-11T08:22:31+00:00"
+  },
+  "i18n": {
+    "key": "19f17a518b",
+    "en": {
+      "title": "The Route of the Emerald Peaks and the Undelivered Letter",
+      "premise": "While conducting botanical observations in a high-altitude mountain range, I discover a 'lost letter' from decades ago amidst the wreckage of an old airship. The letter describes the location of a rare alpine plant that blooms only in a specific season, alongside the sender's heartfelt longing. Using these descriptions as my guide, I venture through misty forests and steep cliffs to trace the fragments of memory the sender once pursued. It is a journey to find the proof of a life now dissolved into the cycles of nature."
+    },
+    "zh": {
+      "title": "翠岭航路与未达之信",
+      "premise": "在海拔极高的山岳地带持续观察植物的“我”，从一艘坠毁的旧气球船残骸中，拾起了一封数十年前的“遗失之信”。信中记载着一种仅在特定季节开花的稀有高山植物的所在地，以及寄信人深切的眷恋。我以信中的描述为指引，穿越浓雾森林与险峻断崖，开始追寻信件主人曾追求的记忆碎片。这亦是一场在自然循环中，寻找一个人生存证明的旅程。"
+    }
   }
 }

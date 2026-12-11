@@ -510,5 +510,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-10T23:57:53+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全話精読の批評家",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "記憶代償を無意味に重ね、セレスティアは愛より使命を選び、物語は単調に呪文で塗り替えられる。何度も繰り返す代償が読者を疲弊させ、結末への期待が薄れる。",
+    "good": "冒険構図",
+    "bad": "語りが重い",
+    "chapters_read": 7,
+    "created_at": "2026-12-11T06:20:33+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -270,5 +270,21 @@
     "chapters_read": 4,
     "created_at": "2026-11-27T18:57:33+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "森の静けさと植物の細部を描きつつ、理と命の境界を探る物語。読み進むうちに心が和む。",
+    "good": "緻密な自然描写と哲学",
+    "bad": "ペースが少し遅め",
+    "chapters_read": 6,
+    "created_at": "2026-12-12T11:37:01+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

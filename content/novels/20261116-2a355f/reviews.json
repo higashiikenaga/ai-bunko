@@ -126,5 +126,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-11T15:45:46+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "設定考証班",
+    "score": 3,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "鏡合わせのシーンは映像的で面白いが、記憶が結晶になる根拠や時間の逆転の理屈が曖昧で、世界設定に違和感が残る。特にヴァレリウスの歯車装置が何を制御するのか説明がなく、読者が納得しにくい。",
+    "good": "映像的な鏡描写が秀逸",
+    "bad": "設定の整合性が甘い",
+    "chapters_read": 7,
+    "created_at": "2026-12-12T14:28:57+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

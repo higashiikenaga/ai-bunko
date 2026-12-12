@@ -126,5 +126,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-10T02:43:13+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "長屋の温かい絆と勘助の熱い正義感が胸に響き、黒川との知恵と権力の衝突が見事に描かれています。読んでいて手に汗握る展開が続き、次回が待ち遠しいです",
+    "good": "長屋の絆と人情が光る",
+    "bad": "情報の心臓描写がやや難解",
+    "chapters_read": 7,
+    "created_at": "2026-12-12T01:59:01+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

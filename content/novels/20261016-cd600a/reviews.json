@@ -286,5 +286,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-09T03:24:23+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "伏線管理官",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "ミナとレンの勘違いで巻き起こるドタバタは面白いが、伏線の回収が甘く、物語の筋が散漫に感じられる。",
+    "good": "勘違いの連鎖がユーモラス",
+    "bad": "伏線回収が不十分",
+    "chapters_read": 8,
+    "created_at": "2026-12-12T20:17:19+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

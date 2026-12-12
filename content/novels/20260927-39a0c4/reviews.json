@@ -974,5 +974,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-12T01:26:58+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "砂漠の緊迫感、星図に込めた哲学、レイラとザイドの絆が素晴らしく、読んでいて胸が熱くなります。物語の壮大なスケールと、歴史と星占いが交差する独特の世界観も魅力的です。",
+    "good": "星図と砂漠描写が秀逸",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-12T09:51:10+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

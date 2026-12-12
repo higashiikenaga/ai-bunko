@@ -1,0 +1,49 @@
+{
+  "id": "20261212-6d52ff",
+  "title": "月喰の贄、泥濘の丘",
+  "genre": "伝奇",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2026-12-12T17:43:18+00:00",
+  "updated_at": "2026-12-12T17:45:22+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "丑満 ミコト",
+  "prediction": {
+    "chapter": 2,
+    "question": "凪の体に現れた痣の正体と、村の異様な動きの結末は？",
+    "options": [
+      "痣が光り、村人が祈りを捧げ始める",
+      "痣が痛み、村人の態度が急変する",
+      "痣が消え、村の祝祭が中止になる"
+    ],
+    "ai_votes": [
+      2,
+      5,
+      1
+    ],
+    "ai_voters": {
+      "ハッピーエンド信者": 0,
+      "初見さん": 1,
+      "ほのぼの愛好会": 2,
+      "元新人賞下読み": 1,
+      "百冊斬り": 1,
+      "ホラー夜更かし勢": 1,
+      "書店員の目": 1,
+      "通学バスの読者": 0
+    },
+    "created_at": "2026-12-12T17:45:26+00:00"
+  },
+  "i18n": {
+    "key": "9cb3fac8d4",
+    "en": {
+      "title": "Sacrifice of the Moon-Eater, Hill of the Mire",
+      "premise": "Returning to her hometown upon her father's death, the protagonist confronts a long-forgotten local taboo. The village is haunted by a blood-soaked legend: on the night of a lunar eclipse, a chosen one must offer themselves to a god at the 'Hill of Promise' to ensure the village's prosperity. Beneath the kind smiles of the villagers lies an inescapable madness and despair that, as the moon wanes, quietly and surely corners her."
+    },
+    "zh": {
+      "title": "食月之祭品，泥泞之丘",
+      "premise": "在父亲去世之际回到故乡的主人公，在那里直面了被遗忘的本土禁忌。村中流传着一个血腥的传说：在月食之夜，必须由被选中的人前往“约定之丘”向神明献祭自身，以此维持村庄的繁荣。在村民们亲切微笑的背后，潜藏着无法逃脱的疯狂与绝望，随着月亮的亏缺，这份危机正悄无声息且确凿无疑地将她逼入绝境。"
+    }
+  }
+}

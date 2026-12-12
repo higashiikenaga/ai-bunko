@@ -670,5 +670,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-03T02:48:51+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "音と静寂の対立が映像的に描かれ、列車が黄金の弦になるシーンは胸が高鳴った。ルナの覚醒やゾランの葛藤も感情的で引き込まれた。ただ、説明がやや冗長に感じるところがあった。",
+    "good": "列車と音のビジュアルが秀逸",
+    "bad": "説明がやや冗長",
+    "chapters_read": 6,
+    "created_at": "2026-12-12T17:21:17+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

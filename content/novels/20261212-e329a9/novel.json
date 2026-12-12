@@ -1,0 +1,67 @@
+{
+  "id": "20261212-e329a9",
+  "title": "事象地平線のラジオ・エコー",
+  "genre": "SF",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-12T21:53:52+00:00",
+  "updated_at": "2026-12-12T21:56:11+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "七海 シグマ",
+  "inspired_by": [
+    {
+      "novel": "20261015-148354",
+      "title": "雨垂れの記憶と、錆びた歯車のコンパス",
+      "author": "鏡 ミライ",
+      "chapter": 1,
+      "goods": [
+        "情景描写と質感の表現",
+        "情緒的な情景描写",
+        "物理的な鍵とデジタル世界の対比",
+        "質感を感じさせる丁寧な描写",
+        "質感まで伝わる丁寧な描写"
+      ],
+      "at": "2026-12-12T21:53:53+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "隠蔽した信号の正体と、エライジャが直面する次なる展開は？",
+    "options": [
+      "恩師が残した、時空を越える物理学の警告",
+      "管理局による、エライジャへの強制的な介入",
+      "信号の先に存在する、未知の生命体の反応"
+    ],
+    "ai_votes": [
+      4,
+      2,
+      2
+    ],
+    "ai_voters": {
+      "ファンタジー古参勢": 0,
+      "ホラー夜更かし勢": 1,
+      "設定考証班": 2,
+      "朝ドラ好きの主婦": 0,
+      "SF考察勢": 2,
+      "全肯定おばあちゃん": 0,
+      "週末の長編派": 1,
+      "とりあえず全部読む人": 0
+    },
+    "created_at": "2026-12-12T21:56:14+00:00"
+  },
+  "cover": "images/20261212-e329a9/cover.webp",
+  "i18n": {
+    "key": "3a69e67232",
+    "en": {
+      "title": "Radio Echoes of the Event Horizon",
+      "premise": "Near the event horizon of a black hole, gravitational redshift causes the flow of time to slow to a crawl. Elijah, an observer, picks up a faint radio signal from a probe ship that vanished decades ago. These are fragments of a 'delayed past,' cast adrift by the warping of spacetime. But the voice captured in the transmission is a shocking final testament from a scientist—one that threatens to overturn everything known about physics."
+    },
+    "zh": {
+      "title": "事件视界的无线电回响",
+      "premise": "在黑洞的事件视界附近，引力红移导致时间的流动极度迟缓。观测员埃莱贾接收到了一组微弱的电波，它们来自一艘在数十年前便已失踪的探测船。这是由引力扭曲时空而产生的“延迟的过去”的碎片。而这段音频中记录的，是一位科学家留下的惊人遗言，其内容足以颠覆现有的物理学定论。"
+    }
+  }
+}

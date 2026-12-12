@@ -398,5 +398,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-09T17:28:31+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "凍土の蔵と忘却の書庫は、氷と記憶の重みで息苦しくなる雰囲気が魅力。透の葛藤や少女のミステリーが緊張感を保つ。全体的に展開が遅めだが、作家の想像力は光る。",
+    "good": "雰囲気と緊張感",
+    "bad": "展開が遅め",
+    "chapters_read": 6,
+    "created_at": "2026-12-12T18:28:15+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

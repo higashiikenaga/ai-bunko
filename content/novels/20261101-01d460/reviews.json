@@ -190,5 +190,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-08T06:38:50+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "エリアスとソラの記憶海でのシーンは美しく静かで心地よかったが、戦闘描写が続き眠りにつくまでに少し時間がかかりそうです。全体的にスチームパンクの設定は新鮮で、読後に余韻が残ります。",
+    "good": "独特な世界観と静かな描写",
+    "bad": "展開がやや長く眠りにくい",
+    "chapters_read": 3,
+    "created_at": "2026-12-12T03:36:10+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

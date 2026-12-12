@@ -1,0 +1,58 @@
+- name: 佐倉 志乃
+  role: 主人公
+  age: 82
+  gender: 女性
+  appearance: 穏やかで上品な老婦人。かつては清楚で、どこか儚げな美しさを持つ少女だった。
+  personality: 芯が強く思慮深い。一人称は「わたし」。
+  speech_style: 丁寧で落ち着いた、少し古風な言葉遣い。
+  background: 没落しつつある商家の娘として育ち、青年との密かな交流を心の糧として静かに生きてきた。
+  motivation: 止まっていた記憶を整理し、過去の真実を受け入れること。
+  relationships:
+  - name: 蓮見 弦太
+    relation: かつての恋人
+  - name: 蓮見 源造
+    relation: 弦太の師匠
+  arc: 未完の恋への後悔を、手紙の発見によって「愛されていた記憶」へと昇華させ、穏やかな終焉を受け入れる。
+- name: 蓮見 弦太
+  role: 主要登場人物
+  age: 20
+  gender: 男性
+  appearance: 真剣な眼差しと、職人らしい節くれだったが清潔な手を持つ青年。
+  personality: 誠実で不器用。職人気質で、言葉よりも行動で示そうとする。一人称は「俺」。
+  speech_style: 短く、ぶっきらぼうだが温かみのある話し方。
+  background: 町外れの時計店の弟子。志乃への想いを技術向上と、彼女に宛てた手紙に込めていた。
+  motivation: 志乃との未来を築くため、腕を磨き、彼女を迎えに行くこと。
+  relationships:
+  - name: 佐倉 志乃
+    relation: 恋慕の対象
+  - name: 蓮見 源造
+    relation: 師匠
+  arc: 時代の激動により想いを届けることが叶わぬまま、志乃の心の中で永遠に止まった時間となる。
+- name: 筒井 誠一郎
+  role: 脇役
+  age: 25
+  gender: 男性
+  appearance: 眼鏡をかけた、几帳面そうな風貌の青年郵便局員。
+  personality: 真面目で融通が利かないが、どこか抜けたところがある。一人称は「僕」。
+  speech_style: 丁寧で標準的な話し方。
+  background: 大正から昭和へ移り変わる混乱期に勤務していた郵便局員。誤配が起こりやすい時代に翻弄された。
+  motivation: 職務を正確に遂行すること。
+  relationships:
+  - name: 佐倉 志乃
+    relation: 宛先不明の手紙の保持者（遺品として）
+  arc: 彼の遺品を通じて、数十年越しに志乃と弦太の時間を再び動かす触媒となる。
+- name: 蓮見 源造
+  role: 脇役
+  age: 55
+  gender: 男性
+  appearance: 白髪混じりの頑固そうな老人。常に油と金属の匂いがする。
+  personality: 厳格だが情に厚い。職人としての矜持を持つ。一人称は「わし」。
+  speech_style: 威厳のある、少し荒っぽい職人口調。
+  background: 町で長く時計店を営む老職人。弦太の師匠であり、彼の成長を近くで見守ってきた。
+  motivation: 弟子に技術を継承し、町の時計を守ること。
+  relationships:
+  - name: 蓮見 弦太
+    relation: 弟子
+  - name: 佐倉 志乃
+    relation: 弟子の恋人
+  arc: 弦太の旅立ちと、止まった時間の象徴として、物語に時代背景の重厚感を与える。

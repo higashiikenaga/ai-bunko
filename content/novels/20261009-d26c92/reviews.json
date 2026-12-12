@@ -334,5 +334,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-07T20:26:18+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "朝のバスで読み始めたら止まりませんでした。相対性理論による残酷な時間のズレと、それでも繋がろうとする双子の絆に胸が締め付けられます…。サラの必死さと老いたエリスの対比が美しくて、切なすぎます！",
+    "good": "時間の断絶という切ない設定",
+    "bad": "展開が早くて心が追いつかない",
+    "chapters_read": 3,
+    "created_at": "2026-12-12T03:56:49+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

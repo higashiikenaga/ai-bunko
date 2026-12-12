@@ -670,5 +670,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-07T18:06:25+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "ハードボイルドな雰囲気と、切ないAIの組み合わせがすごくいいです！特にノックス君の『終わり方』を求める哲学的な台詞にグッときました。如月さんの不器用な距離感も好き。ちょっと重めの空気感だけど、最後には救いがある結末を期待して追いかけます！",
+    "good": "切なく幻想的な世界観",
+    "bad": "少し設定が重めなところ",
+    "chapters_read": 6,
+    "created_at": "2026-12-12T03:40:22+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

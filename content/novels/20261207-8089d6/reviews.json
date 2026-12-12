@@ -30,5 +30,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-10T06:47:10+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元新人賞下読み",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "最初は場面が散漫で引き込まれにくい。氷城のイメージは斬新だが、物語の進行が遅くて退屈。キャラも表面的。",
+    "good": "斬新な氷城設定",
+    "bad": "描写が多く進行が遅い",
+    "chapters_read": 10,
+    "created_at": "2026-12-12T12:44:35+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-05T23:58:27+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定は悪くないが、文章が冗長。形容詞に酔いすぎたポエジーな表現が鼻につく。世界規模の変貌に至るまでのテンポが早すぎて、ホラーとしての絶望感が薄い。雰囲気で押し切ろうとするな。贅肉を削ぎ落として、もっとタイトに書き直せ。",
+    "good": "EOFの比喩表現",
+    "bad": "形容詞の多用、冗長な描写",
+    "chapters_read": 5,
+    "created_at": "2026-12-12T01:17:22+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

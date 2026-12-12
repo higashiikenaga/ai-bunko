@@ -142,5 +142,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-12T18:18:03+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "双子の意識が絡むサイバーパンク、心理描写は深いけどプロットがやや散漫。零との会話は鋭く、内部世界は魅力的。特に零の視点が面白いが、前半の展開は少し遅い。",
+    "good": "心理描写と二重人格の緊張感",
+    "bad": "プロットの散漫さ",
+    "chapters_read": 7,
+    "created_at": "2026-12-12T21:11:37+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

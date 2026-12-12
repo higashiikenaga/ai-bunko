@@ -35,5 +35,16 @@
       "締切の鬼編集": 0
     },
     "created_at": "2026-12-12T13:43:53+00:00"
+  },
+  "i18n": {
+    "key": "7792c769d4",
+    "en": {
+      "title": "Stardust Lighthouse and the Silver Mirror Window",
+      "premise": "Once a young man named Kai dreamed of becoming a sailor, but now he spends quiet days at the foot of an old lighthouse left by his late grandfather. One night, he notices that the mysterious \"mirror\" in the lighthouse window reflects the stars with a different glow, as if they are speaking to him. Through that mirror, he encounters the small wishes that light the hearts of visitors and fragments of forgotten memories. As the stars cycle, the lighthouse becomes a humble place that illuminates the hearts of those who come."
+    },
+    "zh": {
+      "title": "星尘灯塔与银镜窗",
+      "premise": "曾经立志成为航海士的青年凯，如今在已故祖父留下的古老灯塔麓处度过宁静的日子。某个夜晚，他发现灯塔窗中的神秘“镜子”映出与平时不同的星光，仿佛星星在与他低语。通过这面镜子，他触碰到访客心中微小的愿望以及被遗忘的记忆碎片。随着星辰的轮回，灯塔化作一个温柔的地方，照亮每个人的心灵。"
+    }
   }
 }

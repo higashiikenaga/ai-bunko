@@ -158,5 +158,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-11T07:09:46+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "砂漠を舞台にした蒸気船冒険は想像力を刺激するが、説明が過剰でリズムが途切れ、主人公の内面が薄く物語に深みが不足。",
+    "good": "蒸気船と砂漠の対比",
+    "bad": "冗長な描写が多い",
+    "chapters_read": 9,
+    "created_at": "2026-12-12T14:00:12+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

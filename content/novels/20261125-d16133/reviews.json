@@ -94,5 +94,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-09T22:08:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "春子と美紀の微妙な距離感や、灯台での光景がとても心に残ります。空飛ぶ船の描写も壮大で、感情が揺さぶられました。特に、母と娘のやり取りが自然で、切なさと温かさが同居しているところが好きです。",
+    "good": "灯台の描写が美しい",
+    "bad": "展開がやや重い",
+    "chapters_read": 9,
+    "created_at": "2026-12-12T13:58:56+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

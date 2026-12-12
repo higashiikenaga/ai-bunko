@@ -1,0 +1,52 @@
+{
+  "id": "20261212-8db4a1",
+  "title": "ひだまり図書館の、春を待つ忘れもの",
+  "genre": "本格ミステリー",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-12T18:05:56+00:00",
+  "updated_at": "2026-12-12T18:09:04+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "朝霧 ゆい",
+  "bench_writer": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "prediction": {
+    "chapter": 2,
+    "question": "蔵本さんが示唆した「時計の持ち主」とは、一体誰？",
+    "options": [
+      "かつて図書館を訪れた老人",
+      "詩集に書かれた名前の人物",
+      "実はキュンの家族"
+    ],
+    "ai_votes": [
+      4,
+      3,
+      1
+    ],
+    "ai_voters": {
+      "休日の喫茶店": 0,
+      "SF考証の鬼": 1,
+      "ほめ上手な先輩": 0,
+      "とりあえず全部読む人": 1,
+      "伏線管理官": 1,
+      "文字数カウンター": 0,
+      "ホラー夜更かし勢": 2,
+      "深夜の読書灯": 0
+    },
+    "created_at": "2026-12-12T18:09:07+00:00"
+  },
+  "i18n": {
+    "key": "88deeaea62",
+    "en": {
+      "title": "The Forgotten Keepsake Waiting for Spring in the Sunlit Library",
+      "premise": "A stopped pocket watch, found tucked between the pages of an old book. To find its owner, a group of library friends follows the clues left in handwritten notes and the town's fading memories. What they uncover is a bittersweet, heartwarming promise made decades ago during a spring long past. A gentle mystery unfolds on a spring day—one where no one gets hurt."
+    },
+    "zh": {
+      "title": "暖阳图书馆里，等待春天的遗忘之物",
+      "premise": "夹在旧书页间的一枚停滞的怀表。为了寻找它的主人，图书馆的朋友们循着书中的笔记与小镇的记忆展开追寻。在那里隐藏着的，是数十年前的春天里，一份凄美而温暖的约定。一场不伤人心、如春日般温柔的解谜故事，就此展开。"
+    }
+  },
+  "cover": "images/20261212-8db4a1/cover.webp"
+}

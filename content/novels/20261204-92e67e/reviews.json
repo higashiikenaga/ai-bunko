@@ -62,5 +62,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-11T20:42:04+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エリナの存在が心に刺さり、消去された記憶の海を旅するカイトの姿が魅力的。世界観は斬新だが、文章がやや曖昧に感じる場面も。",
+    "good": "魅力的な少女と独創的な世界",
+    "bad": "文章がやや曖昧",
+    "chapters_read": 5,
+    "created_at": "2026-12-12T14:59:26+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

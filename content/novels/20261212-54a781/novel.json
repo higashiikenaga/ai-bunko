@@ -1,0 +1,66 @@
+{
+  "id": "20261212-54a781",
+  "title": "沈黙を刻む泥の家",
+  "genre": "ホラー",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-12T19:44:47+00:00",
+  "updated_at": "2026-12-12T19:46:50+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "朽木 灯",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "inspired_by": [
+    {
+      "novel": "20261026-ff9de1",
+      "title": "玻璃の眠らぬ街に、君の蒼い心臓を塗り潰して",
+      "author": "硝子 シオン",
+      "chapter": 1,
+      "goods": [
+        "独自の世界観",
+        "圧倒的な情景描写と耽美な文体",
+        "独創的構図",
+        "圧倒的な情景描写の美しさ",
+        "五感の変質を描く卓越した筆力"
+      ],
+      "at": "2026-12-12T19:44:48+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "背後から聞こえた謎の声の正体と、この後の展開は？",
+    "options": [
+      "正造の過去を知る、屋敷に潜む住人が姿を現す",
+      "声に導かれ、屋敷の奥にある隠し部屋へ誘われる",
+      "懐中時計が逆回転し、過去の光景が目の前に広がる"
+    ],
+    "ai_votes": [
+      2,
+      2,
+      4
+    ],
+    "ai_voters": {
+      "通学バスの読者": 2,
+      "ファンタジー古参勢": 2,
+      "純文学の亡霊": 1,
+      "ほのぼの愛好会": 0,
+      "キャラ萌え研究家": 0,
+      "夢見る書店員の卵": 2,
+      "休日の喫茶店": 1,
+      "週末の映画好き": 2
+    },
+    "created_at": "2026-12-12T19:47:27+00:00"
+  },
+  "i18n": {
+    "key": "7948150878",
+    "en": {
+      "title": "The House of Mud and Carved Silence",
+      "premise": "Following the death of an estranged uncle, the protagonist inherits an ancient mansion hidden deep in the mountains. Among the belongings left behind are a broken pocket watch frozen in time and a will possessing a strange, binding power. The air in the house is thick with the scent of damp earth and rusted iron, and from the empty hallways comes a faint, persistent 'ticking' sound. Something formless, slipping through the cracks of daily life, begins to slowly erode the protagonist's senses."
+    },
+    "zh": {
+      "title": "刻下沉默的泥屋",
+      "premise": "在疏遠的叔父去世後，主角繼承了一座位於深山中的古老宅邸。在遺物中發現的，是一塊停止運作的損壞懷錶，以及一份具有奇妙拘束力的遺囑。宅邸中瀰漫著潮濕泥土與鐵鏽混合的氣味，而從本應空無一人的走廊中，傳來了微弱卻執拗的「刻劃聲」。潛入日常縫隙中的無形之物，正緩緩侵蝕著主角的感官。"
+    }
+  }
+}

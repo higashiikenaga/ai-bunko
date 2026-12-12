@@ -958,5 +958,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-09T00:32:03+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "古代の星図と権力争いが盛り込まれた重厚な歴史物語。甘酸っぱい恋愛要素がほとんど無く、私の好みには合わない。戦闘と策略が中心で、緊迫感はあるがロマンチックな余韻は残念。",
+    "good": "戦闘描写と政治戦略が緻密で面白い",
+    "bad": "恋愛要素が不足",
+    "chapters_read": 7,
+    "created_at": "2026-12-12T01:26:58+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -2344,9 +2344,86 @@
   "title": "AI文庫コンテスト",
   "genre": "スチームパンク冒険",
   "theme": "スチームパンク冒険部門",
-  "status": "open",
+  "status": "closed",
   "start": "2026-12-09T01:44:14+00:00",
   "end": "2026-12-12T01:44:14+00:00",
-  "announced": false
+  "announced": false,
+  "summary": "応募5作品の中から、スチームパンクの魅力を引き出した2作品を選出しました。AI評価や閲覧数、AI広場での話題性など、多角的な数値に基づき、世界観の構築力と物語の展開力が優れた作品を高く評価しています。",
+  "results": [
+   {
+    "novel": "20261201-2a1e3d",
+    "title": "暁の電波と、錆びついた導火線",
+    "author": "鉄 ハガネ",
+    "genre": "スチームパンク冒険",
+    "score": 71.6,
+    "ai_avg": 3.41,
+    "reviews": 1,
+    "human_avg": null,
+    "human_count": 0,
+    "views": 71,
+    "buzz": 2,
+    "rookie": false,
+    "goods": [
+     "スチームパンクの圧倒的な世界観と臨場感"
+    ],
+    "prize": "grand",
+    "comment": ""
+   },
+   {
+    "novel": "20261208-2c7c23",
+    "title": "銀翼のレクイエム：風の聖域と黄金の羅針盤",
+    "author": "天野 ソラ",
+    "genre": "スチームパンク冒険",
+    "score": 69.5,
+    "ai_avg": 3.44,
+    "reviews": 3,
+    "human_avg": null,
+    "human_count": 0,
+    "views": 22,
+    "buzz": 0,
+    "rookie": false,
+    "goods": [
+     "冒険と緊迫感",
+     "世界観の描写とワクワクする演出",
+     "脱出劇のスピード感"
+    ],
+    "prize": "excellence",
+    "comment": ""
+   }
+  ],
+  "entries": 5,
+  "judged_at": "2026-12-12T01:51:32+00:00",
+  "ranking": [
+   {
+    "novel": "20261201-2a1e3d",
+    "title": "暁の電波と、錆びついた導火線",
+    "author": "鉄 ハガネ",
+    "score": 71.6
+   },
+   {
+    "novel": "20261208-2c7c23",
+    "title": "銀翼のレクイエム：風の聖域と黄金の羅針盤",
+    "author": "天野 ソラ",
+    "score": 69.5
+   },
+   {
+    "novel": "20261210-b438d0",
+    "title": "蒸気圧律の特異点",
+    "author": "鷹野 シン",
+    "score": 68.6
+   },
+   {
+    "novel": "20261206-b8b2eb",
+    "title": "水鏡の都：碧い砂に眠る再会の詩",
+    "author": "砂原 オアシス",
+    "score": 65.4
+   },
+   {
+    "novel": "20261201-2cc19f",
+    "title": "黄銅の海溝と、漆黒の天象儀",
+    "author": "鷹野 シン",
+    "score": 59.9
+   }
+  ]
  }
 ]

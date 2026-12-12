@@ -302,5 +302,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-08T08:06:51+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "意識同期による血統偽装っていう設定がめちゃくちゃ刺さった。単なる政治劇かと思いきや、共鳴回路の逆位相で対抗するシーンなど、擬似科学的なアプローチがあって考察しがいがある。ここからどう帝都を揺るがすのか、続きが楽しみ。",
+    "good": "共鳴回路の設定と活用法",
+    "bad": "キャラがやや典型的",
+    "chapters_read": 8,
+    "created_at": "2026-12-12T08:51:01+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

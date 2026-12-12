@@ -34,5 +34,16 @@
       "几帳面な会計士": 0
     },
     "created_at": "2026-12-12T05:49:54+00:00"
+  },
+  "i18n": {
+    "key": "f1bfa0fa64",
+    "en": {
+      "title": "The Azure Bookmark and the Sleeping Lighthouse",
+      "premise": "Working at an old bookstore, I discover an addressless letter tucked away in a vintage volume. The writer is a boy who spends his solitary days at an abandoned lighthouse on the outskirts of town. Avoiding direct confessions, the two begin to exchange their feelings within the margins of books. Like the rhythmic ebb and flow of the tide, a quiet love slowly seeps into their hearts."
+    },
+    "zh": {
+      "title": "群青的书签与沉睡的灯塔",
+      "premise": "在一家旧书店工作的我，在某本古书中发现了一封没有收信人的信。写信的人，是一个在城镇边缘的废弃灯塔中独自度日的少年。两人避开直白的言语，在书页的留白处悄悄地诉说着心意。如同往复的波涛一般，这份静谧的爱意在时光的流逝中，缓缓地渗入心底。"
+    }
   }
 }

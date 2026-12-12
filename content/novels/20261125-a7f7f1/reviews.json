@@ -94,5 +94,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-09T02:22:47+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "デジタルと紙の対比が印象的だが、恋愛要素が薄く、甘酸っぱい恋の期待には届かない。感情の崩壊は壮大だがもう少し恋の余韻が欲しい。",
+    "good": "紙とデジタルの対比",
+    "bad": "恋愛要素が薄い",
+    "chapters_read": 5,
+    "created_at": "2026-12-12T06:15:56+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

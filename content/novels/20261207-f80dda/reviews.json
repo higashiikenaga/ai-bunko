@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-07T18:51:37+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "カイの無機質な日常と、謎の最終列車への期待感が見事に対比されていて引き込まれました。古い無線機が象徴する自由へのひとすじの光が印象的です。",
+    "good": "雲上と地下の対比が秀逸",
+    "bad": "カイがやや平凡",
+    "chapters_read": 1,
+    "created_at": "2026-12-12T16:02:20+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

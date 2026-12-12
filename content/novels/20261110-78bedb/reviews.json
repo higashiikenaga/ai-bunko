@@ -238,5 +238,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-08T18:03:55+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "青い空の記憶が胸を突くほど切なく、カイトとミアの絆に涙が止まらない。伏線と暗号が絡み合い、未来への不安が重くのしかかる。",
+    "good": "感動的な青い空描写",
+    "bad": "情報量が多く追いにくい",
+    "chapters_read": 5,
+    "created_at": "2026-12-12T05:43:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

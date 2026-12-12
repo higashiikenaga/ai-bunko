@@ -78,5 +78,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-12T13:21:32+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "凪沙が海音を守ろうと嘘をつくシーンや、恭平の冷徹な真実告白で胸が張り裂けそうになった。特に海音の紫の涙が光る瞬間は切なすぎて号泣です。続きが気になるほど惹き込まれました。",
+    "good": "感情の揺れが濃厚",
+    "bad": "描写がやや散漫",
+    "chapters_read": 3,
+    "created_at": "2026-12-12T22:40:00+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

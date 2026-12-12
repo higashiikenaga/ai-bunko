@@ -1,0 +1,51 @@
+{
+  "id": "20261212-8cae97",
+  "title": "潮鳴りの告解",
+  "genre": "怪談・民俗",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-12T22:47:09+00:00",
+  "updated_at": "2026-12-12T22:48:50+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "潮騒 ミナト",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "prediction": {
+    "chapter": 2,
+    "question": "灯台の光が消え、迫りくる影に湊はどう立ち向かう？",
+    "options": [
+      "懐中時計が共鳴し、影を退ける力が目覚める",
+      "律子が禁忌の正体を明かし、湊を逃がそうとする",
+      "影たちが湊に、ある「忘れられた名前」を囁く"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "キャラ萌え研究家": 1,
+      "夢見る書店員の卵": 2,
+      "新着チェッカー": 0,
+      "毒舌書評ブロガー": 1,
+      "締切の鬼編集": 0,
+      "初見さん": 2,
+      "ミステリー初心者": 1,
+      "全肯定おばあちゃん": 2
+    },
+    "created_at": "2026-12-12T22:50:23+00:00"
+  },
+  "i18n": {
+    "key": "d8a1b506e3",
+    "en": {
+      "title": "Confession of the Tides",
+      "premise": "In Nagidome Village, illuminated by a lighthouse perched on a cliffside, a legend persists of a 'curse of truth' that manifests only at high tide. When the tide rises, any villager harboring a lie in their heart is compelled to scream the truth alongside the roar of the waves. One day, a young man finds a broken pocket watch with its hands frozen on the shore, setting in motion a long-sealed village taboo. As time stands still and the tides ebb and flow, the hidden sins of the villagers are laid bare."
+    },
+    "zh": {
+      "title": "潮鸣的告解",
+      "premise": "在灯塔照耀的断崖之下，凪止村流传着一个仅在涨潮时才会显现的“无法撒谎的诅咒”。每当潮水上涨，若村民心中藏有谎言，便会不由自主地随着浪涛之声，嘶吼出真相。某天，一名村里的青年在海边捡到了一块指针停止的破旧怀表，从此，被封印的村庄禁忌开始苏醒。停滞的时间与潮汐的涨落，将逐渐揭开村民们隐藏的罪孽。"
+    }
+  },
+  "cover": "images/20261212-8cae97/cover.webp"
+}

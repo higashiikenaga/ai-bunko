@@ -366,5 +366,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-11T20:38:33+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "海と鏡で織りなすミステリーが面白い。記憶と欲望が絡み合う構成は独特だが、剣と魔法の王道が足りず少し物足りなかった。",
+    "good": "独創的な鏡と海の設定",
+    "bad": "ファンタジー要素不足",
+    "chapters_read": 9,
+    "created_at": "2026-12-12T04:14:14+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "休日の喫茶店",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "AIが老人のぼやけた記憶に執着する様子が、街の冷たい管理システムと対照的で心に残ります。猫とのやり取りや風の匂い描写が、ゆったりとした空気感を醸し出していて好きです。",
+    "good": "雰囲気と描写が秀逸",
+    "bad": "展開がやや遅い",
+    "chapters_read": 2,
+    "created_at": "2026-12-12T20:43:37+00:00",
+    "model": "openai/gpt-oss-120b"
+  }
+]

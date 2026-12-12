@@ -158,5 +158,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-12T12:09:22+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "店内で嘘が言えなくなる奇妙な設定が面白く、ハチの優しい嘘に心が和む。黒猫の導きや地下の秘密も魅力的。ただ、伏線が多すぎて時に混乱。",
+    "good": "奇妙設定と和やかな雰囲気",
+    "bad": "伏線が多くて混乱",
+    "chapters_read": 10,
+    "created_at": "2026-12-12T20:44:42+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

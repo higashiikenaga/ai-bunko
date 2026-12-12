@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-11T17:05:28+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "週末の長編派",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "設定が綺麗で引き込まれます！音を視覚的に表現する描写が心地いいし、エリアスたちの旅にワクワクしますね。特に2話の共鳴シーンの盛り上がりは最高でした。このまま大きなうねりを持つ長編になってほしいな。続きが気になります！",
+    "good": "視覚的な音の描写と構成力",
+    "bad": "設定がやや王道すぎる点",
+    "chapters_read": 4,
+    "created_at": "2026-12-12T03:11:28+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-10T07:00:04+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "応援団長",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "権兵衛の葛藤と源蔵の温かい背中押しが胸に響く。追憶市の謎も魅力的で、泣きそうになるほど感情移入できました。特に第1話の秋刀魚シーンが印象的で、日常の温もりが光ります。",
+    "good": "権兵衛の人間味が光る",
+    "bad": "市主の描写がやや薄い",
+    "chapters_read": 4,
+    "created_at": "2026-12-11T23:55:34+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

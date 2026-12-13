@@ -368,7 +368,8 @@
     }
   ],
   "illustrations": {
-    "5": "images/20261203-c497e7/ch-005.webp"
+    "5": "images/20261203-c497e7/ch-005.webp",
+    "10": "images/20261203-c497e7/ch-010.webp"
   },
   "completed_at": "2026-12-06T10:42:35+00:00",
   "sequel_id": "20261207-16f966"

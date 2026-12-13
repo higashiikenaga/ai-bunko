@@ -35,5 +35,17 @@
       "応援団長": 1
     },
     "created_at": "2026-12-13T02:22:57+00:00"
-  }
+  },
+  "i18n": {
+    "key": "fe0f242dda",
+    "en": {
+      "title": "Cradle of Dust, Prayer of the Nameless Beast",
+      "premise": "At the far edge of the desert, the mirage‑like \"Mizukagami no Miyako\" (the City of the Water Mirror) shelters yokai that have drifted in from foreign lands. A traveling painter meets a yokai in the form of a nameless white cat in a quiet corner of the city. The cat, a solitary being that feeds on people's memories, is in fact the lingering spirit that once destroyed a kingdom. As the seasons turn and a sandstorm threatens to swallow the city, the painter throws himself into a forbidden ritual to restore the cat’s lost name."
+    },
+    "zh": {
+      "title": "砂塵的搖籃，無名獸的祈禱",
+      "premise": "在沙漠的盡頭，宛如海市蜃樓的「水鏡の都」中，聚集了從異國漂流而來的妖怪。旅行的畫師在城中一隅與化為無名白貓姿態的妖獸相遇。這隻貓以人們的記憶為糧，孤獨地生存，實際上是曾經滅國的亡靈。季節輪轉，沙塵暴即將吞噬整座城池，畫師為了找回貓失去的名字，冒險參與禁忌儀式。"
+    }
+  },
+  "cover": "images/20261213-28d41d/cover.webp"
 }

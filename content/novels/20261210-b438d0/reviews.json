@@ -30,5 +30,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-13T03:47:38+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ご都合主義ハンター",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "スチームパンクの雰囲気は良いけれど、主人公が独学で作ったガラクタ解析機が既製品より高性能だったり、都合よく伝説のマスターキーを手に入れたりと、ご都合主義が強すぎて冷めてしまった。追っ手も妙に甘くてハラハラしない。",
+    "good": "スチームパンクの退廃的な世界観",
+    "bad": "主人公の能力も展開もご都合主義すぎる",
+    "chapters_read": 8,
+    "created_at": "2026-12-13T11:58:39+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

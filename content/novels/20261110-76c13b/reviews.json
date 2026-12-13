@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-11T17:18:15+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "雨の音と藍色の手紙で織り成す、兄との距離を縮める旅。雰囲気は豊かだが、展開がやや遅めで、終盤の緊張感が足りない。",
+    "good": "情緒豊かな描写",
+    "bad": "展開がやや遅い",
+    "chapters_read": 6,
+    "created_at": "2026-12-13T11:43:05+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

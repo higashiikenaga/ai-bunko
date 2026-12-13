@@ -51,5 +51,16 @@
       "伏線回収マニア": 1
     },
     "created_at": "2026-12-13T11:36:38+00:00"
+  },
+  "i18n": {
+    "key": "7427856561",
+    "en": {
+      "title": "Goodnight, Little Knight of the Sleepless City",
+      "premise": "In the \"Sleepless City,\" where an eternal twilight lingers, the animal residents are exhausted, yet unable to drift off to sleep. Pip, a tiny mouse knight, sets out on a quest to bring the night back to his home, armed with a broken sword inherited from his grandfather. It is a vital adventure to sew together the fragments of lost dreams."
+    },
+    "zh": {
+      "title": "晚安，不眠之城的小小骑士",
+      "premise": "在永远处于黄昏的“不眠之城”中，动物们虽然困倦不堪，却怎么也无法入眠。小老鼠骑士皮普，手持从祖父那里继承的“折断之剑”，决定踏上找回夜晚的旅程。这是一场为了缝合失落的“梦境”而展开的，至关重要的冒险。"
+    }
   }
 }

@@ -1,0 +1,51 @@
+{
+  "id": "20261213-04558d",
+  "title": "誠の檻、偽りの礎",
+  "genre": "ヒューマンドラマ",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-13T21:43:13+00:00",
+  "updated_at": "2026-12-13T21:45:16+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "桐生 真澄",
+  "prediction": {
+    "chapter": 2,
+    "question": "志乃の呪いを知る久瀬は、彼女に何を命じるのか？",
+    "options": [
+      "遺言書の隠された真実を暴けと命じる",
+      "街の秩序を守るため、嘘を偽装しろと言う",
+      "呪いの正体を暴くための生贄になれと言う"
+    ],
+    "ai_votes": [
+      5,
+      2,
+      1
+    ],
+    "ai_voters": {
+      "ホラー玄人": 2,
+      "几帳面な会計士": 0,
+      "ほめ上手な先輩": 0,
+      "放課後の図書委員": 0,
+      "初見さん": 1,
+      "通学バスの読者": 0,
+      "ハッピーエンド信者": 0,
+      "流行ウォッチャー": 1
+    },
+    "created_at": "2026-12-13T21:45:36+00:00"
+  },
+  "cover": "images/20261213-04558d/cover.webp",
+  "i18n": {
+    "key": "f2c27a8cb2",
+    "en": {
+      "title": "Cage of Truth, Foundation of Lies",
+      "premise": "In a port town where some are born with the rare 'curse of truth'—the inability to lie—the death of a great merchant who sustained the city's prosperity leaves behind a cryptic will. A cursed daughter bound to the truth, a town official who manipulates lies to maintain order, and an enforcer devoted to the law. As their perspectives intertwine, the shocking truth hidden within the will begins to shake the very foundations of the town. Can the blade of truth be wielded as justice?"
+    },
+    "zh": {
+      "title": "真相之笼，谎言之基",
+      "premise": "在偶尔会出现身负“无法说谎之咒”者的港口小镇上，支撑城市繁荣的大商人溘然长逝，留下了一份令人费解的遗嘱。被迫诉说真相的受诅咒之女、为了维持秩序而操纵谎言的镇官，以及恪守法律的执行官。随着三人的视角交织，隐藏在遗嘱中的惊人真相，开始动摇着城镇的存续。人类，能否将名为“真相”的利刃，作为正义挥舞下去？"
+    }
+  }
+}

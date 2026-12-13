@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-13T11:07:44+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 5,
+      "originality": 3
+    },
+    "comment": "普段SFを読んでるので雰囲気は全然違うけど、文章が綺麗で心地いいです。本を通した静かなやり取りにドキドキしました。あの青い栞にどんな秘密があるのか、続きが気になります！",
+    "good": "情景描写が美しくて没入感がある",
+    "bad": "SF的なワクワク感は少なめ",
+    "chapters_read": 1,
+    "created_at": "2026-12-13T20:27:34+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

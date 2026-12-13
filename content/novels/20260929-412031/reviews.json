@@ -782,5 +782,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-13T15:19:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "月食の夜、天文台跡で栞と海くんが視点を反転させて謎を解くシーンの圧倒的なスケール感とドラマ性が最高！星空と過去の想いが交錯する展開に大満足です。",
+    "good": "視点の切り替えによる鮮やかな謎解き",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-13T20:45:59+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

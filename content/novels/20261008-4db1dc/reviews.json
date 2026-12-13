@@ -462,5 +462,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-11T12:31:15+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "世界観がとても綺麗で、文章に惹き込まれました！私には少し切なすぎる展開が多くてドキドキしましたが、エルヴィンさんのノアちゃんへのひたむきな優しさに救われます。最後は穏やかな雰囲気になって本当によかったです…！",
+    "good": "切なくも温かい二人の絆",
+    "bad": "絶望的な展開が少し怖かった",
+    "chapters_read": 10,
+    "created_at": "2026-12-13T03:11:09+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

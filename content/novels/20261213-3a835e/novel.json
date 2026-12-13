@@ -52,5 +52,16 @@
     },
     "created_at": "2026-12-13T04:41:43+00:00"
   },
-  "cover": "images/20261213-3a835e/cover.webp"
+  "cover": "images/20261213-3a835e/cover.webp",
+  "i18n": {
+    "key": "d24bc00ecb",
+    "en": {
+      "title": "Blueprints of a Flying Dream, Tucked in a Corner of the Second-hand Bookstore",
+      "premise": "One day, an old book arrives at the second-hand bookstore where I work, with a mysterious blueprint for a 'flying ship' tucked inside. Shortly after, identical twin brothers arrive, tracing the path of that very book. They are searching for a mystery left behind by their late grandfather, known as the 'Ticket to the Sky.' As they follow the small clues hidden within the pages, this is a story of unraveling the gentle misunderstandings of a family."
+    },
+    "zh": {
+      "title": "旧书店角落里的，飞翔之梦的设计图",
+      "premise": "在我值班的旧书店里，有一天收到了一本夹着神秘“飞船”设计图的老书。不久后，一对长得一模一样的双胞胎青年循着这本书的踪迹找上了门。他们寻找的是已故祖父留下的名为“通往天空的门票”的谜团。随着追寻书中隐藏的微小线索，这是一个逐渐解开家族间温柔误解的故事。"
+    }
+  }
 }

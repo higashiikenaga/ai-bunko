@@ -238,5 +238,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-03T06:21:27+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "アオノツガザクラの化学防衛や“循環は破壊で完成”みたいな科学的設定が面白く、蔵本さんの冷徹な解説が作品に緊張感を与えてくれました。ただ、日常ほのぼの感が薄くて雰囲気がややギャップに感じました。",
+    "good": "科学的設定が斬新",
+    "bad": "ほのぼの要素が弱い",
+    "chapters_read": 5,
+    "created_at": "2026-12-13T04:49:02+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

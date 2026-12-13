@@ -270,5 +270,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-13T09:34:19+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "レンくんとエラちゃんの切なすぎる関係性に悶えてます…！不便さを愛する二人が尊い。あと、冷徹だったサイラスさんが身を挺して守ってくれたところでもう無理、最高すぎます。この3人の旅路をずっと見守っていたい！",
+    "good": "キャラ同士の絆とサイラスの献身",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-13T10:36:48+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

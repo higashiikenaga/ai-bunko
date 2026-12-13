@@ -382,5 +382,21 @@
     "chapters_read": 11,
     "created_at": "2026-12-12T15:39:10+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "設定は盛り盛りで難しいけど、展開がめちゃくちゃ早くて一気に読めました！特にカエリスが記憶を捧げて宇宙を再起動させるシーンの熱量がすごくて、電車の中で読んでたら没入しすぎて危なかったです（笑）続きが気になります！",
+    "good": "怒涛の展開とエモい演出",
+    "bad": "専門用語が多くてたまに混乱する",
+    "chapters_read": 9,
+    "created_at": "2026-12-13T04:15:49+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

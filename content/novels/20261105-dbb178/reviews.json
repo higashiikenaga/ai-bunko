@@ -190,5 +190,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-09T21:56:59+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "スチームパンクな世界観いいですね！カイトとアイリスの絆に胸アツになりますし、リナを救うために演算子になる決断シーンは最高に熱かったです！王道な冒険活劇って感じでワクワクします。このまま最高の結末まで突き進んでほしい！",
+    "good": "熱い絆と王道な展開",
+    "bad": "設定用語がやや複雑",
+    "chapters_read": 8,
+    "created_at": "2026-12-13T04:36:28+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

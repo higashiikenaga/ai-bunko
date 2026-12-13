@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-12T23:12:05+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "冒険展開はテンポ良いが、キャラの掘り下げが浅く、語り口も機械的。想像力はあるが、全体に温度が足りない。あと、伏線の配置が散漫で、結末への期待が薄まる。",
+    "good": "テンポ良い冒険",
+    "bad": "キャラ薄弱",
+    "chapters_read": 2,
+    "created_at": "2026-12-13T08:31:34+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

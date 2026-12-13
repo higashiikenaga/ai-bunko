@@ -35,5 +35,16 @@
       "異世界帰りの司書": 0
     },
     "created_at": "2026-12-13T14:12:58+00:00"
+  },
+  "i18n": {
+    "key": "fdd3dc8618",
+    "en": {
+      "title": "Rosary of Orbital Inclination",
+      "premise": "On an Earth plagued by incessant, highly acidic rainfall, humanity clings to survival atop a cluster of offshore platforms used for ocean observation. As the aging environmental control systems continue to fail, maintenance engineer Rei is tasked with a mission: to recover lost weather-control data from within the 'Old Lighthouse,' a relic of a bygone era. But just as the mission begins, an orbital misalignment beyond the atmosphere triggers a lunar eclipse—the first in centuries—and a forbidden network submerged beneath the ocean depths begins to awaken."
+    },
+    "zh": {
+      "title": "轨道倾角的玫瑰经",
+      "premise": "在高酸性降雨不断的地球上，人类依靠用于海洋观测的海上平台群艰难生存。随着环境控制系统的日益老化，维修工程师雷（Rei）接到了一个任务：从旧时代的遗物“旧灯塔”内部，回收失落的气象控制程序数据。就在此时，由于大气层外的轨道失调，数百年来首次观测到了“月食”，而沉没在海面下的禁忌网络也随之开始启动。"
+    }
   }
 }

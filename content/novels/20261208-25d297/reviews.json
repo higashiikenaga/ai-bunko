@@ -62,5 +62,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-12T13:18:04+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "エレオノーラが苦しむ人々を抱きしめて浄化するシーンや、ジュリアンの皮肉交じりの情報提供が胸に響き、暗い世界でも希望の光が見えて感動しました。次の展開が待ち遠しいです。",
+    "good": "エレオナの優しさが光る",
+    "bad": "暗さが濃すぎ",
+    "chapters_read": 2,
+    "created_at": "2026-12-13T01:23:41+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

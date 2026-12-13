@@ -190,5 +190,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-12T02:38:51+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "相馬くん、本当によく頑張ったわねぇ。泥臭い練習を積み重ねて、天才の動きを捉えるなんて、おばあちゃん感動しちゃった。過去の敗者たちの記録を『地図』だと言い切る強さ、本当に立派よ。これからの彼の挑戦を、ずっと見守らせてね。",
+    "good": "泥臭い努力と熱い魂",
+    "bad": "",
+    "chapters_read": 3,
+    "created_at": "2026-12-13T01:30:41+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

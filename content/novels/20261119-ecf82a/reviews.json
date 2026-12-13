@@ -126,5 +126,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-09T09:06:27+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "雨音と銀色の耳が織り成す小さな喫茶店が、心をゆっくり温める。ピップと凪沙の対話は、都会の速さを忘れさせる。",
+    "good": "温かい雰囲気と設定",
+    "bad": "重い描写が長い",
+    "chapters_read": 6,
+    "created_at": "2026-12-13T01:25:29+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

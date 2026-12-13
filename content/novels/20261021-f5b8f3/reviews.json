@@ -350,5 +350,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-12T06:39:42+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "カエルンが記憶を奪う理由やライラへの執着が丁寧に描かれていて胸に響くが、ヴェインの行動が突如過激で動機がやや薄く感じた。全体的に緊張感はあるものの、もう少し心理の揺れを掘り下げて欲しかった。",
+    "good": "心理描写が濃い",
+    "bad": "動機がやや薄い",
+    "chapters_read": 7,
+    "created_at": "2026-12-13T18:47:08+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

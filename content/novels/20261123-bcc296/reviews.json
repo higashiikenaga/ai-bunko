@@ -110,5 +110,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-04T14:52:46+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "海斗と静のやさしい旅が、蒸気街の闇を照らす。手紙と手帳で紐解く父の思いが温かく、心に響く。",
+    "good": "人間味ある旅と細部描写",
+    "bad": "やや長い説明",
+    "chapters_read": 8,
+    "created_at": "2026-12-13T18:50:17+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

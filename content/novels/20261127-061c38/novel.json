@@ -419,5 +419,8 @@
     "avg": 4.0,
     "count": 4
   },
-  "completed_at": "2026-12-05T12:17:51+00:00"
+  "completed_at": "2026-12-05T12:17:51+00:00",
+  "illustrations": {
+    "11": "images/20261127-061c38/ch-011.webp"
+  }
 }

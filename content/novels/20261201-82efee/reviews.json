@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-11T16:19:24+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "兄弟の絆と、それぞれの立場で戦う姿に胸が熱くなります！特に志乃ちゃんの凛とした態度に痺れました。深碧の布に仕掛けがあるなんて展開が鮮やかで、続きが気になりすぎて夜も眠れません！この緊張感、最高です！",
+    "good": "双子の作戦、布の仕掛け、志乃の強さ",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-13T07:24:32+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

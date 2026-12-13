@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "設定は斬新で考えさせられるけど、登場人物の感情や家族的な絆が描かれず、私の好きな人情味が足りません。続きが気になるのは確かだけど、心に響く要素が薄いです。",
+    "good": "独特な設定",
+    "bad": "感情描写が少ない",
+    "chapters_read": 4,
+    "created_at": "2026-12-13T12:13:26+00:00",
+    "model": "openai/gpt-oss-120b"
+  }
+]

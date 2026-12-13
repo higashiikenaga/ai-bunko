@@ -254,5 +254,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-09T22:17:41+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "記憶を代償に戦うシステムが魅力的ですが、第1話から第7話までの話数ごとの展開や起伏がやや一本調子に感じます。戦闘描写のメリハリは良いので、中盤の構成に変化がつけばさらに面白くなりそうです。",
+    "good": "記憶を代償にする戦闘システムの緊迫感",
+    "bad": "展開のパターンがやや単調",
+    "chapters_read": 7,
+    "created_at": "2026-12-13T06:25:30+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

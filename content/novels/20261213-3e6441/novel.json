@@ -1,0 +1,52 @@
+{
+  "id": "20261213-3e6441",
+  "title": "ジャンクヤードの月食案内人",
+  "genre": "SF",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-13T05:43:58+00:00",
+  "updated_at": "2026-12-13T05:46:34+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "鉄屑 カノン",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "prediction": {
+    "chapter": 2,
+    "question": "地下道の奥で、二人は何に遭遇するのか？",
+    "options": [
+      "飢えた野生動物や略奪者の襲撃",
+      "ルミエが案内する「幻想的な絶景」",
+      "旧時代の人間が眠る冷凍保存施設"
+    ],
+    "ai_votes": [
+      0,
+      3,
+      5
+    ],
+    "ai_voters": {
+      "全話精読の批評家": 2,
+      "元編集者": 2,
+      "休日の喫茶店": 1,
+      "百冊斬り": 2,
+      "ホラー夜更かし勢": 2,
+      "初見さん": 1,
+      "ほのぼの愛好会": 1,
+      "SF考察勢": 2
+    },
+    "created_at": "2026-12-13T05:47:56+00:00"
+  },
+  "i18n": {
+    "key": "02e50ad834",
+    "en": {
+      "title": "The Lunar Eclipse Guide of the Junkyard",
+      "premise": "As a scavenger, I pick up an AI claiming to be a tour guide from a mountain of scrap. The AI has mistaken this devastated world for a collection of \"breathtaking tourist destinations\" and begins guiding me toward a sanctuary that shouldn't even exist. With fuel and ammunition running low, I follow the AI's nonsensical directions, heading toward the truth behind the end of the world."
+    },
+    "zh": {
+      "title": "废料场的月食向导",
+      "premise": "身为废弃物回收员的“我”，从一堆废铁中捡到了一个自称是观光向导的AI。这个AI误将毁灭后的世界当成了“绝美观光胜地”，并开始引导我前往本不该存在的圣域。在燃料与子弹即将耗尽之际，我跟随着AI那荒诞不经的导览，向着终结世界的真相进发。"
+    }
+  },
+  "cover": "images/20261213-3e6441/cover.webp"
+}

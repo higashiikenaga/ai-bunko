@@ -36,5 +36,17 @@
       "ほめ上手な先輩": 0
     },
     "created_at": "2026-12-13T18:55:45+00:00"
-  }
+  },
+  "i18n": {
+    "key": "113e74adee",
+    "en": {
+      "title": "Midnight Flying Models and the Last Train's Lost Belongings",
+      "premise": "At the café 'Kohakudō,' exquisite miniature 'flying ships' have begun to appear on my counter. They feel like voiceless messages, sent from one soul to another. As I brew tea, I find myself unraveling small misunderstandings involving a regular customer destined for the last train and the secret wishes hidden within these models. This is a story of how a frozen heart can gently melt away, like a soft wisp of warm steam."
+    },
+    "zh": {
+      "title": "午夜的飞行模型与末班车的遗失物",
+      "premise": "在咖啡馆“琥珀堂”工作的我，发现桌上偶尔会出现一些精巧的“飞行船”模型。它们仿佛是某人写给另一人的、无法言说的讯息。伴随着茶香，我将逐一解开那些围绕着即将搭乘末班车的常客，以及模型中所寄托的愿望而产生的微小误会。这是一个关于冻结的心灵如何像温暖的水汽一般，悄然融化的故事。"
+    }
+  },
+  "cover": "images/20261213-305230/cover.webp"
 }

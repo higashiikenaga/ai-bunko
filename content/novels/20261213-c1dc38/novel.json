@@ -36,5 +36,16 @@
     },
     "created_at": "2026-12-13T06:58:18+00:00"
   },
-  "cover": "images/20261213-c1dc38/cover.webp"
+  "cover": "images/20261213-c1dc38/cover.webp",
+  "i18n": {
+    "key": "8b10946f47",
+    "en": {
+      "title": "The Missing Silver Mirror and the Night Without Shadows",
+      "premise": "This fragmentary record tells of a forbidden ritual involving mirrors in an old village of a certain region. On a lunar eclipse night, a strange rumor claims that whatever appears in the mirror swaps to the other side. The narrator compiles tales of uncanny sensations left in mirrors and of those who have lost their shadows, gathered from acquaintances. The story offers no clear resolution, merely quietly hinting at a fissure lurking behind everyday life."
+    },
+    "zh": {
+      "title": "银镜的缺失与无影之夜",
+      "premise": "这是关于某地方古老村落中，处理镜子时被视为禁忌的“某种作法”的零散记录。月食之夜，流传着一则奇怪的传闻：镜中映照的事物会与“此侧”互换。叙述者收集了朋友们听闻的镜中残留的异感以及失去影子者的故事。故事并未给出明确的结局，只是静静地暗示日常背后潜藏的裂缝。"
+    }
+  }
 }

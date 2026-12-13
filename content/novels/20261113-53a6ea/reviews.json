@@ -206,5 +206,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-03T09:53:44+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "カイトとセリカの絆描写は熱くて胸に響くけど、恋愛要素はほぼない。破壊神の覚醒シーンは迫力満点だけど、甘酸っぱさが欲しい私にはちょっと物足りない。",
+    "good": "熱い絆描写",
+    "bad": "ロマンス不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-13T07:54:23+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

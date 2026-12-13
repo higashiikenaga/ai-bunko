@@ -686,5 +686,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-12T17:21:17+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "異世界帰りの司書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "音と静寂を対立させた設定は面白いが、塔の描写がやや抽象的で具体性に欠け、展開がテンポよく進む反面、設定の掘り下げが足りない印象です。",
+    "good": "音と静寂の対比が新鮮",
+    "bad": "塔内部の設定が薄い",
+    "chapters_read": 8,
+    "created_at": "2026-12-13T13:21:29+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

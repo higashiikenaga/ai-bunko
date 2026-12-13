@@ -1,0 +1,56 @@
+- name: 朝陽 (あさひ)
+  role: 主人公
+  age: 24
+  gender: 男性
+  appearance: 旅慣れた風貌、墨の跡が残る指先、穏やかながら意志の強い瞳を持つ青年。
+  personality: 観察眼に優れ、慈悲深い。一人称は「私」。
+  speech_style: 丁寧で落ち着いた、情緒のある言葉遣い。
+  background: 日本の都から西域へと流れてきた、放浪の絵師。
+  motivation: 白猫の孤独を理解し、その真の姿を絵に描き留めること。
+  relationships:
+  - name: 白猫
+    relation: 導き手であり、守るべき対象
+  arc: 記録者としての客観的な視点から、愛する者のために己を捧げる主観的な献身へと変化する。
+- name: 白 (はく)
+  role: 相棒
+  age: 不詳
+  gender: 不明
+  appearance: 雪のように白い毛並みの猫。正体は、影を纏った美しい青年。
+  personality: 寡黙で冷淡を装っているが、根は非常に孤独。一人称は「我」。
+  speech_style: 突き放すような、しかしどこか哀切を帯びた話し方。
+  background: かつて愛する者を守れなかった執着から生まれた、国を滅ぼした大妖。
+  motivation: 忘却の果てに、ただ静かに消え去ること。
+  relationships:
+  - name: 朝陽
+    relation: 唯一、己を「個」として認識した人間
+  arc: 孤独な獣から、名を授かることで「ひとつの魂」へと還る。
+- name: ゾラン
+  role: 敵役
+  age: 52
+  gender: 男性
+  appearance: 砂塵に焼けた褐色の肌、儀礼用の重厚な法衣、鋭い眼光を持つ老人。
+  personality: 厳格な秩序主義者。一人称は「私（わたくし）」。
+  speech_style: 威厳があり、有無を言わせぬ断定的な口調。
+  background: 水鏡の都の均衡を保つ祭司長。妖怪たちの飢えを防ぐため、記憶の循環を管理している。
+  motivation: 禁忌の儀式を阻止し、都の崩壊を防ぐこと。
+  relationships:
+  - name: 朝陽
+    relation: 秩序を乱す闖入者
+  - name: 白猫
+    relation: 封印すべき災厄
+  arc: 秩序の守護者としての立場と、朝陽の示した慈愛の間で葛藤する。
+- name: メイリン
+  role: 脇役
+  age: 22
+  gender: 女性
+  appearance: 異国の装束、銀の耳飾り、記憶の欠片を詰めた小瓶を多数持つ女性。
+  personality: 享楽的で掴みどころがない。一人称は「あたい」。
+  speech_style: 軽快で、少し投げやりな口調。
+  background: 訪れる旅人から「記憶」を買い取り、都の糧とする商人。
+  motivation: 自身の空虚を埋めるための、より鮮烈な記憶の収集。
+  relationships:
+  - name: 朝陽
+    relation: 情報提供者
+  - name: 白猫
+    relation: かつて多くの記憶を吸い取った対象
+  arc: 記憶を単なる商品として扱っていたが、朝陽の自己犠牲を通じて、記憶の持つ重みを知る。

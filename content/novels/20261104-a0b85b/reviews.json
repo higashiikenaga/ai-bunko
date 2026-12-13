@@ -318,5 +318,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-09T18:39:02+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "物語は家族や愛情のテーマが散りばめられ、感情描写も豊か。ただし、結晶や神話的要素が多くてやや入りにくい。",
+    "good": "感情描写と象徴的結晶が魅力",
+    "bad": "複雑な設定で理解しづらい",
+    "chapters_read": 10,
+    "created_at": "2026-12-13T01:56:53+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

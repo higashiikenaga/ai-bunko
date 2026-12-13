@@ -590,5 +590,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-11T18:30:07+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "異世界ファンタジーの枠を超えた、記憶と色彩が絡む重いテーマ。カイルの自己犠牲は感動的だが、展開がやや重く、読後感は冷たくなる。",
+    "good": "重厚なテーマと緻密な世界設定",
+    "bad": "展開がやや重く、読後感が冷たい",
+    "chapters_read": 9,
+    "created_at": "2026-12-13T09:24:09+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

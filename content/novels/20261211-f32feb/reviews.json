@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-12T20:43:37+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 1
+    },
+    "comment": "「AIが人間の心に触れて覚醒する」っていうテンプレの詰め合わせ。システムログの演出や『効率』と『質感』の対比とか、どこかで見た表現ばかりで既視感がすごい。文章に酔っているだけで、AI小説としての新鮮味が全くない。",
+    "good": "雰囲気作りは丁寧",
+    "bad": "AI描写が陳腐すぎる",
+    "chapters_read": 2,
+    "created_at": "2026-12-13T22:25:22+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

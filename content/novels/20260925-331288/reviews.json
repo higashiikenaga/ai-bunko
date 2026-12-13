@@ -830,5 +830,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-02T00:55:08+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "情報が結晶になる設定や観測者が宇宙の定数になる展開は新鮮で面白いです。特にエライアスが『栞』になるシーンは胸に響きましたが、語りがやや散漫で掴みづらいところもありました",
+    "good": "情報設定が斬新",
+    "bad": "説明が冗長で分かりにくい",
+    "chapters_read": 7,
+    "created_at": "2026-12-13T06:41:02+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

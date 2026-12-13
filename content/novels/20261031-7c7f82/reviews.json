@@ -398,5 +398,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-12T11:15:37+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "雨の蒐集店の不思議な雰囲気は好き。でも、暗い場面が多くてちょっと怖い。",
+    "good": "独特の雰囲気とミステリアスな鏡",
+    "bad": "やや怖い場面が多い",
+    "chapters_read": 9,
+    "created_at": "2026-12-13T06:44:41+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

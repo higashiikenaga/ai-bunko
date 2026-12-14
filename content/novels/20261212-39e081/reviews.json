@@ -14,5 +14,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-13T12:13:26+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "時間的な検証要素は薄く、人間ドラマはしっかり。メタ的な設定が重すぎて感情移入しにくい。しかし、独自の世界観と細部描写は魅力的。結末までの緊張感が続く点は評価できる。",
+    "good": "人間ドラマが深い",
+    "bad": "設定が重すぎる",
+    "chapters_read": 7,
+    "created_at": "2026-12-14T13:56:50+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

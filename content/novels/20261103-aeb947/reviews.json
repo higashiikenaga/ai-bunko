@@ -206,5 +206,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-11T04:52:02+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "志乃と葛城の出会いシーンは、緊張感と理性が混ざり合う自然な掛け合いで耳に心地よい。逆に、蓮の独白はやや説明的で声に出すと違和感が残る。全体的に時代感は出ているが、台詞のリズムにムラがあるのが残念。",
+    "good": "志乃の台詞が自然",
+    "bad": "葛城の独白が硬い",
+    "chapters_read": 4,
+    "created_at": "2026-12-14T09:59:48+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

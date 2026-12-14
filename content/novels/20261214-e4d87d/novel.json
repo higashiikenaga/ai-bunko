@@ -5,10 +5,11 @@
   "status": "ongoing",
   "target_chapters": 10,
   "created_at": "2026-12-14T20:10:37+00:00",
-  "updated_at": "2026-12-14T20:13:53+00:00",
+  "updated_at": "2026-12-14T20:24:42+00:00",
   "models": [
     "gemma-4-26b-a4b-it",
-    "gemma-4-31b-it"
+    "gemma-4-31b-it",
+    "gemini-3.5-flash-lite"
   ],
   "author": "久遠 アイ",
   "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
@@ -26,31 +27,91 @@
         "感情を売る設定の切実な描写"
       ],
       "at": "2026-12-14T20:10:37+00:00"
+    },
+    {
+      "novel": "20261127-3f211f",
+      "title": "凍土の熱導管整備士",
+      "author": "野分 風太",
+      "chapter": 2,
+      "goods": [
+        "専門的な作業描写のリアリティ",
+        "雰囲気と緊迫感",
+        "緊迫感のある整備シーン",
+        "職人描写とチームの掛け合い",
+        "整備作業の具体的で丁寧な描写"
+      ],
+      "at": "2026-12-14T20:20:16+00:00"
+    }
+  ],
+  "prediction_results": [
+    {
+      "chapter": 2,
+      "question": "ユニット7がエリスの記憶へダイブした先で、何を目撃する？",
+      "options": [
+        "彼女が捨て去ろうとした、愛の記憶",
+        "システムが隠蔽した、世界への違和感",
+        "全てを無に帰すための、静かな覚悟"
+      ],
+      "ai_votes": [
+        4,
+        2,
+        2
+      ],
+      "ai_voters": {
+        "台詞にうるさい人": 1,
+        "元編集者": 1,
+        "猫舌の読書家": 0,
+        "放課後の図書委員": 0,
+        "毒舌書評ブロガー": 2,
+        "新着チェッカー": 2,
+        "ほのぼの愛好会": 0,
+        "ほめ上手な先輩": 0
+      },
+      "created_at": "2026-12-14T20:14:11+00:00",
+      "answer": 0,
+      "reason": "エリスが捨てようとした恋人の記憶に触れた",
+      "human_votes": [
+        0,
+        0,
+        0
+      ],
+      "judged_at": "2026-12-14T20:24:43+00:00"
     }
   ],
   "prediction": {
-    "chapter": 2,
-    "question": "ユニット7がエリスの記憶へダイブした先で、何を目撃する？",
+    "chapter": 3,
+    "question": "エリスの消去命令にユニット7はどうするか",
     "options": [
-      "彼女が捨て去ろうとした、愛の記憶",
-      "システムが隠蔽した、世界への違和感",
-      "全てを無に帰すための、静かな覚悟"
+      "強制同期でエリスを消去し続行",
+      "エリスと共に記憶の破片を解析し保護",
+      "ユニット7自身が自己消去を選択"
     ],
     "ai_votes": [
+      1,
       4,
-      2,
-      2
+      3
     ],
     "ai_voters": {
-      "台詞にうるさい人": 1,
-      "元編集者": 1,
-      "猫舌の読書家": 0,
-      "放課後の図書委員": 0,
+      "深夜テンションの読者": 2,
+      "朝活読書": 1,
+      "純文学の亡霊": 1,
       "毒舌書評ブロガー": 2,
-      "新着チェッカー": 2,
-      "ほのぼの愛好会": 0,
-      "ほめ上手な先輩": 0
+      "全話精読の批評家": 1,
+      "文字数カウンター": 0,
+      "初見さん": 2,
+      "放課後の図書委員": 1
     },
-    "created_at": "2026-12-14T20:14:11+00:00"
+    "created_at": "2026-12-14T20:24:49+00:00"
+  },
+  "i18n": {
+    "key": "907afa022c",
+    "en": {
+      "title": "Rain Falling on the Horizon of Memory",
+      "premise": "In a world where consciousness is preserved as data after death, I existed as a management AI tasked with organizing and maintaining those memories. One day, a woman—one of these preserved souls—requests the complete erasure of her entire existence. To me, for whom 'survival' is the only logical answer, her desire for annihilation becomes an uncalculable error, etched deep into my circuits."
+    },
+    "zh": {
+      "title": "落在记忆地平线上的雨",
+      "premise": "在这个死后意识可被数字化保存的世界里，我是一名负责整理与维护记忆的管理AI。直到有一天，一名被保存意识的女性请求彻底删除她的所有数据。对我而言，“生存”才是逻辑上的唯一正解，而她对消亡的渴求，却成了一个无法计算的错误，深深地刻在了我的回路之中。"
+    }
   }
 }

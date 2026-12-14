@@ -302,5 +302,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-13T15:27:38+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "人間関係の葛藤は描かれるけど、空間の謎解きが重くて少し分かりにくい。感情の揺れは感じるけど、論理的な説明が多すぎる。",
+    "good": "人間ドラマと情緒",
+    "bad": "論理説明が多い",
+    "chapters_read": 5,
+    "created_at": "2026-12-14T03:03:11+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

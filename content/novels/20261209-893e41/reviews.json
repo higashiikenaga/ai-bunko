@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-14T06:05:44+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全話精読の批評家",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "全体的に雰囲気は濃いが、プロットは散漫で伏線が整理されていない。登場人物の動機も浅く、文体は冗長。特に第3話の廃船シーンは雰囲気だけで実質的な情報提供がなく、読者を置き去りにする。",
+    "good": "雨の描写は情感的",
+    "bad": "構成が散漫で混乱",
+    "chapters_read": 3,
+    "created_at": "2026-12-14T16:39:04+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

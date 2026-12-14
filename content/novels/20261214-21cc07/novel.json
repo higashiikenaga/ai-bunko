@@ -52,5 +52,17 @@
       "涙腺ゆるゆる": 2
     },
     "created_at": "2026-12-14T14:30:12+00:00"
-  }
+  },
+  "i18n": {
+    "key": "c6b41615c8",
+    "en": {
+      "title": "The Truth We Can't Log Out Of",
+      "premise": "In a world where lying is physically impossible, I survive as a 'memory junkie,' selling off fragments of other people's memories to scrape by. One day, I stumble upon a 'false memory that should logically never exist' circulating on the market. It suggests that this flawless world is a fake, constructed by a massive program. Deep within my brain, a 'bug' someone has injected begins to run."
+    },
+    "zh": {
+      "title": "无法登出的我们的真相",
+      "premise": "在这个连说谎都物理上不可能的世界里，我作为一个靠变卖他人记忆勉强糊口的“记忆瘾君子”苟活着。有一天，我在市场上捡到了流出的一段“绝不该存在的虚假记忆”。它暗示着这个完美的世界其实是由庞大程序构建出来的赝品。而在我的脑海深处，某人植入的“漏洞”开始悄然运行。"
+    }
+  },
+  "cover": "images/20261214-21cc07/cover.webp"
 }

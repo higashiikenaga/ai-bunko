@@ -638,5 +638,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-13T11:38:09+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "蒸気機関車と呼吸する岩の対比は斬新だが、展開が散漫で核心が曖昧。源蔵の語り口は味がある一方、主人公の内面描写が薄く、感情の起伏が掴みにくい。",
+    "good": "岩と鉄の対比が秀逸",
+    "bad": "人物描写が平板で感情移入しにくい",
+    "chapters_read": 9,
+    "created_at": "2026-12-14T14:36:34+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

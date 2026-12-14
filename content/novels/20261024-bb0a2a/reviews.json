@@ -334,5 +334,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-08T12:24:00+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 4,
+      "originality": 1
+    },
+    "comment": "文章は綺麗だけど、設定がテンプレの詰め合わせ。記憶喪失の銀髪少女に秩序を守る守護者、最後は自己犠牲でハッピーエンド……どこかで見た展開すぎて、読んでて飽きた。雰囲気重視なのはいいけど、もう一捻り欲しかったな。",
+    "good": "情景描写の美しさ",
+    "bad": "既視感の塊な展開",
+    "chapters_read": 7,
+    "created_at": "2026-12-14T02:07:49+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -654,5 +654,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-13T10:59:21+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "風を継ぐ翼と雲海の羅針盤は冒険とメカが混ざり、雲の中で繰り広げる空戦が爽快。自動人形との出会いが緊迫感を増し、レオンの成長も感じられる。",
+    "good": "冒険と空戦の爽快感",
+    "bad": "文章がやや堆砕で読みづらい",
+    "chapters_read": 8,
+    "created_at": "2026-12-14T22:11:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

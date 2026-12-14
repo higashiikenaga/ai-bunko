@@ -350,5 +350,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-02T16:10:02+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "『霧を貫く光の剣』で潮崎の冷静さと凪原の焦燥が対照的に描かれ、瀬戸の心理が揺れ動く様が胸に響いた。ただ、光学説明がやや長くてテンポが止まるところが残念。",
+    "good": "潮崎の指導が印象的",
+    "bad": "光学説明が冗長でテンポが崩れる",
+    "chapters_read": 5,
+    "created_at": "2026-12-14T22:08:58+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

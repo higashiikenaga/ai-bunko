@@ -34,5 +34,17 @@
       "流行ウォッチャー": 1
     },
     "created_at": "2026-12-14T02:19:40+00:00"
+  },
+  "cover": "images/20261214-4cc203/cover.webp",
+  "i18n": {
+    "key": "36f3e951c1",
+    "en": {
+      "title": "Afterimages of Zero Seconds, the Passion of Spring",
+      "premise": "Once hailed as a genius, an injury brought me to the brink of giving up on running. In the stillness of days that feel like a stopped clock, I find myself projecting the lost sensation of speed onto the image of a 'flying ship' from an old film. Amidst the swirling cherry blossoms, I resolve to return to the track—to once again feel my own heartbeat and carve out my own time. I will stake my very existence on a difference of 0.01 seconds."
+    },
+    "zh": {
+      "title": "零秒的残像，春之热量",
+      "premise": "曾被称为天才的我，因伤一度想要放弃奔跑。在如停滞时钟般的日子里，我将失去的疾走感，重叠在某部旧影像作品中出现的“飞船”幻象之上。在樱花盛开、漫天飞舞之际，我决定重返赛道，去再次刻画属于自己的心跳与时间。赌上存在的证明，就在那0.01秒的差距之中。"
+    }
   }
 }

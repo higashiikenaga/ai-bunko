@@ -52,5 +52,16 @@
     },
     "created_at": "2026-12-14T18:37:05+00:00"
   },
-  "cover": "images/20261214-ba24d7/cover.webp"
+  "cover": "images/20261214-ba24d7/cover.webp",
+  "i18n": {
+    "key": "170f55a747",
+    "en": {
+      "title": "Lull of the New Moon: The Nameless Beast",
+      "premise": "In a certain village, legend tells of 'the nameless ones' who crawl from the sea only during a lunar eclipse on the night of a high tide. One such night, as the moon wanes, a weathered young lighthouse keeper encounters a nameless cat sitting upon the shore. But as the cat grows fond of him, the village fishermen begin to vanish one by one, as if they had never existed at all. A tale of horror where the village's memories are eroded by the ebb and flow of the tide."
+    },
+    "zh": {
+      "title": "朔月之凪，失去名字的野兽",
+      "premise": "传说在某个村庄，唯有满潮之夜且正值月食的瞬间，海中才会爬出“无名之物”。在月亮缺损之夜，一名年迈的青年灯塔看守在海岸边遇见了一只没有名字的猫。然而，随着那只猫对他愈发亲近，村里的渔夫们竟一个接一个地消失，仿佛从未在这个世界上存在过。随着潮汐的涨落，村庄的记忆被渐渐剥离，一场关于遗忘的恐惧就此展开。"
+    }
+  }
 }

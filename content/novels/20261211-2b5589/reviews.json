@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-13T12:48:43+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "バスの中で読みました！街のネオンと不思議な店の色の対比がすごく綺麗で、一気に世界観に引き込まれます。カイルの孤独感に共感しちゃうし、ルネちゃんのミステリアスな雰囲気も素敵。失った「星の欠片」って何なのか、続きが気になります！",
+    "good": "幻想的な色彩描写が最高",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-12-14T09:31:29+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

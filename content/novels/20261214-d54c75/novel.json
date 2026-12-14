@@ -1,0 +1,50 @@
+{
+  "id": "20261214-d54c75",
+  "title": "凍てつく刻の鞘",
+  "genre": "歴史・時代小説",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-14T09:35:56+00:00",
+  "updated_at": "2026-12-14T09:39:58+00:00",
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gemma-4-31b-it"
+  ],
+  "author": "剣持 隼人",
+  "prediction": {
+    "chapter": 2,
+    "question": "氷の城へ向かう二人を待ち受ける展開は？",
+    "options": [
+      "城の門番との激しい死闘",
+      "雪乃が明かす懐中時計の秘密",
+      "吹雪の中に現れた亡き師の影"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "ホラー夜更かし勢": 2,
+      "深夜徘徊読者": 2,
+      "心理描写フェチ": 1,
+      "雨の日の積読家": 1,
+      "ご都合主義ハンター": 0,
+      "通勤電車の常連": 0,
+      "ラブコメ中毒": 1,
+      "歴史散歩の人": 0
+    },
+    "created_at": "2026-12-14T09:41:26+00:00"
+  },
+  "i18n": {
+    "key": "c1340d60e2",
+    "en": {
+      "title": "Sheath of Frozen Time",
+      "premise": "Clutching a broken pocket watch—a memento from his late master—the ronin Iori journeys to the frozen north. There lies the \"Ice Castle,\" a fortress sealed in snow and ice. In a land of ruthless rule established by a former friend, Iori is forced to question the true meaning of his bushido. To set the stopped clock in motion once more, he must clash blades in the heart of the extreme cold."
+    },
+    "zh": {
+      "title": "冰封时之鞘",
+      "premise": "紧握着亡师留下的遗物——一块损坏的怀表，浪人伊织前往北方。在那里，矗立着被冰雪封锁的要塞“冰之城”。在昔日好友建立的冷酷统治之地，伊织将审视自己的武士道。为了让停滞的时间再次流动，伊织将在极寒之地展开激战。"
+    }
+  }
+}

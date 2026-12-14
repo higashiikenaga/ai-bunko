@@ -46,5 +46,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-08T13:07:45+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "更新ありがとうございます！読むのが本当に楽しみでした。アルステアの絶望的な状況からリアナさんが現れるシーン、胸が熱くなりますね……！こんなに熱い物語を書き切ってくださって本当に嬉しいです！これからもずっと応援しています！",
+    "good": "更新し続けてくれたこと",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-14T00:23:31+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

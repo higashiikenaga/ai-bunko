@@ -222,5 +222,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-10T04:22:27+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "情報過多で冗長な説明が目立ち、テンポが削がれる。カイの内面描写はややくどいが、ニコの掛け合いは面白い。しかし全体的に情報の洪水が逆に読者を疲労させ、核心にたどり着くまでの道のりが長すぎる。",
+    "good": "ニコの掛け合いが鮮やか",
+    "bad": "冗長な説明が多すぎ",
+    "chapters_read": 4,
+    "created_at": "2026-12-14T00:18:01+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "id": "20261214-d10420",
+  "title": "銀河の余白を縫う糸",
+  "genre": "日常ほのぼの",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-14T00:32:12+00:00",
+  "updated_at": "2026-12-14T00:33:55+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "鏡 ミライ",
+  "prediction": {
+    "chapter": 2,
+    "question": "オルゴールの修理中、レンが耳にした「音」の正体は？",
+    "options": [
+      "止まっていた記憶の旋律",
+      "都市の管理AIの警告音",
+      "誰かの呼びかける声"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "ジャンル横断者": 0,
+      "ねこ背の文学少女": 0,
+      "通勤電車の常連": 1,
+      "朝ドラ好きの主婦": 2,
+      "雨の日の積読家": 0,
+      "冒険譚の旅人": 2,
+      "新着チェッカー": 1,
+      "元新人賞下読み": 1
+    },
+    "created_at": "2026-12-14T00:33:58+00:00"
+  },
+  "i18n": {
+    "key": "8a798eab1f",
+    "en": {
+      "title": "Threads Stitching the Margins of the Galaxy",
+      "premise": "In an era of total automation, the need to create has vanished. Bathed in perpetual artificial light, the city has forgotten how to sleep. In a quiet corner of this sleepless metropolis, Ren makes his living repairing worn-out memory circuits and obsolete household appliances. But one night, as a lunar eclipse causes the city's lights to flicker, he discovers an ownerless, antique music box. It is a precious fragment of a soul, left behind by the relentless march of progress."
+    },
+    "zh": {
+      "title": "缝合银河留白之线",
+      "premise": "这是一个全自动生活已臻完善、人们甚至不再需要亲手创造任何事物的时代。在二十四小时不间断的人造光照耀下，这座城市早已忘记了睡眠。在这座“不眠之城”的角落里，主角莲 (Ren) 靠修理陈旧的记忆回路与报废的旧式家电维持生计。直到一个月食之夜，当城市的人造光因月影而微微摇曳时，他偶然拾起了一个无人认领的“奏响旋律的旧八音盒”。那是被技术进步所遗忘的，某段珍贵记忆的碎片。"
+    }
+  }
+}

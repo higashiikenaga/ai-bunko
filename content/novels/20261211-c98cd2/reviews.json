@@ -46,5 +46,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-13T01:13:32+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "サイバーパンクや記憶のサルベージという使い古された設定の寄せ集めで、文学的な必然性が微塵も感じられない。型通りの台詞回しや「心の空白」といった陳腐な表現が鼻につき、安っぽい娯楽小説の域を出ていない。到底読むに値しない。",
+    "good": "特になし",
+    "bad": "陳腐なSF的ギミックと型通りの描写",
+    "chapters_read": 1,
+    "created_at": "2026-12-14T09:08:09+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

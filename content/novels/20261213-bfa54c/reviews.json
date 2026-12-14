@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "新着チェッカー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "凪斗と湊の対比で熱くなる。試合シーンは迫力あるけど、語り口がやや詩的で読みにくい。",
+    "good": "熱い挑戦と再起",
+    "bad": "語り口がやや詩的",
+    "chapters_read": 1,
+    "created_at": "2026-12-14T08:45:35+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

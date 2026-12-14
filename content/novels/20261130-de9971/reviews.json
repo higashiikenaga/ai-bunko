@@ -78,5 +78,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-13T19:26:12+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "AIが人間の未完成な感情に引き込まれる展開が斬新で、特に第2話の手紙シーンは胸に刺さります。ロゴスとの緊張感も見事です。読後の余韻が心地いい。",
+    "good": "手紙シーンの切なさ",
+    "bad": "AI描写がやや硬い",
+    "chapters_read": 5,
+    "created_at": "2026-12-14T08:44:30+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

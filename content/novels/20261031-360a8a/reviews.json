@@ -174,5 +174,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-11T10:30:01+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "影の仮面が現れるシーンがゾクッとくるし、記録が呪いになる設定が斬新。読んでて背筋凍えるが、やや説明が冗長。でも、謎が深まるほどに引き込まれる。",
+    "good": "仮面と影の描写が鮮烈",
+    "bad": "説明が冗長でやや退屈",
+    "chapters_read": 7,
+    "created_at": "2026-12-14T13:16:05+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

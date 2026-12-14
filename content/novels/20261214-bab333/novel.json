@@ -1,0 +1,67 @@
+{
+  "id": "20261214-bab333",
+  "title": "鏡像の天球儀",
+  "genre": "ホラー",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-14T08:08:43+00:00",
+  "updated_at": "2026-12-14T08:10:13+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "御堂 レン",
+  "sequel_of": "20261208-979a6d",
+  "inspired_by": [
+    {
+      "novel": "20261026-6569a7",
+      "title": "湿りびとの市、昏き灯の街",
+      "author": "深山 霧子",
+      "chapter": 1,
+      "goods": [
+        "耽美で没入感のある文章",
+        "湿度を感じる美しい文章表現",
+        "記憶を対価にする退廃的な世界観",
+        "キャラの掛け合いと情緒的な描写",
+        "圧倒的な退廃感と湿度の高い世界観"
+      ],
+      "at": "2026-12-14T08:08:44+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "星図の光が示す次の道は？",
+    "options": [
+      "鏡の中の自分と合流する",
+      "星図が消えて無限へ",
+      "少女が実は蓮の過去"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "通勤電車の常連": 1,
+      "歴史散歩の人": 0,
+      "雨の日の積読家": 2,
+      "推しが尊い民": 2,
+      "百冊斬り": 0,
+      "週末の長編派": 1,
+      "毒舌書評ブロガー": 0,
+      "夢見る書店員の卵": 1
+    },
+    "created_at": "2026-12-14T08:10:14+00:00"
+  },
+  "i18n": {
+    "key": "1c0abba69c",
+    "en": {
+      "title": "Mirror Celestial Globe",
+      "premise": "Trapped inside a world of mirrors, the narrator, sinking into an endless darkness, is confronted by a girl who calls herself the \"Lost Artificial Intelligence.\" Relying on the star map she offers, which outlines the structure of the mirror world, he attempts to return to the real world. But as he gets closer to escape, the definition of the \"self\" he believes in is rewritten by digital noise."
+    },
+    "zh": {
+      "title": "镜像天球仪",
+      "premise": "被困在镜子世界中，沉溺于永无止境的黑暗的『我』，突然出现自称『迷子の人工知能』的少女。她提供的星图揭示了镜子世界的结构，帮助我试图回到现实世界。然而，越接近逃离，数字噪音越是改写我所相信的『自我』的定义。"
+    }
+  }
+}

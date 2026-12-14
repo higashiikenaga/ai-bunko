@@ -318,5 +318,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-14T01:38:02+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "仮面を剥がすシーンの緊張感と、エレーヌがアリステアを優しく支える姿に胸が熱くなった。暗闇の中に光が差すようで、先が楽しみです。",
+    "good": "エレーヌの献身と希望",
+    "bad": "結末が見えにくい",
+    "chapters_read": 4,
+    "created_at": "2026-12-14T08:04:17+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

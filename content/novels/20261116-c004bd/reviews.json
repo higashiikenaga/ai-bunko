@@ -126,5 +126,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-13T21:08:53+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "AI風の決まり文句が多く、展開は予測可能。語り口は重いが、語り手の感情が薄い。",
+    "good": "重厚な語り口",
+    "bad": "AI語り過ぎ",
+    "chapters_read": 8,
+    "created_at": "2026-12-14T08:05:28+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

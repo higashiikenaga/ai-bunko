@@ -382,5 +382,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-07T00:51:09+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "毒舌書評ブロガー",
+    "score": 2,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 3
+    },
+    "comment": "豪華語調はまるで香水のようだが、実体は薄い。セラフィナの呪いが繰り返す真実は、感覚だけで終わる。キャラは表面的で動きがない。",
+    "good": "独創的呪い設定",
+    "bad": "語り口が冗長",
+    "chapters_read": 9,
+    "created_at": "2026-12-14T16:04:14+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

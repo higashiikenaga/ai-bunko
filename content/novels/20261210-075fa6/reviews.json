@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-11T03:38:15+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "潮満ちる夜は雰囲気はあるものの、展開はやや遅く、キャラの深みも足りない。興味はあるが期待は少し下がる。",
+    "good": "雰囲気がある",
+    "bad": "展開が遅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-14T16:03:13+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

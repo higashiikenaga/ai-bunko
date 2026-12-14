@@ -206,5 +206,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-12T09:06:50+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "空想と家族の温度が混ざり、母の味を探し求めるエリナの旅は感情豊かだが、説明が長くて場面転換が遅い。冒頭の雰囲気は引き込むが、続きはやや停滞。",
+    "good": "空の味と家族感情",
+    "bad": "説明が長すぎて停滞",
+    "chapters_read": 8,
+    "created_at": "2026-12-14T23:13:43+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

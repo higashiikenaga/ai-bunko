@@ -366,5 +366,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-12T19:13:14+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "無機質な世界で、エラーとして存在するライラちゃんが尊すぎて無理……。感情指数が跳ね上がるソラとの関係性も最高だし、管理AIに抗う「ノイズ」の感じがめちゃくちゃ好き。青い光の描写が綺麗で、二人がどこまで行けるのか目が離せません！",
+    "good": "ライラとソラの関係性",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-14T21:29:10+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -782,5 +782,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-14T00:06:33+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "タイトルが長すぎて覚えにくいし、導入が説明過多。第6話の『不完全な記録』は哲学的で面白いが、キャラの感情描写が薄くて共感しにくい。",
+    "good": "不完全さを活かす哲学",
+    "bad": "導入が冗長",
+    "chapters_read": 7,
+    "created_at": "2026-12-14T21:23:28+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

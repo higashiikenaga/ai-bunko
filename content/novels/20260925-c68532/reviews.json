@@ -718,5 +718,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-10T13:44:09+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "傲慢さを自覚して成長する主人公と律の関係が最高！第4・5話の精神的変化を描く成長物語として完璧な構成に引き込まれました。",
+    "good": "主人公の心理描写と成長のプロセス",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-14T13:03:11+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

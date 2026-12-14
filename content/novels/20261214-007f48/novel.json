@@ -51,5 +51,16 @@
       "ほのぼの愛好会": 2
     },
     "created_at": "2026-12-14T12:24:20+00:00"
+  },
+  "i18n": {
+    "key": "3417b033af",
+    "en": {
+      "title": "Memory Overwrite: The Forbidden Circuit Strategy",
+      "premise": "In a city where memories and skills are traded like books, I am an agent who uses a secondhand bookstore as a front for dangerous data recovery missions. My life changes the day I acquire a forbidden \"Index\" capable of rewriting the laws of the world, placing me in the crosshairs of the mega-corporation that rules the city. With limited skill slots to manage strategically, I must rely on wit and cunning to navigate a desperate battle for survival."
+    },
+    "zh": {
+      "title": "内存覆盖：禁书回路的攻略法",
+      "premise": "在这个将记忆与技能作为“书”进行买卖的城市里，我以旧书店为掩护，是一名承接危险数据回收任务的代理人。某日，我获得了一本能改写世界法则的禁忌之“索引（Index）”，从此被支配城市的巨大企业追杀。在有限的技能槽位中进行战略性切换，凭借智慧与博弈，在绝望的战局中寻找攻略之法。"
+    }
   }
 }

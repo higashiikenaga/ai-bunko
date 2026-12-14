@@ -398,5 +398,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-06T05:31:58+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "不思議な光と失踪の謎が絡む、切なくて引き込まれる展開。心に残る青い時間と隠された扉が印象的。感動しつつも謎解きが面白い。でも、終盤の伏線解明が遅く、少し退屈に感じた部分もありました。",
+    "good": "青い時間と隠れ扉が魅力的",
+    "bad": "終盤の伏線解明が遅い",
+    "chapters_read": 9,
+    "created_at": "2026-12-14T17:31:05+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

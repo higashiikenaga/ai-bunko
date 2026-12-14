@@ -622,5 +622,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-08T19:51:10+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "食レポは丁寧で飽きないが、AIと陽菜の恋がチープで展開が読める。第5話の黄金たい焼きは唯一光るが、全体的にテンポが遅く感情移入できなかった。",
+    "good": "食レポが詳細",
+    "bad": "恋愛が安っぽい",
+    "chapters_read": 9,
+    "created_at": "2026-12-14T17:21:06+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

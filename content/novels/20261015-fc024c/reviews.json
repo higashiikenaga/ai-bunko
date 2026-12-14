@@ -398,5 +398,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-02T08:23:35+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "設定考証班",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "空と記憶が混ざり合う設定は魅力的だが、機体の物理法則や魔力の扱いに抜けが目立つ。猫の行動は可愛いが人物描写が浅い。",
+    "good": "想像力豊かな風景描写",
+    "bad": "物理的整合性が薄い",
+    "chapters_read": 9,
+    "created_at": "2026-12-14T01:22:45+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

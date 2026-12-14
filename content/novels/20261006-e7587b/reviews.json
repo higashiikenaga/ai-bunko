@@ -414,5 +414,21 @@
     "chapters_read": 6,
     "created_at": "2026-11-30T21:33:47+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "走りのスピード感と恐怖を燃料に変える心理戦が面白い。キャラの深みは足りず、SF的な理論は薄い。",
+    "good": "走りと恐怖の心理描写が秀逸",
+    "bad": "SF的要素が薄く物足りない",
+    "chapters_read": 6,
+    "created_at": "2026-12-14T19:43:53+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

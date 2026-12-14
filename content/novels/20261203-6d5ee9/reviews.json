@@ -78,5 +78,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-10T21:53:26+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "淡い灰色の街と白磁の駅という対照的な舞台が印象的で、記憶と代価を巡る哲学的な駆け引きに引き込まれた。特に恭平と蓮のやり取りが胸を打つが、展開がやや説明的でテンポが止まる箇所もある。",
+    "good": "舞台設定と哲学的テーマが秀逸",
+    "bad": "展開が説明的でテンポが遅い",
+    "chapters_read": 4,
+    "created_at": "2026-12-14T19:42:17+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -254,5 +254,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-14T10:23:35+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "新作を漁っていて見つけた伝奇。まだ7話しか出ておらず、全体でどれほどのボリュームになるのか全く見えない。更新が止まらないか心配で、正直まだ完結まで読み切れるか不安が大きいのが本音。",
+    "good": "記憶を巡る独特な世界観",
+    "bad": "連載初期で話数が少なすぎる",
+    "chapters_read": 7,
+    "created_at": "2026-12-15T21:34:39+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

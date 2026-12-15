@@ -686,5 +686,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-06T01:57:11+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "湊が鏡に映る自分を見つめるシーンは雰囲気がいいが、長老の台詞が説明的すぎて冗長。全体的に陳腐な比喩が目立ち、読んでいて息苦しい。",
+    "good": "雰囲気のある鏡シーン",
+    "bad": "説明的な台詞が多い",
+    "chapters_read": 4,
+    "created_at": "2026-12-15T19:28:57+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

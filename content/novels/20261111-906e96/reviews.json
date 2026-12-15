@@ -206,5 +206,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-05T09:54:51+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "会話の不自然さが気になります。「正解に辿り着くために」とか、緊迫した場面でやけに理屈っぽいセリフ回しをするのが少し冷めてしまいます。せっかくのダークな世界観や殺陣の描写が良いだけに、もっと自然な言葉で語らせてほしいです。",
+    "good": "ダークで重厚な世界観",
+    "bad": "会話が説明的で不自然",
+    "chapters_read": 8,
+    "created_at": "2026-12-15T19:44:02+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

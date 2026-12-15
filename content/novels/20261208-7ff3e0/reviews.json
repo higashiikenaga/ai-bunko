@@ -62,5 +62,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-11T18:19:08+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "カイの記憶に執着する姿や、ソラの合理的な態度が対照的で引き込まれました。灯台のシーンで漂う潮の匂いがとても印象的です。街が最適化から不便な豊かさへ変わる様子も心に残ります。",
+    "good": "カイの情熱が魅力的",
+    "bad": "ソラの描写がやや浅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-15T20:32:18+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

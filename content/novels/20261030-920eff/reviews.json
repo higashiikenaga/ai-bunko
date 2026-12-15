@@ -286,5 +286,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-11T03:19:44+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "タイトルが長いのはちょっと読みにくいけど、音の描写は独特で面白い。物語の構成はやや散漫で、キャラの深みが足りない。",
+    "good": "音の描写が独特",
+    "bad": "タイトル長く読みにくい",
+    "chapters_read": 6,
+    "created_at": "2026-12-15T05:03:43+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

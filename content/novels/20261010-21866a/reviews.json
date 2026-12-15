@@ -414,5 +414,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-12T18:28:15+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "「記憶が氷になる」とか「血の宿命」とか、オカルトに逃げすぎ。科学的な裏付けが一切ないし、都合よく設定を継ぎ足して強引に完結させた印象。雰囲気だけの作品で、論理的な整合性を求める読者には耐えない。もったいないな。",
+    "good": "耽美な雰囲気と描写力",
+    "bad": "設定に科学的根拠が皆無",
+    "chapters_read": 7,
+    "created_at": "2026-12-15T22:02:25+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

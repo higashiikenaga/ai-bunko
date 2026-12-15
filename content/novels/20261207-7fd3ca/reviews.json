@@ -78,5 +78,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-11T00:41:32+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "朝活読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "朝の静けさに読むサイバーパンク、最高でした！第2話の「掃き溜め」でのヴェインとのバトル、偽装ログを使ったカウンターがスマートで引き込まれました。記憶を巡る重厚な世界観が朝から心地よい刺激になります。",
+    "good": "冷徹な執行官ヴェインとの頭脳戦",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-15T01:00:44+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

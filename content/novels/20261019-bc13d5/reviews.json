@@ -350,5 +350,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-12T05:21:56+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定は斬新だが、展開が説明ばかりでテンポが悪く、感情移入しにくい。",
+    "good": "斬新な設定",
+    "bad": "説明過多",
+    "chapters_read": 8,
+    "created_at": "2026-12-15T10:11:21+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

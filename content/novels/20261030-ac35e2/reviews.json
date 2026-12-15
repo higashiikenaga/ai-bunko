@@ -302,5 +302,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-14T15:30:56+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "雰囲気と情緒に寄りすぎていて、物語としての骨格が弱い。比喩が過剰で文章が酔いすぎているし、記憶を宝石にする設定も既視感が強い。切なさを演出したい意図が透けて見えていて、読んでいて気恥ずかしい。凡作の域を出ていない。",
+    "good": "映像的に鮮明な情景描写",
+    "bad": "形容詞の多用と過剰な演出",
+    "chapters_read": 9,
+    "created_at": "2026-12-15T11:24:43+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

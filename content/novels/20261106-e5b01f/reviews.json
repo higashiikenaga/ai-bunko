@@ -142,5 +142,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-03T06:57:43+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "タイトルは重すぎるし導入も長くて読むのが億劫。世界構築は面白いが、登場人物の感情が薄くて引き込まれにくい。",
+    "good": "世界観の深さ",
+    "bad": "キャラ描写が薄い",
+    "chapters_read": 10,
+    "created_at": "2026-12-15T22:24:55+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

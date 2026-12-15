@@ -51,5 +51,17 @@
       "既視感センサー": 0
     },
     "created_at": "2026-12-15T22:12:38+00:00"
+  },
+  "cover": "images/20261215-dac63b/cover.webp",
+  "i18n": {
+    "key": "f0adec8e8f",
+    "en": {
+      "title": "The Row House Library and the Mirror's Bond",
+      "premise": "Hachigoro, a good-natured handyman, accidentally discovers a \"secret archive\" hidden beneath the floorboards of a local secondhand bookstore. Inside lie old books and forgotten treasures once entrusted to the shop by the townspeople. As Hachigoro sets out to return these items to their rightful owners, an old mirror becomes the key to unraveling the hidden pasts and deep bonds shared by the residents of the row house."
+    },
+    "zh": {
+      "title": "長屋的藏書與鏡之緣",
+      "premise": "心地善良的雜事屋八五郎，偶然發現了鄰近舊書店地板下隱藏的「地下書庫」。那裡沉睡著鎮上人們曾經寄託、卻被遺忘的古書與物品。八五郎在尋找原主並歸還物品的過程中，因一面古舊的鏡子，逐漸揭開了長屋住人們隱藏的過去與深厚的羈絆。"
+    }
   }
 }

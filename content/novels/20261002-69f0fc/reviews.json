@@ -494,5 +494,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-06T03:45:32+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "新作の発掘として読んだけど、物理トリックと論理の組み立てが緻密で引き込まれた！九条と枢木の知的なバチバチ感も最高。最後の謎がどう着地するのか続きが気になりすぎる！",
+    "good": "物理トリックと心理の融合が巧み",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-15T09:52:25+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

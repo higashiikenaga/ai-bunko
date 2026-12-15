@@ -158,5 +158,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-14T04:27:09+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "AIが描いたと一目でわかるテンプレート通りの陳腐な表現のオンパレード。「凍てついた湖のように」「毒のように精神を侵食しようとした」など、どこかで見たような使い古された言い回しばかりで、読んでいて非常にげんなりしました。独自の視点や血の通った言葉が全く感じられません。",
+    "good": "特になし",
+    "bad": "AI特有のありがちな言い回し",
+    "chapters_read": 8,
+    "created_at": "2026-12-15T09:46:28+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

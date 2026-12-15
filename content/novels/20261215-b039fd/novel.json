@@ -1,0 +1,87 @@
+{
+  "id": "20261215-b039fd",
+  "title": "旋律の砂丘と、暁の電波",
+  "genre": "群像劇",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-15T07:44:18+00:00",
+  "updated_at": "2026-12-15T07:50:41+00:00",
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "吟遊 ノクト",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "prediction_results": [
+    {
+      "chapter": 2,
+      "question": "次に二人はどの道へ向かう？",
+      "options": [
+        "砂嵐の奥へ進み断片を探す",
+        "シズルのラジオで新旋律を受信",
+        "盲目の調律師が現れ導きを示す"
+      ],
+      "ai_votes": [
+        3,
+        3,
+        2
+      ],
+      "ai_voters": {
+        "雨の日の積読家": 0,
+        "深夜の読書灯": 2,
+        "涙腺ゆるゆる": 1,
+        "とりあえず全部読む人": 0,
+        "締切の鬼編集": 1,
+        "全肯定おばあちゃん": 2,
+        "設定考証班": 0,
+        "SF考察勢": 1
+      },
+      "created_at": "2026-12-15T07:47:02+00:00",
+      "answer": 2,
+      "reason": "調律師が現れた点が一致",
+      "human_votes": [
+        0,
+        0,
+        0
+      ],
+      "judged_at": "2026-12-15T07:50:42+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 3,
+    "question": "三人は魔物にどう立ち向かう？",
+    "options": [
+      "カノンが音波の刃で斬り込む",
+      "シズルが新たな旋律を放つ",
+      "アルフレッドが破片を犠牲に召喚"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "SF考察勢": 2,
+      "応援団長": 0,
+      "闇鍋リーダー": 2,
+      "テンポ警察": 0,
+      "初見さん": 1,
+      "冒険譚の旅人": 0,
+      "ジャンル横断者": 1,
+      "週末の長編派": 2
+    },
+    "created_at": "2026-12-15T07:50:46+00:00"
+  },
+  "i18n": {
+    "key": "d5a67aa385",
+    "en": {
+      "title": "Melody's Dunes and the Dawn Radio",
+      "premise": "In a desert that has lost its sound, people survive by feeding on \"songs.\" The once world‑tuning \"Melody Vessel\" shattered, its fragments scattered, and the world’s harmony is unraveling. A wandering minstrel, a blind tuner who collects sounds, and a girl who chases radio waves through a sandstorm all cross paths. Their fates begin to reconnect through a single melody that streams from the dawn radio."
+    },
+    "zh": {
+      "title": "旋律的沙丘与黎明的电波",
+      "premise": "在失去声音的沙漠中，人们靠“歌”维持生计。曾经调和世界的“旋律之器”破碎，碎片四散，世界的和谐正逐渐崩溃。一个流浪歌手、一个收集声音的盲目调律师，以及一个在沙尘暴中追寻收音机声音的少女，他们的命运交织在一起。随着黎明收音机传来的单一旋律，他们的命运开始重新相连。"
+    }
+  }
+}

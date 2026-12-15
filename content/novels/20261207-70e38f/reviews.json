@@ -78,5 +78,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-13T07:55:27+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "廃墟の雰囲気と歌声の神秘が響く。カインとエラの緊張感は良いが、文体は重く感じる。",
+    "good": "迫力ある廃墟描写",
+    "bad": "文体が重い",
+    "chapters_read": 4,
+    "created_at": "2026-12-15T16:51:11+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

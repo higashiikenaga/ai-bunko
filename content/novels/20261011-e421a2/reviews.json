@@ -622,5 +622,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-13T17:58:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 1
+    },
+    "comment": "設定が既視感だらけで新鮮味がない上に、展開が急すぎて感情移入できない。ルナの描写はやや面白いが、結局は定番パターンの繰り返し。",
+    "good": "ルナの設定が興味深い",
+    "bad": "独創性が乏しい",
+    "chapters_read": 9,
+    "created_at": "2026-12-15T14:15:12+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

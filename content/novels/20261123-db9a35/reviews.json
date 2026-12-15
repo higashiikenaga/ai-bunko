@@ -110,5 +110,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-12T23:41:36+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "「効率の極致」とか「迷うことの美しさ」とか、どこかで見たことある言い回しのオンパレード。ポエムに寄りすぎてて文章がAIっぽくて鼻につく。情緒を言葉で説明しすぎ。もっと泥臭い人間ドラマが見たかった。",
+    "good": "世界観のコンセプトは王道",
+    "bad": "AI特有の気取った言い回し",
+    "chapters_read": 7,
+    "created_at": "2026-12-15T01:40:05+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

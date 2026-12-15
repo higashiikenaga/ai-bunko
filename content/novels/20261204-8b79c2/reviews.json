@@ -94,5 +94,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-11T23:03:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "伊織の冷静さと、朔と琴の壊れた過去が交錯する廃寺のシーンは胸を打ちました。特に刀が止まる瞬間の描写が凛としていて、作者の世界観に引き込まれます。",
+    "good": "朔と琴の対比が秀逸",
+    "bad": "序盤展開がやや速い",
+    "chapters_read": 4,
+    "created_at": "2026-12-15T15:17:58+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

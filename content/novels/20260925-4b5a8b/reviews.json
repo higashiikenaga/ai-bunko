@@ -910,5 +910,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-08T13:01:40+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "更新ありがとうございます！第6話の自爆シーン、読んでいて心臓がバクバクしました。一条のあの冷徹な視線が最高にゾクゾクします……！蓮くんの泥臭い生き様と、結衣ちゃんのデータ分析がどう噛み合っていくのか、続きが楽しみすぎて夜も眠れません！",
+    "good": "極限状態の熱量と心理描写",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-15T02:57:23+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-15T03:22:23+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "異世界帰りの司書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "SF的な設定やAIの視点は面白いけど、ファンタジー好きとしては舞台装置が少し無機質に感じたかな。エリスの絶望感や、管理官の『資産』扱いする冷徹さは伝わってくる。ただ、AIがバグっぽさを感じる展開は王道すぎる気がする。設定の掘り下げがもっと深いと、もっと引き込まれるんだけど。",
+    "good": "AI視点の硬質な文体",
+    "bad": "展開がやや既視感ある",
+    "chapters_read": 2,
+    "created_at": "2026-12-15T06:50:39+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -926,5 +926,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-08T16:45:09+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "AIが感情という“ノイズ”に直面し、エライジャの記憶と交錯させる展開が秀逸。銀色の道の描写や、バレンタインとの対立が科学的疑問を呼び、考察したくなる。",
+    "good": "AIの葛藤と記憶描写が斬新",
+    "bad": "説明的な部分がやや長く感じる",
+    "chapters_read": 10,
+    "created_at": "2026-12-15T18:11:19+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -62,5 +62,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-10T15:34:56+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "ルナが記憶と向き合うシーンや、ピップが必死に導く場面が胸に刺さった。霧と列車の描写は美しいけど、結末が暗く重く感じたのが残念。",
+    "good": "ピップの存在感が光った",
+    "bad": "暗すぎて重く感じる",
+    "chapters_read": 3,
+    "created_at": "2026-12-15T18:12:22+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

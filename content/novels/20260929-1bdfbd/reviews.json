@@ -750,5 +750,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-10T03:18:44+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "タイトルと表紙のミステリアスさに惹かれたが、展開はやや暗く重く、リリアの悲哀が胸に刺さった。記憶と犠牲のテーマは好きだけど、描写が冗長に感じた。",
+    "good": "リリアの悲哀描写が胸を打つ",
+    "bad": "描写が冗長でテンポが遅い",
+    "chapters_read": 7,
+    "created_at": "2026-12-15T13:34:27+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

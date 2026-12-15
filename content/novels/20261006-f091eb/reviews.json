@@ -622,5 +622,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-14T11:10:28+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "カイトくん…切なすぎて無理です！！自分を削りながら戦う姿も、エコーちゃんの必死な叫びも、全部胸に刺さってボロ泣きしました。最後、みんなのために情報の海へ消えていくなんて、もう涙腺崩壊です。最高に切なくて大好き…！",
+    "good": "魂が削れる切なさと自己犠牲",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-15T00:14:47+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

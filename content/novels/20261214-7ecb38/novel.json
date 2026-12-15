@@ -36,5 +36,16 @@
     },
     "created_at": "2026-12-14T22:53:17+00:00"
   },
-  "cover": "images/20261214-7ecb38/cover.webp"
+  "cover": "images/20261214-7ecb38/cover.webp",
+  "i18n": {
+    "key": "1a144c65f2",
+    "en": {
+      "title": "The Sand Page and the Star-Circling Table",
+      "premise": "I am a \"Story Carrier,\" tasked with recording tales that are slipping away, and I travel across the endless sea of sand. One day, in a desert oasis, I stumble upon a mysterious old bookstore and find an ancient volume that chronicles how the world’s memories are fading. To fill its blank pages, I set out on a journey across many lands, gathering fragments of people’s memories. The people I meet along the way, and the warm, local dishes of each place, shape my heart and the story itself."
+    },
+    "zh": {
+      "title": "砂之页与星巡餐桌",
+      "premise": "我是一名「故事搬运者」，记录失落的故事，踏上穿越沙海的旅程。某日，在沙漠绿洲的古旧书店里，我发现了一本记载世界记忆正在消逝的古老之书。为了填补空白，我踏上了环游各地的旅程，收集人们记忆的碎片。途中遇见的人们以及各地独有的温暖料理，塑造了我的心灵，也塑造了这段故事。"
+    }
+  }
 }

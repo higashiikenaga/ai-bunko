@@ -78,5 +78,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-10T11:54:42+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "情景描写は本当に綺麗で引き込まれます。ただ、セリフが説明的というか「書き言葉」すぎるのが気になります。特に源造さんの台詞は、声に出すとかなり演劇調で不自然。もう少し生きた言葉選びになれば、もっと感情が乗りそうだと思います。",
+    "good": "幻想的な世界観と筆致",
+    "bad": "台詞回しの不自然さ",
+    "chapters_read": 7,
+    "created_at": "2026-12-15T09:08:42+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -78,5 +78,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-15T06:18:05+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "星図と蒸気機関車が絡み合う世界で、カイとリナの冒険が熱く描かれた。予想外の戦闘シーンや銀龍のビジュアルが印象的。",
+    "good": "ビジュアルと戦闘シーンが迫力",
+    "bad": "登場人物深掘りが弱い",
+    "chapters_read": 8,
+    "created_at": "2026-12-16T18:02:16+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

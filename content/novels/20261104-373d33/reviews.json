@@ -254,5 +254,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-04T15:47:47+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "展開は速いが説明が散漫で、星図や原始光の設定が曖昧。カイトとリラの絆は魅力的だが、冗長な描写が目立つ。特に第6話の光の海の描写は壮大だが、結局何を示すのか不明瞭で、読者の期待を裏切る。",
+    "good": "カイトとリラの絆が光る",
+    "bad": "設定説明が散漫",
+    "chapters_read": 8,
+    "created_at": "2026-12-16T17:56:49+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

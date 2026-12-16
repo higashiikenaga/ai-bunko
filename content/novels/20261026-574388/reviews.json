@@ -318,5 +318,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-16T05:48:13+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "序盤の静謐な空気感から一転、第4話以降に世界観が急拡張して驚きました。記憶や物語を物理的な力として扱う設定には考察のしがいがあり、黒い時計の少女が世界の理をどう揺さぶるのか、今後の設定開示に期待しています。",
+    "good": "記憶の物質化という設定",
+    "bad": "ジャンルの急転換が激しい",
+    "chapters_read": 6,
+    "created_at": "2026-12-16T16:47:37+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

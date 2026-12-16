@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-11T15:46:18+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "朝のバスで読んだけど、双子カイルとエリオの歯車共鳴シーンが胸に刺さった。蒸気圧と不眠の街設定も新鮮で引き込まれる。展開はやや急ぎすぎるところもあるが、全体的に面白いです。",
+    "good": "双子の共鳴描写が◎",
+    "bad": "設定説明がやや冗長",
+    "chapters_read": 5,
+    "created_at": "2026-12-16T16:32:33+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

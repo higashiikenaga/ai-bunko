@@ -34,5 +34,17 @@
       "週末の長編派": 1
     },
     "created_at": "2026-12-16T16:21:10+00:00"
-  }
+  },
+  "i18n": {
+    "key": "213669bd77",
+    "en": {
+      "title": "Midnight at Midday and the Counting Song of Breaths",
+      "premise": "Your number is '0.0012.' In this city, it represents the most worthless of lives—a breath on the verge of fading. One day, hidden within a forbidden book, you discover the coordinates to the 'Vanished Village,' a place where numbers are said not to exist. A door that opens only during a lunar eclipse, in the fleeting moment when color drains from the world. To cast aside the number that defines you, you take your first step."
+    },
+    "zh": {
+      "title": "白昼的零点与呼吸之数歌",
+      "premise": "你的编号是‘0.0012’。这意味着在这座城市中，你是最毫无价值、即将消逝的呼吸。直到有一天，你在禁书中发现了前往‘消失之村’的坐标——那是传说中不存在数字的地方。月食之夜，在世界失去色彩的瞬间，唯一的门将开启。为了舍弃那个定义自己的数字，你决定踏上旅程。"
+    }
+  },
+  "cover": "images/20261216-66bcde/cover.webp"
 }

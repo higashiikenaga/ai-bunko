@@ -94,5 +94,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-16T07:15:39+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "蒸気船と霧の中で繰り広げられる冒険が子どもの純真さに溶け込み、緊迫感と夢見る雰囲気が楽しく混ざっている。そして、未知の機械と対峙する場面では、音と光の描写がとても鮮やかで、読んでいるうちにワクワクが止まらない。",
+    "good": "緊迫感と夢見る雰囲気が◎",
+    "bad": "説明がやや長くて集中しづらい",
+    "chapters_read": 6,
+    "created_at": "2026-12-16T16:34:41+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

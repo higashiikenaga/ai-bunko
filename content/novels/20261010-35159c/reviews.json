@@ -494,5 +494,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-12T19:40:57+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "兄の「愛」という名の傲慢さが心地よく描けてる。ただ、狂気への加速が早すぎて、心の機微をじっくり味わいたかった。文章は綺麗だけど設定に頼りすぎな面もあり、リアンの葛藤がもっと深ければ、兄の異常性がより際立ったと思う。",
+    "good": "歪んだ愛の独白と情景描写",
+    "bad": "狂気への転換が急ぎ足",
+    "chapters_read": 5,
+    "created_at": "2026-12-16T09:37:30+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

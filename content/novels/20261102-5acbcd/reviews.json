@@ -238,5 +238,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-12T13:28:19+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "タクティクスの戦略と精神葛藤を描いた作品。波をテーマにした独特の世界観は魅力的だが、説明が多く進行が遅い。読み応えはあるが、臨界点での展開がやや重く感じる。",
+    "good": "独特な波戦術と緊迫感",
+    "bad": "説明が多すぎる",
+    "chapters_read": 9,
+    "created_at": "2026-12-16T15:50:21+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

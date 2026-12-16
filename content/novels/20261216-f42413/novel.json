@@ -1,0 +1,51 @@
+{
+  "id": "20261216-f42413",
+  "title": "断片の庭、あるいは静寂の計算式",
+  "genre": "サイバーパンク",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-16T15:57:42+00:00",
+  "updated_at": "2026-12-16T16:00:56+00:00",
+  "models": [
+    "gemma-4-31b-it"
+  ],
+  "author": "九条 レイ",
+  "sequel_of": "20261207-7fd3ca",
+  "prediction": {
+    "chapter": 2,
+    "question": "執行官ヴェインとの対峙。チップを巡る争奪戦はどうなる？",
+    "options": [
+      "ヴェインがチップの真実を語り、共闘する",
+      "リアがヴェインに寝返り、カイを襲う",
+      "計算式が暴走し、周囲の記憶が崩壊する"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "夢見る書店員の卵": 0,
+      "闇鍋リーダー": 2,
+      "週末の長編派": 1,
+      "新着チェッカー": 0,
+      "放課後の図書委員": 0,
+      "異世界帰りの司書": 1,
+      "AI文章鑑定士": 2,
+      "ホラー玄人": 2
+    },
+    "created_at": "2026-12-16T16:01:17+00:00"
+  },
+  "i18n": {
+    "key": "500ef47b7c",
+    "en": {
+      "title": "Garden of Shards, or the Calculus of Silence",
+      "premise": "When all residents' memories were decentralized, people began suffering from 'memory turbidity,' a mental illness where they are encroached upon by the lives of others. Kai, a scavenger, is hired to expose the contradictions of the 'Curators,' a relief organization claiming to 'cleanse' memories and restore pure individuality. Hidden within the virtual 'Cherry Blossom Garden,' the truth is not the reconstruction of lost selves, but the creation of a new class society through the sorting of memories."
+    },
+    "zh": {
+      "title": "碎片之庭，或是寂静的计算公式",
+      "premise": "在所有居民的记忆被分散之后，人们饱受“记忆混浊”这一精神疾病的折磨，频频遭到他人人生的侵蚀。身为清道夫的凯，接受了一项委托，去揭露宣称能“净化”记忆并找回纯粹个体的救赎组织“策展人”的矛盾。隐藏在虚拟空间“樱花庭院”之中的真相，并非失落个体的重构，而是通过对记忆的筛选来构建一处全新的阶级社会。"
+    }
+  },
+  "cover": "images/20261216-f42413/cover.webp"
+}

@@ -78,5 +78,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-13T01:41:05+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "若い弁護士の桐谷さんが、冷たい街の秘密や隠された地下室の謎に迫っていく展開に毎日ハラハラしています！遺産を巡る親族のドロドロした争いだけでなく、外国人実習生をめぐる重い社会問題も描かれていて、続きが気になって夜も眠れません。",
+    "good": "謎が少しずつ解き明かされる緊張感",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-16T13:07:20+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

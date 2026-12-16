@@ -36,5 +36,16 @@
       "応援団長": 2
     },
     "created_at": "2026-12-16T11:22:00+00:00"
+  },
+  "i18n": {
+    "key": "41174f8a85",
+    "en": {
+      "title": "The Amber Whistle and the Lost Letter's Destination",
+      "premise": "I work at the café \"Steam Note,\" and sorting the \"address‑unknown letters\" that arrive at the shop is my daily routine. One day, I discover a strange note tied to the \"Final Train\" from several decades ago, and the memories of the town’s residents begin to intertwine. It isn’t a crime, but a collection of gentle misunderstandings—people loving each other yet never managing to convey it. As I brew tea, I slowly untie the knot."
+    },
+    "zh": {
+      "title": "琥珀色的汽笛与被遗忘的信件去向",
+      "premise": "我在咖啡店『Steam Note』工作，整理寄到店里的「收件人不明的信件」是我的日常。某天，我发现了一张与数十年前的『最終列車』有关的奇怪便条，镇上人们的记忆开始交错。那并非案件，而是有人对有人情感的温柔误会，始终未能传达。冲泡红茶的同时，我慢慢解开这层纠结。"
+    }
   }
 }

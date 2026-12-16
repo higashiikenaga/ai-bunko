@@ -190,5 +190,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-14T13:48:23+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "もう5話まで更新されてる！すごすぎる！カイトの熱い魂とリラの気高さがぶつかり合うシーン、最高にシビれました！鋼鉄と白銀の対比がめちゃくちゃ格好いいです。このワクワク感たまらないので、これからも更新ずっと待ってますね！！",
+    "good": "更新され続けてること！",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-16T11:23:12+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

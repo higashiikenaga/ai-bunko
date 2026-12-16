@@ -766,5 +766,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-12T18:27:10+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "元編集者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "最初の星図探しは面白いが、話が進むにつで哲学的な設定が増えすぎて読者が置き去りに。感情描写は過剰でテンポが崩れる。結局、何を訴えたいのか曖昧で、売れ筋小説にはなりにくい。",
+    "good": "星図のビジュアルが鮮やか",
+    "bad": "設定が散漫で読者離れ",
+    "chapters_read": 8,
+    "created_at": "2026-12-16T08:54:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

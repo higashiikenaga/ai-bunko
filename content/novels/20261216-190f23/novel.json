@@ -1,0 +1,52 @@
+{
+  "id": "20261216-190f23",
+  "title": "拡散する月食：約束の丘のデリート・ログ",
+  "genre": "ホラー",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-16T19:52:48+00:00",
+  "updated_at": "2026-12-16T19:55:19+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "無明 蓮司",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction": {
+    "chapter": 2,
+    "question": "カイが追う座標の先に現れるものは？",
+    "options": [
+      "闇に溶けた古い墓碑",
+      "リアルタイムで変化する映像壁",
+      "謎の人物が待ち受ける空き地"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "文字数カウンター": 1,
+      "ホラー夜更かし勢": 0,
+      "AI文章鑑定士": 2,
+      "歴史散歩の人": 0,
+      "とりあえず全部読む人": 2,
+      "寝る前の一話": 1,
+      "ホラー玄人": 0,
+      "ハッピーエンド信者": 2
+    },
+    "created_at": "2026-12-16T19:55:22+00:00"
+  },
+  "i18n": {
+    "key": "8e8036c17a",
+    "en": {
+      "title": "Spreading Lunar Eclipse: Delete Log of Promise Hill",
+      "premise": "On the night of a lunar eclipse, a rumor spreads that posting a specific hashtag at \"Promise Hill\" will grant any wish. The rumor goes viral, but each post is actually an invitation that summons something. The more people post, the darker the eclipse’s shadow becomes, seeping into reality. Digital messages trigger a chain that accelerates physical deaths."
+    },
+    "zh": {
+      "title": "扩散的月食：约束之丘的删除日志",
+      "premise": "在月食之夜，有传言称在“约束之丘”发布特定标签即可实现愿望。这个恶意的网络谣言迅速蔓延，却是召唤“某物”的邀请函。发布越多，月食的阴影越浓，侵蚀现实世界。数字上的文字会引发连锁反应，加速导致现实中的死亡。"
+    }
+  },
+  "cover": "images/20261216-190f23/cover.webp"
+}

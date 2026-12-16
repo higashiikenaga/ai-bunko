@@ -382,5 +382,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T14:29:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "ディストピアの設定は新鮮で、ラジオと歌で感情を解放するシーンは圧倒的に映像的。だが、カエルンの内面描写が浅く、感情の揺れが薄いのが残念。",
+    "good": "ラジオと歌の演出が秀逸",
+    "bad": "主人公の感情描写が薄い",
+    "chapters_read": 8,
+    "created_at": "2026-12-16T19:56:25+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

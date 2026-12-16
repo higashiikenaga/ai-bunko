@@ -94,5 +94,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-15T15:19:03+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "凱くんが絶望から這い上がって、最後にあんな熱い一撃を叩き込むなんてもう最高すぎます！氷室くんも世界が壊れたみたいにショック受けてるけど、ここから二人の新しい関係が始まる予感がしてワクワクしますね。応援してて本当によかったです！",
+    "good": "絶望からの大逆転と希望ある展開",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-16T15:38:58+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

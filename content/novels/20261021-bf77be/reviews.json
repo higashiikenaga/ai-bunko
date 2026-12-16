@@ -622,5 +622,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-15T18:40:40+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 4,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "リアとカイルの危機的な逃走がスリル満点で、超臨界流体の描写が圧倒的に新鮮。スチームパンクの世界観と仲間の絆が光ります。読んでいて胸が高鳴った。",
+    "good": "超臨界流体の設定が斬新",
+    "bad": "技術用語が多すぎ",
+    "chapters_read": 8,
+    "created_at": "2026-12-16T15:05:43+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

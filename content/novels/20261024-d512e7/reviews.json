@@ -382,5 +382,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-11T00:10:41+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "言葉が物質化して人間を侵していく設定がめちゃくちゃ好み！第7話で凪沙の沈黙の嘘が暴かれるシーンの絶望感がたまらない。航の傲慢さが招いた未熟な破滅への伸びしろが最高。",
+    "good": "言葉が質量を持ち侵食する異色な世界観",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-16T21:51:58+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

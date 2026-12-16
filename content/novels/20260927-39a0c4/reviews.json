@@ -990,5 +990,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-12T09:51:10+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "星図をめぐる陰謀と砂漠の叫びが絡み合う。レイラの決断とザイドの葛藤が心を震わせ、涙が止まらなかった。この切ない結末の予感が胸を締め付け、物語は絶望と希望の間で揺れ動く。",
+    "good": "感動的な戦いと切迫感",
+    "bad": "説明がやや曖昧",
+    "chapters_read": 8,
+    "created_at": "2026-12-16T06:47:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

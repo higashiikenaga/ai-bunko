@@ -1,0 +1,51 @@
+{
+  "id": "20261216-6d134e",
+  "title": "ネオン・コンステレーション",
+  "genre": "群像劇",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2026-12-16T06:59:32+00:00",
+  "updated_at": "2026-12-16T07:03:39+00:00",
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gemma-4-31b-it"
+  ],
+  "author": "五十嵐 チーム",
+  "prediction": {
+    "chapter": 2,
+    "question": "指名された陸が迎える、運命の打席はどうなるか？",
+    "options": [
+      "緻密な計算通りの打撃で、初の得点圏へ進む",
+      "緊張で体が動かず、致命的なミスを犯す",
+      "相手投手が即座に変化し、作戦が瓦解する"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "純文学の亡霊": 1,
+      "文体原理主義者": 2,
+      "活字中毒の猫": 0,
+      "闇鍋リーダー": 2,
+      "冒険譚の旅人": 0,
+      "ファンタジー古参勢": 0,
+      "推しが尊い民": 1,
+      "ホラー玄人": 1
+    },
+    "created_at": "2026-12-16T07:05:06+00:00"
+  },
+  "cover": "images/20261216-6d134e/cover.webp",
+  "i18n": {
+    "key": "fba783b886",
+    "en": {
+      "title": "Neon Constellation",
+      "premise": "In a corner of the city that never sleeps, known as the sleepless town, an unknown amateur baseball team, the Stella Ray 24, claws its way up from the bottom of the district league. Told not just from the ace's perspective, but through the eyes of a trembling bench player hiding behind the clipboard and a manager gripping a scorebook, this is a gritty yet brilliant tale of redemption. Formations resembling the star charts of the night sky carve out their destiny."
+    },
+    "zh": {
+      "title": "霓虹星图",
+      "premise": "在被称为不夜城的永眠之街的一隅，一支无名的草根棒球队“星光雷霆24”从地区垫底的位置一步步向上攀爬。本作不仅描绘了王牌球员的风采，更通过在战术板后瑟瑟发抖的替补球员以及紧握记分册的经理的视角，展现了一场土气却又绚烂的绝地反击战。将夜空星图化为阵型的战术，正为他们斩断命运的枷锁。"
+    }
+  }
+}

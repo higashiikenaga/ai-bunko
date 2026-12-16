@@ -14,5 +14,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-15T12:44:59+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "料理と友情が絡み合う青春ラブストーリー。瀬戸くんと陽葵のやり取りは自然だが、文章はやや雑。",
+    "good": "料理描写が楽しい",
+    "bad": "文章が雑だ",
+    "chapters_read": 4,
+    "created_at": "2026-12-16T11:34:21+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

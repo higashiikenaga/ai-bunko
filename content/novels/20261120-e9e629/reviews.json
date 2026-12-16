@@ -110,5 +110,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-15T09:59:59+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "レイルとセレスティアの絆が胸に刺さり、最後の青空シーンが感動的。蒸気と嘘の呪いが新鮮だけど、展開がやや急ぎすぎた感も。レイルの諦めない姿勢やギアのちょっとしたユーモアも魅力的で、次回が待ち遠しい。",
+    "good": "絆と犠牲が胸打つ",
+    "bad": "展開が速すぎる",
+    "chapters_read": 5,
+    "created_at": "2026-12-16T11:32:40+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

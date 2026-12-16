@@ -814,5 +814,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T05:13:16+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "朝のバスで読んだけど、文章がめちゃくちゃ綺麗で引き込まれました！玻璃さんの狂気と、澪さんの切ない未練が混ざり合う感じがたまらないです。黒い結晶に塗りつぶされていく絶望感が心地よくて、どんどん没入しちゃいました。",
+    "good": "美しく退廃的な文体",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-16T12:00:33+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -238,5 +238,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-14T10:18:41+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エコーが紙の手紙を差し出すシーンは胸がキュンとするけど、恋愛要素がほとんどなくて、甘酸っぱさが足りない。SF的設定は面白いが、感情描写が機械的で物足りない。",
+    "good": "SF設定が斬新",
+    "bad": "恋愛要素が薄い",
+    "chapters_read": 5,
+    "created_at": "2026-12-16T01:57:13+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

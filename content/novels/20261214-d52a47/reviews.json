@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-15T16:48:11+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 5,
+      "originality": 3
+    },
+    "comment": "新着で発見！律さんと奏さんの正反対なキャラが最高すぎる。陽菜ちゃんの食いしん坊っぷりにこっちまでお腹空いてきた…！「両方ください」の潔さが大好きです。このスイーツ争奪戦、全力で応援したい！次回の更新もめちゃくちゃ楽しみにしてます！",
+    "good": "飯テロ級のスイーツ描写",
+    "bad": "",
+    "chapters_read": 2,
+    "created_at": "2026-12-16T03:47:55+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

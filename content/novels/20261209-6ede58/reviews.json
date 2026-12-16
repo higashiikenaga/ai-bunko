@@ -30,5 +30,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-16T12:57:06+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "『蒼天の軌道』はタイトルがかっこよく、表紙の疾走感に惹かれた。第6話の特訓シーンで湊が足を押し込んで突く姿が熱く、陽葵の無邪気な掛け声が胸に響く。一方、エクリプス側の描写がややステレオタイプで、キャラの掘り下げが足りないと感じた。",
+    "good": "特訓シーンの熱さ",
+    "bad": "エクリプスが平凡",
+    "chapters_read": 6,
+    "created_at": "2026-12-16T22:17:27+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

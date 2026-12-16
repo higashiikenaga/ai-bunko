@@ -52,5 +52,17 @@
       "SF考証の鬼": 2
     },
     "created_at": "2026-12-16T22:34:09+00:00"
+  },
+  "cover": "images/20261216-a911fb/cover.webp",
+  "i18n": {
+    "key": "cf6cddee64",
+    "en": {
+      "title": "The Return Line to the Singularity",
+      "premise": "In the frozen end of the universe, the descendants of humanity survive within an extreme slow-time, clinging to existence through the time dilation of a black hole's immense gravity. The protagonist, a technician for a time-synchronization beacon known as the 'Old Lighthouse' on the city's outermost edge, receives an ancient transmission that should have long been silent. His journey leads him deep into the planetary crust to the 'Underground Library,' where the memories of all mankind are preserved in a quantum state. There, he discovers a plan to spark the creation of a new universe by consuming the final remnants of the cosmos and diving into the singularity."
+    },
+    "zh": {
+      "title": "特异点回归线",
+      "premise": "在全宇宙陷入冰冷终结的时代，人类的后裔利用黑洞强大引力引起的时间膨胀，在极端的低速时间中苟延残喘。主角是一名时间同步信标的维修员，负责维护位于城市最外缘、被称为“古老灯塔”的设施。某日，他接收到了一段本应早已失效的古代通信。循着信号，他抵达了深藏于地壳之下、以量子状态保存全人类记忆的“地下图书馆”。而那里记载着一项宏大的计划：耗尽宇宙的最后一滴能量，通过跃入特异点，创生一个新的宇宙。"
+    }
   }
 }

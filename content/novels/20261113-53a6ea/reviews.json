@@ -222,5 +222,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-13T07:54:23+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "「パッションで焼き尽くす」など物理法則を無視した精神論のオンパレードで、SF考証の欠片もない。出力が精神エネルギーに比例し、破壊神の衝動まで魂の共鳴で克服するというご都合主義の展開には失笑を禁じ得ない。理系要素皆無のただの熱血ロボットファンタジーです。",
+    "good": "勢いだけはある",
+    "bad": "科学的妥当性が皆無",
+    "chapters_read": 6,
+    "created_at": "2026-12-16T22:56:42+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

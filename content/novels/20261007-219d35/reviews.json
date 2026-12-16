@@ -494,5 +494,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-14T21:51:15+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "雨が降るたびに境界が揺らぐ雰囲気がすごく心に残ります。ルカとリネットの掛け合いが熱くて、サイラスの謎めいた存在感も魅力的です。",
+    "good": "世界観と雨の描写が秀逸",
+    "bad": "やや情報過多",
+    "chapters_read": 3,
+    "created_at": "2026-12-16T08:18:47+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

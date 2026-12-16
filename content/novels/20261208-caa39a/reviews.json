@@ -62,5 +62,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-15T12:13:07+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "折れた剣が何度も謎めいた演出で登場するが、説明が曖昧で意味が薄い。エリスは感情の揺れが浅く、記憶の議論は冗長で読者を退屈させる。",
+    "good": "世界観の描写が美しい",
+    "bad": "謎解きが中途半端",
+    "chapters_read": 10,
+    "created_at": "2026-12-16T17:19:04+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

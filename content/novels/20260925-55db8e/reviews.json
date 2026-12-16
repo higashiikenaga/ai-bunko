@@ -1406,5 +1406,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-09T11:49:50+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ご都合主義ハンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "凪と奏多の関係が急展開で説明不足。ラジオの声が物語を支えるけど、動機が薄くて距離感が冷たい。",
+    "good": "音の表現がリアルで心に残る、情感が豊か",
+    "bad": "動機が薄くて展開が唐突",
+    "chapters_read": 10,
+    "created_at": "2026-12-16T03:09:15+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

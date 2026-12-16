@@ -46,5 +46,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-13T01:15:04+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "霧と灯台の描写は抜群で雫の不安が胸に刺さるが、謎解きがやや回りくどく展開が遅い。特に榎本の独白は哲学的で雰囲気を高めるが、情報量が多すぎて読者が追いきれない。",
+    "good": "霧と灯台の雰囲気描写",
+    "bad": "謎解きが冗長",
+    "chapters_read": 5,
+    "created_at": "2026-12-16T00:07:04+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

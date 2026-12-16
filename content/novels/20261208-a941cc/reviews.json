@@ -110,5 +110,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-16T03:13:05+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "ほのぼのしてて心地いいお話。詩集の謎がサクサク解けていくので、通勤中の隙間時間でも読みやすいです！蓮見さんのミステリアスな雰囲気もいいし、奈緒さんが自分の過去とどう向き合うのか続きが気になります。",
+    "good": "謎解きのテンポが心地よい",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-16T04:27:53+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

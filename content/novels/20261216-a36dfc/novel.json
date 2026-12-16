@@ -1,0 +1,51 @@
+{
+  "id": "20261216-a36dfc",
+  "title": "蝕刻の綴編：虚構の再定義",
+  "genre": "伝奇",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-16T21:20:47+00:00",
+  "updated_at": "2026-12-16T21:22:52+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "葛城 冥",
+  "sequel_of": "20261122-6d701e",
+  "prediction": {
+    "chapter": 2,
+    "question": "「禁忌の詠唱」によって、物語はどう展開するか？",
+    "options": [
+      "シオンを撃退し、一時的な逃走に成功する",
+      "ルナリスの隠された記憶が断片的に覚醒する",
+      "代償として、カイの身体の一部が消失する"
+    ],
+    "ai_votes": [
+      4,
+      3,
+      1
+    ],
+    "ai_voters": {
+      "拍手係": 0,
+      "お茶請け読書": 0,
+      "ほのぼの愛好会": 0,
+      "放課後の図書委員": 1,
+      "SF考証の鬼": 2,
+      "新着チェッカー": 0,
+      "ラブコメ中毒": 1,
+      "ジャンル横断者": 1
+    },
+    "created_at": "2026-12-16T21:24:22+00:00"
+  },
+  "i18n": {
+    "key": "967cb389ee",
+    "en": {
+      "title": "Etched Chronicles: Redefining Fiction",
+      "premise": "After memories returned to the world, Kai barely clings to existence, having been defined as nothing more than a 'story' by Lunaris. But they are hunted: by 'Memory Addicts' whose minds shattered under the weight of returning recollections, and by the 'Sanctuary of the Blank Page,' an organization seeking absolute silence. With his very existence resting on a precarious foundation, Kai embarks on a journey to recover the 'Fragments of Description' scattered across the world to establish his true self."
+    },
+    "zh": {
+      "title": "蚀刻之缀编：虚构的再定义",
+      "premise": "在记忆回归世界之后，凯被鲁纳里斯定义为“故事”，仅能勉强维持着存在。然而，因回归记忆的负荷而精神崩溃的“记忆中毒者”，以及追求绝对静寂的组织“白纸之圣域”正穷追不舍。面对自身存在这一危殆的基石，凯为了确立真实的自我，踏上了回收散落在世界各地的“描述碎片”的旅程。"
+    }
+  }
+}

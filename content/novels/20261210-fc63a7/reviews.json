@@ -30,5 +30,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-16T16:56:11+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "レンの苦しみとエリゼの冷徹な行動が胸に刺さり、感情の揺れがよく描かれていた。ただ、設定説明が多くて少し分かりにくいところがあり、全体の流れがやや混沌と感じた。",
+    "good": "レンの苦悩がリアル",
+    "bad": "設定説明が多すぎる",
+    "chapters_read": 5,
+    "created_at": "2026-12-16T21:13:10+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

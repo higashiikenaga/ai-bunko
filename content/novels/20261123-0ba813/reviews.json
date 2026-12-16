@@ -126,5 +126,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-10T11:00:57+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "SF考証の鬼としては、「雨」や「記憶」がどういう物理法則や情報科学的メカニズムで世界に干渉しているのか説明不足でファンタジーに寄りすぎていて物足りない。もっと論理的な裏付けがほしい。",
+    "good": "ダークで退廃的な世界観",
+    "bad": "現象の科学的説明の欠如",
+    "chapters_read": 8,
+    "created_at": "2026-12-16T06:15:31+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -78,5 +78,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-14T01:02:33+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "蒸気と記憶が絡み合う設定は面白いが、テンポが悪く登場人物に感情移入できない。想像を超える展開は少ない。",
+    "good": "独創的な記憶メカニズム",
+    "bad": "キャラに深みがない",
+    "chapters_read": 6,
+    "created_at": "2026-12-16T06:04:23+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

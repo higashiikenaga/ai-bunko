@@ -366,5 +366,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-14T15:18:29+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "ARのバグや街の退廃的な描写がめちゃくちゃ鮮明で、読んでて映画を観てる気分になれる。単なる都市伝説から街全体が飲み込まれる展開への加速感も最高。アイデンティティを捧げたカイが、ここからどうリナを救うのか続きが気になります！",
+    "good": "映像的な情景描写と疾走感",
+    "bad": "キャラが少し記号的かも",
+    "chapters_read": 4,
+    "created_at": "2026-12-16T06:18:24+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

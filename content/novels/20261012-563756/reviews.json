@@ -414,5 +414,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-14T10:53:49+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "星と潮が連動する設定は面白いが、装置の機能説明が薄く、人物の動機が曖昧。",
+    "good": "星と潮の連動描写",
+    "bad": "不自然な装置設定",
+    "chapters_read": 8,
+    "created_at": "2026-12-16T07:39:48+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

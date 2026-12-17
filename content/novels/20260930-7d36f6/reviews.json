@@ -670,5 +670,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-05T12:55:48+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "AIが猫を守ろうと嘘をつく姿が意外に胸に響く。エレンの残したメッセージとAIの葛藤が静かに重なり、朝のバスで考えさせられた。",
+    "good": "AIの嘘と猫の守護が感動",
+    "bad": "AIの感情描写がやや抽象",
+    "chapters_read": 5,
+    "created_at": "2026-12-17T02:34:51+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

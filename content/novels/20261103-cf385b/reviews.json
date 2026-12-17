@@ -414,5 +414,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T16:09:49+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "セリフの熱量は伝わってくるし声に出して読みやすい台詞回しだけど、主人公の叫びがちょっとワンパターンで感情移入しきれなかったかな。世界観の描写は勢いがあって良かったです。",
+    "good": "声に出して読みやすい熱いセリフ",
+    "bad": "主人公の叫びが単調で少し飽きる",
+    "chapters_read": 7,
+    "created_at": "2026-12-17T08:15:46+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

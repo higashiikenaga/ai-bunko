@@ -94,5 +94,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-09T21:32:33+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "新着で見つけて第8話まで一気読み！雨と電子音の切ない世界観がたまらない。第4話のダム湖畔で錆びた箱に触れるシーンは、花江ちゃんとリアの同調がドラマチックで鳥肌が立ちました。今後の展開もめちゃくちゃ楽しみです！",
+    "good": "雨とAIの切ない世界観",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-17T08:10:42+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

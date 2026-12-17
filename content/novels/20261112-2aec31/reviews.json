@@ -110,5 +110,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-03T22:40:05+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "蓮くんの真っ直ぐな闘いと、懐中時計が鳴るたびに胸が熱くなる。九条との激しいやり取りが圧巻で、読んでて手に汗がにじんだよ。心の奥まで響くようで、余計に応援したくなる。",
+    "good": "蓮の純粋さが最高",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-17T10:15:55+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

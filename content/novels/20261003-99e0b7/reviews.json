@@ -670,5 +670,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T23:25:01+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "灰色の世界で青い破片を握りしめるレイの姿に、もう第3話の時点で胸が締め付けられました。絶望的な状況なのに、イロハとのやり取りが優しくて切なくて、涙が止まりません……。先の展開が気になって仕方のない傑作です！",
+    "good": "切なさと美しさが同居する世界観",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-17T19:47:42+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

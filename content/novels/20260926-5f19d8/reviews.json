@@ -782,5 +782,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-17T05:47:55+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "現実と空白が混ざり合う独特の不気味さがクセになります。第5話で瀬戸さんと再会するシーンは、静寂の中の怖さがあってすごく印象的でした。文字が世界を覆うビジュアルも綺麗です。最後どうなるのかハラハラしますね。",
+    "good": "圧倒的な不気味さと美しい情景描写",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-17T17:46:16+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

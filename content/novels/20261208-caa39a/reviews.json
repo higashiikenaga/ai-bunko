@@ -78,5 +78,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-16T17:19:04+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "甘すぎる。よくある「癒やし系」の異世界ファンタジーで、緊張感がなさすぎる。残酷な真実とか黒い気流とか出してきたけど、前振りが綺麗すぎて怖くないし、予定調和な展開に飽きた。もっと精神的に追い詰められる絶望感が欲しかったな。",
+    "good": "情景描写は丁寧",
+    "bad": "緊張感不足、王道すぎて退屈",
+    "chapters_read": 8,
+    "created_at": "2026-12-17T14:06:24+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

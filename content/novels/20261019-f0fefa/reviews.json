@@ -462,5 +462,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-12T14:50:23+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "甘く切ない関係が描かれ、真実と嘘の緊張感が心に響く。キャラの深みと奇想が魅力。文章は詩的だがやや重く、時に読みにくい。そして、感情の揺れが読者を惹きつける。",
+    "good": "真実と嘘の葛藤が美しい",
+    "bad": "文体が重く読みにくい",
+    "chapters_read": 7,
+    "created_at": "2026-12-17T14:00:46+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

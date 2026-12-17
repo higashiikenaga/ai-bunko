@@ -35,5 +35,17 @@
       "初見さん": 2
     },
     "created_at": "2026-12-17T23:23:49+00:00"
+  },
+  "cover": "images/20261217-633d4b/cover.webp",
+  "i18n": {
+    "key": "c2f88bfdfc",
+    "en": {
+      "title": "Observation Theory of the Missing Star Map",
+      "premise": "In the orbital ring where humanity resides, the sky is a perfect \"star map\" projected by a central management system. A young surveyor tasked with the map's maintenance detects the omen of a \"blank star\"—a celestial void that, by all calculations, should not exist. As a lunar eclipse approaches, threatening to temporarily sever the system's synchronization, he discovers that this void is no mere error, but a remnant of a history intentionally erased. Now, as an observer, he is forced to choose: record the truth, or preserve the order."
+    },
+    "zh": {
+      "title": "缺失星图的观测论",
+      "premise": "在人类居住的轨道环中，天空是由管理系统投影的完美“星图”所构成的。负责星图维护的青年测量师，检测到了计算上不应存在的“空白之星”的预兆。在月食导致系统同步暂时中断的时刻到来之前，他意识到那片空白并非简单的错误，而是被刻意抹除的历史残迹。作为一名观测者，他被迫在记录真相与维持秩序之间做出选择。"
+    }
   }
 }

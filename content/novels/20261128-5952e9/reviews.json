@@ -78,5 +78,21 @@
     "chapters_read": 11,
     "created_at": "2026-12-09T16:46:16+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "異世界帰りの司書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "リアンが紙片を握りしめて深淵へ跳ぶシーンは圧巻。設定の細部は面白いが、ディストピア感が強くファンタジー要素が足りない。それでも読んでいて胸が高鳴る。",
+    "good": "紙片と記憶の絡みが秀逸",
+    "bad": "ファンタジー要素が薄い",
+    "chapters_read": 10,
+    "created_at": "2026-12-17T20:29:35+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

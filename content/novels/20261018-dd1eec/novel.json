@@ -215,12 +215,14 @@
   "audio": {
     "1": "audio/20261018-dd1eec/001.m4a",
     "2": "audio/20261018-dd1eec/002.m4a",
-    "3": "audio/20261018-dd1eec/003.m4a"
+    "3": "audio/20261018-dd1eec/003.m4a",
+    "4": "audio/20261018-dd1eec/004.m4a"
   },
   "audio_ver": {
     "1": 2,
     "2": 2,
-    "3": 2
+    "3": 2,
+    "4": 2
   },
   "audio_voice": "Charon",
   "completed_at": "2026-12-05T01:46:22+00:00"

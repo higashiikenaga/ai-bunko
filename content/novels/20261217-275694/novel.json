@@ -51,5 +51,16 @@
     },
     "created_at": "2026-12-17T20:19:49+00:00"
   },
-  "cover": "images/20261217-275694/cover.webp"
+  "cover": "images/20261217-275694/cover.webp",
+  "i18n": {
+    "key": "3976b9992f",
+    "en": {
+      "title": "Cloud Sea Sliding: Chase the Final Train",
+      "premise": "Sky Chase is an extreme sport where riders chase the ultra‑fast final train that runs on an aerial track, using their own bodies as boards. A group of high‑schoolers, whose club is on the brink of disbandment, take on the challenge. They harness the wind currents of the flying ship, and with a rival looming at the terminus, they set off on a desperate glide. With a time limit measured in seconds, can they break through their limits?"
+    },
+    "zh": {
+      "title": "云海滑行：追逐终极列车",
+      "premise": "《天空追逐》是一项极限运动，选手们用自己的身体当作滑板，追赶在空中轨道上疾驰的终极列车。高中生们的校队濒临解散，他们决定迎接挑战。借助飞船的气流，面对终点站等待的宿敌，他们展开了生死滑行。秒计时的紧迫限制下，他们能否突破自我极限？"
+    }
+  }
 }

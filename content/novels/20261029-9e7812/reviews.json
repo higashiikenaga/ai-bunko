@@ -206,5 +206,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-17T16:35:30+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "レンが失った熱を取り戻す姿が印象的で、成長がリアルに描かれる。ネオ・ベイの夜景と音楽は臨場感がある。だが、物語構成がやや予測しやすい。",
+    "good": "成長描写がリアル",
+    "bad": "描写がやや冗長",
+    "chapters_read": 6,
+    "created_at": "2026-12-17T20:38:33+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

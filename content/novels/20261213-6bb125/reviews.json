@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-14T00:55:12+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー夜更かし勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "黒猫の視線と記憶の崩壊が緻密に描かれ、恐怖はじわじわと増していく。予言日記の先が読めないまま、次章への期待が高まる。",
+    "good": "不気味な雰囲気が継続",
+    "bad": "キャラ深み不足",
+    "chapters_read": 4,
+    "created_at": "2026-12-17T05:00:58+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -158,5 +158,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-05T17:02:26+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "AIのエコーと人間・結衣の、お互いを守るための「不完全な選択」の数々が尊すぎて最高です！消えたくないと願うエコーの感情の芽生えと、二人の絆の深まりに胸が熱くなりました。この関係性の行く末をずっと見守りたいです。",
+    "good": "エコーと結衣の絆と選択",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-17T05:23:37+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

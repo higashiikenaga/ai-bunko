@@ -158,5 +158,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-10T09:55:40+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "元新人賞下読み",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "前半の密室トリックの解説が長すぎて、第9話になっても登場人物が立ち話で状況を振り返るばかりで動きがない。ミステリーとしてのキレが失われ、物理の講義を聞かされているようで退屈。",
+    "good": "物理現象を取り入れた密室のアイデア",
+    "bad": "いつまでも続く長台詞での状況説明",
+    "chapters_read": 9,
+    "created_at": "2026-12-17T06:34:24+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -590,5 +590,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-17T05:25:43+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "ルナが黄金の雫でエリアスの記憶を呼び戻すシーンは映像的に魅力あるが、説明が過剰で冗長。エリアスの感情が浅く、テンポが頻繁に止まる点が残念。",
+    "good": "映像的に魅力的なシーン",
+    "bad": "説明が冗長でテンポ低下",
+    "chapters_read": 8,
+    "created_at": "2026-12-17T06:20:23+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

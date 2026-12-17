@@ -670,5 +670,21 @@
     "chapters_read": 11,
     "created_at": "2026-12-15T11:31:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "完璧でなくても家族の温もりや繋がりを大切に生きる姿勢にすごく心打たれました！みんなでスープを囲む場面も、蓮ちゃんが父の教えを思い出してバルブに向き合うシーンも本当に温かくて、読んでいて胸がいっぱいです。",
+    "good": "家族の温もりを感じる優しい空気感",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-17T06:55:27+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

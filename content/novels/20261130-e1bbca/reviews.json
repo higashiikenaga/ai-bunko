@@ -142,5 +142,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-13T00:00:08+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "桐島玲の正義感が推し、物理的証拠での勝利が見どころ。真壁の崩れた姿も印象的。文章は緊迫感があり、読みやすい。物語の展開はスムーズで、登場人物の心理も丁寧に描かれている点が好感持てる。",
+    "good": "桐島玲の熱血と証拠が好き",
+    "bad": "真壁の表情がやや平凡",
+    "chapters_read": 6,
+    "created_at": "2026-12-17T22:24:43+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

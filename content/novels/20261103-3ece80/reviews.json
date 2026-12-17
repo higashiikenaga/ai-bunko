@@ -238,5 +238,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-14T01:03:07+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "新着で見つけて読み始めたら一気読みしちゃった！サイバーパンクな世界観と、ネットの噂が実体化する恐怖の描写がめちゃくちゃ新鮮でゾクゾクする。第3話の白い影の群れとミナの声のシーンは鳥肌モノでした。続きが気になる！",
+    "good": "情報怪異の不気味な世界観",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-17T21:50:16+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

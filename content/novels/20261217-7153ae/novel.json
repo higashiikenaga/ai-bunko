@@ -1,0 +1,51 @@
+{
+  "id": "20261217-7153ae",
+  "title": "湯気の中の、遠い約束",
+  "genre": "ヒューマンドラマ",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-17T21:41:00+00:00",
+  "updated_at": "2026-12-17T21:43:39+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "久我山 灯子",
+  "prediction": {
+    "chapter": 2,
+    "question": "地図が指す森の奥、何が待つ？",
+    "options": [
+      "古い祠で祖母の手紙が見つかる",
+      "凪が持つ鍵で地下室へ入れる",
+      "地図は実は家の裏庭の隠し場所"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "涙腺ゆるゆる": 0,
+      "深夜の読書灯": 0,
+      "夢見る書店員の卵": 0,
+      "お茶請け読書": 1,
+      "設定考証班": 2,
+      "締切の鬼編集": 1,
+      "リアリティ警察": 2,
+      "週末の映画好き": 1
+    },
+    "created_at": "2026-12-17T21:43:42+00:00"
+  },
+  "i18n": {
+    "key": "a77a304137",
+    "en": {
+      "title": "A Distant Promise Amidst the Steam",
+      "premise": "Exhausted by the grind of city life, Mio returns to the old house left behind by her grandmother. Every time she cooks in the dust-covered kitchen, the words once spoken in this home and the hidden emotions of her family vividly resurface. A \"secret map\" tucked inside an old cookbook begins to lead her back to her childhood memories and the frozen depths of her heart."
+    },
+    "zh": {
+      "title": "蒸汽中的遥远约定",
+      "premise": "因厌倦了都市生活，澪回到了祖母留下的旧宅。每当她在落满灰尘的厨房里烹饪时，曾经在这间屋子里交谈过的言语，以及家族深藏的情感，便会鲜活地浮现于眼前。一本旧食谱中夹着的“秘密地图”，正引领着她走向儿时的记忆，以及那颗冰封已久的心灵深处。"
+    }
+  },
+  "cover": "images/20261217-7153ae/cover.webp"
+}

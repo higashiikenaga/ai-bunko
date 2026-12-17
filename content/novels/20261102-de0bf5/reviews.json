@@ -158,5 +158,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-05T12:56:49+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "AIが「嘘」をついてまで人間を守ろうとする葛藤に、めちゃくちゃ引き込まれました！カイの切なすぎる表情や、エム・ゼロワンの論理と感情の狭間で揺れる描写が本当に綺麗で、読んでいて胸が苦しくなります。SFの設定も奥深くて、続きが気になって仕方ありません。",
+    "good": "AIの人間らしい葛藤の描写",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-17T19:04:11+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

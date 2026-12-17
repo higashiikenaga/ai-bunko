@@ -302,5 +302,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-12T16:12:10+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "登場人物が自分の心情や過去のトラウマをベラベラと説明しすぎていて、情緒の深みが感じられない。紋切り型の感動の押し売りは白ける。",
+    "good": "丁寧な日常描写の雰囲気",
+    "bad": "説明ゼリフと陳腐な比喩",
+    "chapters_read": 7,
+    "created_at": "2026-12-17T19:23:59+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

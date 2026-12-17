@@ -1,0 +1,49 @@
+{
+  "id": "20261217-74904e",
+  "title": "万巻の灰、土の記憶",
+  "genre": "歴史・時代小説",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-17T19:06:34+00:00",
+  "updated_at": "2026-12-17T19:10:43+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "大河内 蒼",
+  "prediction": {
+    "chapter": 2,
+    "question": "九条院怜の介入により、物語はどう展開するか？",
+    "options": [
+      "権力を用いて検閲官を退かせ、朔を保護する",
+      "禁書と共に朔を連れ出し、帝都の地下へ逃げる",
+      "実は検閲官の最高責任者であることを明かす"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "SF考証の鬼": 0,
+      "寝る前の一話": 0,
+      "心理描写フェチ": 1,
+      "ほめ上手な先輩": 2,
+      "既視感センサー": 2,
+      "流行ウォッチャー": 2,
+      "闇鍋リーダー": 1,
+      "文字数カウンター": 1
+    },
+    "created_at": "2026-12-17T19:11:38+00:00"
+  },
+  "i18n": {
+    "key": "3bb127bd02",
+    "en": {
+      "title": "Ashes of Ten Thousand Volumes, Memories of the Earth",
+      "premise": "In an era where books of ancient wisdom are branded as forbidden and the state seeks to erase the memory of the past, a secondhand bookseller in a quiet corner of the capital secretly deals in banned texts. This bookseller holds the key to a 'Vanished Village'—a place long since scrubbed from every map. A noble ensnared in power struggles, a scholar driven by a thirst for knowledge, and a nameless soldier discarded on the battlefield; as these individuals from disparate walks of life pursue a lost truth, the very foundation of the nation begins to shift."
+    },
+    "zh": {
+      "title": "万卷之灰，土之记忆",
+      "premise": "这是一个将记载古老智慧的书籍列为禁书，国家试图抹除记忆的时代。在都城的角落，一家秘密经营禁书的旧书店，掌握着关于地图上本应消失的『消失之村』的线索。卷入权力斗争的贵族，追求知识的书生，以及被战场抛弃的无名士兵。来自不同阶层的人们在追寻失落真相的过程中，国家的形态也随之发生了改变。"
+    }
+  }
+}

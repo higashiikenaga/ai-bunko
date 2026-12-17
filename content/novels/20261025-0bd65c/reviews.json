@@ -318,5 +318,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-14T12:59:16+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "時間を運ぶ最終列車というロマンあふれる設定が最高！4話の衝撃の真実には鳥肌が立ちました。消えそうなエリオットとルナの旅がどうなるか、王道かつ切ない展開に引き込まれます！",
+    "good": "最終列車と世界の時間の謎",
+    "bad": "同じ台詞の反復が少し多い",
+    "chapters_read": 4,
+    "created_at": "2026-12-17T12:51:24+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

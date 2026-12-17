@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "ブラックホールの表面に記録された地球の音楽を受信し、AIと対峙する整備士の葛藤が冷徹に描かれる。終末の重みが薄れる余白が残る",
+    "good": "古風なホログラムと重力波の描写",
+    "bad": "描写が重く感情が薄いと感じる",
+    "chapters_read": 1,
+    "created_at": "2026-12-16T23:21:16+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

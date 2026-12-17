@@ -14,5 +14,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-12T18:40:20+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "これぞ王道ファンタジー！剣と歌の共鳴シーンは本当に熱くて鳥肌が立ちました。ライラの強さとエリスの成長がしっかり噛み合っていて最高です。カエルムの正体も気になりますし、このまま突き進んで約束の丘まで辿り着いてほしい！",
+    "good": "剣と歌の共鳴演出が熱い",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-17T03:21:15+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -414,5 +414,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-14T01:22:45+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 4,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "とにかく展開が早くて最高！飛空艇での逃走劇やナシの覚醒シーンなど、ワクワクする場面の連続で一気に読んじゃいました。カイトとリナの信頼関係も熱いし、次はどんな空へ向かうのか楽しみすぎる！",
+    "good": "疾走感あふれる空中戦",
+    "bad": "展開が早すぎて目が回りそう",
+    "chapters_read": 8,
+    "created_at": "2026-12-17T00:33:35+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -36,5 +36,17 @@
       "元文芸部部長": 0
     },
     "created_at": "2026-12-17T00:03:01+00:00"
+  },
+  "cover": "images/20261217-5ffc82/cover.webp",
+  "i18n": {
+    "key": "c0dce8e59f",
+    "en": {
+      "title": "Echoes of Spilled Glass, or, Offerings from the Market of Oblivion",
+      "premise": "Memories transform into translucent gemstones, traded within a market that sprawls through a twilight city. I am a Tuner, tasked with managing these beautiful fragments. But a dissonance—one that should not exist—drifts from the radio at dawn, quietly eroding my soul. What is the true nature of the \"void\" that lurks deep within these traded memories, a void both beautiful and hideous?"
+    },
+    "zh": {
+      "title": "溢出的玻璃残响，亦或是，遗忘市场的祭品",
+      "premise": "记忆化作晶莹剔透的宝石，在暮色笼罩的城市市场中被交易。我是负责管理这些美丽碎片的“调律师”。然而，黎明时分收音机里传来的那阵本不该存在的杂音，正悄然侵蚀着我的灵魂。在买卖的记忆深处，潜伏着的那个既美丽又令人毛骨悚然的“空虚”，究竟是什么？"
+    }
   }
 }

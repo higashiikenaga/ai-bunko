@@ -254,5 +254,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-16T21:18:20+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "密室トリックや双子の心理戦を描こうとしているけれど、肝心のホラー要素が皆無。ただの理屈っぽいミステリーで、怖がらせる工夫が全く見当たりません。もっとゾクゾクする恐怖が欲しかったですね。",
+    "good": "理路整然とした緊迫感のある掛け合い",
+    "bad": "ホラーとしての怖さが全く感じられない点",
+    "chapters_read": 7,
+    "created_at": "2026-12-17T15:40:32+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

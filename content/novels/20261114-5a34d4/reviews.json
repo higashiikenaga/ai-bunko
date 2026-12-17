@@ -158,5 +158,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-09T20:57:17+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "物語は雰囲気が漂うが、恐怖要素が無く、私の期待を裏切る。感情移入はしにくい。",
+    "good": "描写が美しい",
+    "bad": "恐怖要素が欠如",
+    "chapters_read": 5,
+    "created_at": "2026-12-17T04:32:19+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

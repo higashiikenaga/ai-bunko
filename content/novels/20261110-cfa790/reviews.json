@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-16T18:47:47+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "テンポよく一気に読ませてくれる！主人公がどんどん人間じゃなくなっていく恐怖と、双子の女たちの対照的なやり取りが最高にスリリング。祖母の登場で一気に謎が深まって、先が気になりすぎてヤバい。",
+    "good": "展開が早くて一気読みできる",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-17T09:22:02+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

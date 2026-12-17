@@ -50,5 +50,16 @@
       "深夜テンションの読者": 2
     },
     "created_at": "2026-12-17T09:00:53+00:00"
+  },
+  "i18n": {
+    "key": "fd2b521f45",
+    "en": {
+      "title": "Wedding at the Bottom of the Mud",
+      "premise": "Returning to their hometown for their grandmother's funeral, the protagonist uncovers a sinister local tradition known as the 'Sinking Marriage.' Once every fifty years, a daughter of the bloodline must be sent to the undersea ruins by the shore to be offered to the Sea God. The story depicts the creeping horror as the villagers' seemingly kind gestures gradually transform into 'preparations for a sacrifice.'"
+    },
+    "zh": {
+      "title": "泥底之婚礼",
+      "premise": "为了参加祖母的葬礼，主角久违地回到了故乡，却得知了村中流传着名为“沉婚”的邪恶习俗。每隔五十年，村中便会举行一次仪式，将带有血脉的女儿送往海边的海底遗迹，献祭给海神。随着村民们看似亲切的行为逐渐演变成“祭品准备”，一场令人毛骨悚然的恐怖正悄然降临。"
+    }
   }
 }

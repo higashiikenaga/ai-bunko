@@ -51,5 +51,16 @@
       "タイトル買い": 1
     },
     "created_at": "2026-12-17T13:00:07+00:00"
+  },
+  "i18n": {
+    "key": "c2d821f440",
+    "en": {
+      "title": "Echoes of Melody and the Mismatched Clock Waltz",
+      "premise": "In a world where song becomes magic and tunes spin fate, a mysterious musical score sleeping deep within a second-hand bookstore and a broken pocket watch that has stopped ticking quietly begin to resonate. Bearing separate loneliness, people wander the streets with irregular steps in search of fragments of the lost 'Primal Song.' As the collapse of sound draws near, their imperfect melody awakens the tuning of the world once more."
+    },
+    "zh": {
+      "title": "旋律的残响与参差的时钟华尔兹",
+      "premise": "在这个歌声化为魔法、旋律编织命运的世界里，沉睡于旧书店深处的神秘乐谱，与一块停止了时刻转动的破碎怀抱表，开始静静产生共鸣。怀揣着各自孤独的人们，为了寻找失落的“太初之歌”的碎片，迈着参差的步伐彷徨于街头。随着声音的崩解逼近，他们不完美的旋律再次唤醒了世界的调音。"
+    }
   }
 }

@@ -366,5 +366,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T21:37:55+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "真鍮や歯車といったスチームパンク的なガジェットと、気圧制御や相変態というハードSF的なアイデアの融合が最高。深海鏡というビジュアルも映えるし、絶望的な状況下で職人の技（スパナ）で物理的に解決する展開がロマンに溢れていて非常に熱い！",
+    "good": "科学的アイデアとガジェットの融合",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-17T13:36:25+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -126,5 +126,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-15T01:40:05+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "夜の星空を背に、エリオとリナが追憶市場の闇を突き破る。感情を取り戻す旅は熱く、でも途中でゆっくりと進む場面がある。エネルギーを注ぐシーンは満足度UP。",
+    "good": "感情回復の熱い旅",
+    "bad": "途中のペースが遅い",
+    "chapters_read": 9,
+    "created_at": "2026-12-17T13:19:13+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

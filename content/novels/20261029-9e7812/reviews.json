@@ -190,5 +190,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-06T00:50:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "レンの配管ジャンプやワイヤーロープ走行は映像的に爽快だが、緊張感が薄く感情移入しにくい。ゼクスの台詞がくどく、展開がレースの定番パターンに陥っている。",
+    "good": "高速アクションが映像的",
+    "bad": "恐怖要素が全くない",
+    "chapters_read": 5,
+    "created_at": "2026-12-17T16:35:30+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -622,5 +622,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-12T22:50:51+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "朝活読書",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "星祭りの光学装置と密室殺人を絡めた構想は斬新だが、説明が多くて物語がやや重く感じた。",
+    "good": "光学と星図の独創的な組み合わせ",
+    "bad": "説明過多で展開が遅い",
+    "chapters_read": 8,
+    "created_at": "2026-12-17T14:35:48+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

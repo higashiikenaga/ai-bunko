@@ -430,5 +430,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-15T21:32:17+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "氷の城から始まるサスペンスが続き、終盤に向けて緊張感が高まる。古代と未来が混ざる独特の世界観が魅力的。",
+    "good": "緊張感と独自の世界観",
+    "bad": "人物描写が浅い",
+    "chapters_read": 11,
+    "created_at": "2026-12-17T11:47:58+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

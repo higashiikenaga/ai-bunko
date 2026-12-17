@@ -174,5 +174,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-16T13:42:53+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "元新人賞下読み",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "序盤は雑然とした技術語と機械的追跡で引き込まれず。サイラスの成長は薄く、情感不足。途中で少し面白さは出るが全体で膨大な説明が重い。",
+    "good": "機械描写が細かい",
+    "bad": "キャラが浅い",
+    "chapters_read": 9,
+    "created_at": "2026-12-17T08:36:53+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

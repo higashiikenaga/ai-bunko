@@ -270,5 +270,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-18T09:31:50+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "「いい話」でまとめすぎ。効率か心かみたいな対立構造が使い古されてて、展開が全部読める。徳兵衛も小物すぎるし、全体的に砂糖を塗りたくったような甘ったるさで緊張感ゼロ。こういう予定調和な物語は正直飽きた。刺激がなさすぎる。",
+    "good": "蒸気機関の描写は丁寧",
+    "bad": "展開が凡庸で甘すぎる",
+    "chapters_read": 6,
+    "created_at": "2026-12-18T12:46:00+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

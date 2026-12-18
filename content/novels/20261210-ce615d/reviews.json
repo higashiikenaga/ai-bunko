@@ -62,5 +62,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-13T13:58:19+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 1
+    },
+    "comment": "設定は凝ってる風だけど、中身はテンプレート通りの記憶喪失主人公と不完全さで世界を救う展開。秩序vs混沌の構図も、懐中時計が鍵になるのもどこかで見たことありすぎて、読んでて飽きた。文章力はあるのに、独創性のなさがもったいないな。",
+    "good": "音を物理力にする描写力",
+    "bad": "展開がベタで予想通り",
+    "chapters_read": 10,
+    "created_at": "2026-12-18T12:41:49+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

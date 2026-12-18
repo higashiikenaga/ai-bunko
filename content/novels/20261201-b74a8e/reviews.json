@@ -62,5 +62,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-16T05:27:28+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "夜の静けさと小さなロボットとの心温まる交流が魅力的だけど、勢いのある展開が足りない気がする。",
+    "good": "温かい描写",
+    "bad": "物足りないスピード",
+    "chapters_read": 7,
+    "created_at": "2026-12-18T12:19:27+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

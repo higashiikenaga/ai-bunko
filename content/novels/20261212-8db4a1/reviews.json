@@ -30,5 +30,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-16T00:13:15+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "時計と詩集の謎に乗るはずが、台詞が説明過多で読者に考えさせず、展開が型にはまりすぎて新鮮味がない。キャラも個性が薄く、感情の描写が安っぽい。",
+    "good": "謎設定は面白い",
+    "bad": "説明的台詞が多すぎ",
+    "chapters_read": 4,
+    "created_at": "2026-12-18T12:13:21+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

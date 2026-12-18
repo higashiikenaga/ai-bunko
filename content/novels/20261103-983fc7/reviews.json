@@ -174,5 +174,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-17T05:23:37+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "AIの視点から描かれる文体は非常に美麗で、システム的なログと情緒的な描写の対比も面白い。ただ、結衣がなぜあそこまで理屈を超えて路地裏に惹かれたのか、その衝動の根拠が少し弱く感じた。感情の動きに、もう少し論理的な裏付けや、抗えないほどの必然性が欲しいところ。",
+    "good": "AIの独白と文体",
+    "bad": "行動原理の説得力",
+    "chapters_read": 7,
+    "created_at": "2026-12-18T12:23:24+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -94,5 +94,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-14T04:45:30+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "AIが書いたと一目でわかるチープな定型文と、どこかで見た設定のオンパレード。「脊髄に伝わる」や「牙を剥く」といった手垢のついた表現が多すぎて読んでいて疲れます。",
+    "good": "特になし",
+    "bad": "AI特有の安っぽい言い回し",
+    "chapters_read": 7,
+    "created_at": "2026-12-18T05:53:24+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -206,5 +206,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-10T14:37:14+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "鉄の神の塔で兄の魂と統合するシーンは衝撃的だが、説明が長くて読み進めにくい。キャラの深みも薄く、終盤は予想しやすい。",
+    "good": "独創的設定",
+    "bad": "説明過多・キャラ薄い",
+    "chapters_read": 5,
+    "created_at": "2026-12-18T05:36:28+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

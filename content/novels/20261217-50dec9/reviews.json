@@ -14,5 +14,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-18T02:09:19+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "緋色のドレスで輝くセレフィナと冷徹なジュリアンの対決、舞踏会の華やかさに隠れた甘酸っぱい緊張感が漂う。ロマンスは薄く、陰謀が主流だが、描写は美しい。",
+    "good": "魅惑的な舞踏会",
+    "bad": "甘さ足りない",
+    "chapters_read": 1,
+    "created_at": "2026-12-18T02:47:45+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

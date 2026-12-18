@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-18T06:41:56+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "朝のバスで第1話を読みました！蒸気と検閲に支配された帝都の空気感がリアルで一気に引き込まれます。古本屋でのピンチに現れる怜さんの登場が最高にかっこよくて、隠された村の謎の続きがすごく気になります！",
+    "good": "世界観と緊迫感のある導入",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-12-18T21:27:57+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

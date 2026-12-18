@@ -35,5 +35,17 @@
       "リアリティ警察": 0
     },
     "created_at": "2026-12-18T20:52:29+00:00"
+  },
+  "cover": "images/20261218-6d0b3a/cover.webp",
+  "i18n": {
+    "key": "ce1539d529",
+    "en": {
+      "title": "The Tenement Pocket Watch and the Warmth of Human Kindness",
+      "premise": "Hachibei, a cheerful handyman living in an Edo tenement, accidentally gets his hands on a broken pocket watch from an antique shop. Captivated by the mysterious Western machine, he rushes to find its owner and get it repaired. As he does, the hidden worries and deep bonds of his fellow tenement residents come to light one after another. When the hands of the clock start moving once again, a story unfolds that awakens the precious feelings people had almost forgotten."
+    },
+    "zh": {
+      "title": "长屋的怀表与人情之火",
+      "premise": "住在江户长屋里、性格乐天的小杂工八兵卫，偶然在古董店得到了一块“坏掉的怀表”。被这件西洋神奇机械深深吸引的八兵卫，为了找出怀表的主人并将其修好而四处奔走。在此期间，长屋居民们隐藏的烦恼与羁绊也接连浮出水面。当表针再次转动的那一刻，这个故事唤醒了人们险些遗忘的重要心绪。"
+    }
   }
 }

@@ -190,5 +190,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-10T21:34:41+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "蒸気と桜が交わる不思議な都市、緻密な描写で臨場感が際立つ。",
+    "good": "細やかな世界観",
+    "bad": "やや長い描写",
+    "chapters_read": 5,
+    "created_at": "2026-12-18T21:04:22+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

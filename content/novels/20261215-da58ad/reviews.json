@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-16T16:13:48+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "記述が現実を支配する設定は面白いが、結局は既視感のあるメタ的展開に終始し、緊張感が薄れがちです。登場人物の内面描写も浅く、読者が感情移入しにくい点が残念です。",
+    "good": "概念的な構造が興味深い",
+    "bad": "展開が既視感満載",
+    "chapters_read": 5,
+    "created_at": "2026-12-18T13:07:26+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

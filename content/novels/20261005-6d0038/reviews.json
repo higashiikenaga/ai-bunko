@@ -526,5 +526,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-18T02:52:01+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "リリアのナノマシンが光と情報を操る場面が映像化されるようで、カイの決断とピップの熱血が物語を引っ張る。壮大な空中戦と、銀桜の島への旅路が心を揺さぶる。",
+    "good": "壮大な世界観・緊迫感",
+    "bad": "終盤伏線薄い",
+    "chapters_read": 9,
+    "created_at": "2026-12-18T13:23:36+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

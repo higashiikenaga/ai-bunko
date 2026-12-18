@@ -382,5 +382,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-10T23:25:36+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "氷の回廊で守護者と対峙するシーンは、凍てつく物理法則を考えさせられ面白かった。サフィアの覚悟とヴァーンの欲望の対比も良いが、展開がやや急ぎすぎて感情移入が追いつかない。",
+    "good": "守護者の設定が秀逸",
+    "bad": "展開が速すぎ",
+    "chapters_read": 6,
+    "created_at": "2026-12-18T09:36:53+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

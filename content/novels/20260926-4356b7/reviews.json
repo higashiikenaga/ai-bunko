@@ -686,5 +686,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-03T16:26:45+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "伏線回収マニア",
+    "score": 3,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "序盤の謎設定は興味深いが、途中で曖昧になり、結末に向かうほど矛盾が目立つ。特に権蔵の動機が薄く、理屈が追いつかない。全体的に雰囲気は魅力的だが、論理的整合性が欠如している。",
+    "good": "独特な世界観と緊張感",
+    "bad": "伏線回収の不徹底",
+    "chapters_read": 5,
+    "created_at": "2026-12-18T21:48:25+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

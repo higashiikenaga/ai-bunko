@@ -51,5 +51,17 @@
       "締切の鬼編集": 2
     },
     "created_at": "2026-12-18T21:26:43+00:00"
+  },
+  "cover": "images/20261218-5368b6/cover.webp",
+  "i18n": {
+    "key": "122606169b",
+    "en": {
+      "title": "Sanctuary of Gears and Graphite",
+      "premise": "In an underground world where steam engines pulse as the city's heart, my companions and I delve into the depths of the subterranean library in search of lost technology. But as a lunar eclipse descends, the city's machinery spirals out of control, forcing us into a life-or-death struggle against monsters of iron."
+    },
+    "zh": {
+      "title": "齿轮与石墨的圣域",
+      "premise": "这是一个蒸汽机敲击着城市心脏的地下世界。为了寻找失落的技术，我与同伴们潜入了深邃的地下图书馆。然而，随着月食的降临，城市的机械装置突然暴走，我们将不得不与钢铁怪物展开一场生死决战。"
+    }
   }
 }

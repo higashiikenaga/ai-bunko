@@ -702,5 +702,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-02T22:55:20+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "鏡と星図の描写が圧倒的に美しく、シエラの切ない悲しみとカイの葛藤に胸が熱くなった。展開もスリリングで引き込まれました。最高です！",
+    "good": "シエラの悲哀が胸に響く",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-18T00:43:10+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

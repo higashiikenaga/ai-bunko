@@ -62,5 +62,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-14T02:20:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "雲上の郵便局って独創的で可愛い。ふでくんとルナのやり取りで人間ドラマが映る。記憶市場の描写が鮮やかだが、時代考証が薄い。全体的に心温まる冒険。",
+    "good": "雲上の世界と記憶市場の色彩",
+    "bad": "時代考証不足",
+    "chapters_read": 2,
+    "created_at": "2026-12-18T07:35:19+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -126,5 +126,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-17T13:58:00+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "面白い設定と緊張感はあるが、説明が多くて読みにくく、キャラの深みが不足。描写は美しいが少し冗長で、物語の展開が予測しやすいと読者にもよく感じられる。",
+    "good": "美しい描写",
+    "bad": "説明過多",
+    "chapters_read": 6,
+    "created_at": "2026-12-18T01:25:03+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

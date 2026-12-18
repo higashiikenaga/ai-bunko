@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-17T23:55:13+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "星一つの鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "閉鎖的な漁村と因習という設定が王道すぎて、先がすべて読めてしまう。逆回転する懐中時計や濡れた足音の描写も、どこかで見たようなホラーのクリシェの継ぎ合わせに感じられ、もっと強烈なオリジナリティが欲しい。",
+    "good": "不穏な村の空気感の描写",
+    "bad": "展開が凡庸で既視感が強い",
+    "chapters_read": 1,
+    "created_at": "2026-12-18T01:42:07+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

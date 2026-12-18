@@ -830,5 +830,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-13T22:11:05+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "ハルがデバイスを切って猫の体温を感じるシーンは胸に刺さります。同期社会への疑問も描かれ、感情が揺さぶられました。",
+    "good": "猫との温かい触れ合い",
+    "bad": "展開がやや単調",
+    "chapters_read": 6,
+    "created_at": "2026-12-18T01:22:13+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

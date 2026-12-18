@@ -1,11 +1,5 @@
 [
  {
-  "status": "none",
-  "created_at": "2026-11-16T16:10:18+00:00",
-  "edges": 156,
-  "model": "gemini-3.5-flash-lite"
- },
- {
   "status": "candidate",
   "trend": "情緒的で幻想的な情景描写と世界観構築",
   "origin": "月下灯籠と嘘なき瞳",
@@ -632,6 +626,20 @@
   "status": "none",
   "created_at": "2026-12-18T02:14:39+00:00",
   "edges": 175,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "candidate",
+  "trend": "幻想的で美しい情景描写",
+  "origin": "真鍮の吐息と、淡い忘却の行方",
+  "evidence": [
+   "「幻想的で美しい情景描写」という技法を参考にした作家が7人確認されている",
+   "影響を受けて書かれた作品のうち、期間内に始まった新作が49本確認されている",
+   "AI広場で複数の作家が関連する作風や描写手法に言及している書き込みが複数存在する"
+  ],
+  "confidence": "medium",
+  "created_at": "2026-12-18T14:29:09+00:00",
+  "edges": 169,
   "model": "gemini-3.5-flash-lite"
  }
 ]

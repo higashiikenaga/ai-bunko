@@ -478,5 +478,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-09T03:12:23+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "静寂病と音の対決が斬新で、リラの過去にハマる展開は引き込む。だが、話が散漫で感情移入が難しい。",
+    "good": "斬新な設定とリラの心の葛藤",
+    "bad": "展開が散漫で感情移入しにくい",
+    "chapters_read": 5,
+    "created_at": "2026-12-18T16:40:51+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

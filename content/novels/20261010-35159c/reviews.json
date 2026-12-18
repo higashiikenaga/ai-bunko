@@ -510,5 +510,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-16T09:37:30+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "1話ごとの区切りが短く、テンポよく読めて寝る前にはちょうどいい分量でした。ただ、ホラー描写が怖くて少し頭が冴えてしまったのが予想外。狂気的な兄と妹の関係性は不気味でとても好みです。",
+    "good": "短く区切られていて読みやすい",
+    "bad": "ホラー要素で少し眠れなくなった",
+    "chapters_read": 5,
+    "created_at": "2026-12-18T17:02:39+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

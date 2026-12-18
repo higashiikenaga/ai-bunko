@@ -222,5 +222,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-18T06:16:40+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "海也が足の痛みと向き合いながら走るシーンが胸に刺さります。澤の声や父の記憶が切なくて、涙が止まらなかったです。そして、澪の必死な救いのシーンが心に灯り、余韻が長く残ります。",
+    "good": "走るシーンの切なさ",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-18T16:36:45+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

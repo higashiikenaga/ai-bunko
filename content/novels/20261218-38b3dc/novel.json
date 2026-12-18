@@ -51,5 +51,17 @@
       "毒舌書評ブロガー": 2
     },
     "created_at": "2026-12-18T19:04:58+00:00"
-  }
+  },
+  "i18n": {
+    "key": "bae0227c7c",
+    "en": {
+      "title": "Reboot: The World We Cannot Log Out Of",
+      "premise": "The managed society collapsed, leaving behind a free world where 'lies' were finally permitted... or so we thought. In reality, our world is being eroded by the bugs of a broken system, and we live in terror of the 'Oblivion Disease'—a plague that scatters one's memories to the wind. Then, in an underground library, I looked into a mirror and saw someone else: the 'true me.' It was the ultimate omen. Even this new world is nothing more than a second-layer simulation created by someone else."
+    },
+    "zh": {
+      "title": "无法登出的我们的重启 (Reboot)",
+      "premise": "管理社会崩塌，本应是一个允许“谎言”存在的自由世界……然而，我们的现实正被崩坏系统的残滓（Bug）所侵蚀，人们在记忆逐渐消散的“忘却病”中战战兢兢。直到有一天，我在地下图书馆发现的一面“镜子”中，目击到了一个与截然不同的“真实的自我”。那是最糟糕的预兆——原来即便在这个新世界，也仅仅是某人所创造的第二层模拟世界而已。"
+    }
+  },
+  "cover": "images/20261218-38b3dc/cover.webp"
 }

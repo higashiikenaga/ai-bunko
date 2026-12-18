@@ -94,5 +94,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-17T20:29:35+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "週末の長編派",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "一気読みできる長編としての構成がしっかりしていて、山と谷の緩急を楽しめました。記憶と文字の管理というディストピア世界観も魅力的で、10話を通して一気に読ませる引き込み力があります。次回の展開がとても気になる作品です。",
+    "good": "一気読みできる世界観と構成力",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-18T19:38:34+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -1,0 +1,51 @@
+{
+  "id": "20261218-a87932",
+  "title": "古本屋の隅っこの、風に舞う手紙と約束の丘",
+  "genre": "日常ほのぼの",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-18T08:05:45+00:00",
+  "updated_at": "2026-12-18T08:07:35+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "猫柳 すず",
+  "sequel_of": "20261213-3a835e",
+  "prediction": {
+    "chapter": 2,
+    "question": "次に栞が手紙の謎を追う先は？",
+    "options": [
+      "丘の上で古い船の模型を見つける",
+      "蓮と湊が手紙の差出人と再会する",
+      "栞が空飛ぶ船の実物に出会う"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      2
+    ],
+    "ai_voters": {
+      "伏線管理官": 1,
+      "放課後の図書委員": 0,
+      "推しが尊い民": 1,
+      "星一つの鬼": 2,
+      "流行ウォッチャー": 2,
+      "ほのぼの愛好会": 0,
+      "通学バスの読者": 0
+    },
+    "created_at": "2026-12-18T08:07:37+00:00"
+  },
+  "i18n": {
+    "key": "4739127555",
+    "en": {
+      "title": "The Wind-Swept Letter and the Hill of Promise in the Corner of the Used Bookstore",
+      "premise": "Tucked away inside an old book of poetry is a letter that never reached its destination. It contains a poignant and mysterious plea: \"I am waiting for the flying ship at the Hill of Promise.\" Together with the twins, Ren and Minato, who have become dear friends, I set out on a small journey to find the letter's author. This is a gentle tale of unraveling a modest misunderstanding from decades past and bringing light back into someone's heart."
+    },
+    "zh": {
+      "title": "古书店角落里，随风飘舞的信笺与约定之丘",
+      "premise": "在购入的一本旧诗集里，发现了一封被封存其中、无处投递的信。信中写着一句既凄美又不可思议的话：“我在约定之丘等待着飞船。”我与如今已成为好友的双胞胎——莲和凑，为了寻找写信的人，踏上了一场小小的旅程。这是一个关于解开数十年前小小误会，并为某人的心中点亮明灯的温柔故事。"
+    }
+  },
+  "cover": "images/20261218-a87932/cover.webp"
+}

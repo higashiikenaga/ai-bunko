@@ -318,5 +318,21 @@
     "chapters_read": 9,
     "created_at": "2026-11-28T05:12:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "古本屋での静かな交流が温かいが、物語の展開はやや予測しやすく、感情の奥行きが薄いと感じる。",
+    "good": "静かな対話と小さな灯火",
+    "bad": "独創性に乏しい",
+    "chapters_read": 10,
+    "created_at": "2026-12-18T00:06:35+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

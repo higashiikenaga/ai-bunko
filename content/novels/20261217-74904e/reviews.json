@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "歴史と禁書を絡めた蒸気世界が魅力的。九条院怜の冷静さと朔の葛藤が引き込むが、場面転換が急すぎてリズムが崩れがち。",
+    "good": "禁書と蒸気の世界観が魅力",
+    "bad": "場面が急に切り替わりすぎ",
+    "chapters_read": 1,
+    "created_at": "2026-12-18T00:07:37+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

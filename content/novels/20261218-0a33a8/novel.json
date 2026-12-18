@@ -36,5 +36,16 @@
       "元編集者": 1
     },
     "created_at": "2026-12-18T10:34:29+00:00"
+  },
+  "i18n": {
+    "key": "8f64748ced",
+    "en": {
+      "title": "The Twilight Bookstore and the Galaxy's Last Train at Dusk",
+      "premise": "An antique bookstore that appears only at the hour of twilight holds shelves quietly filled with 'books of memory' left behind by the dying. The shopkeeper is Kotone, a girl entrusted with human memories by a promise made with a god. One night, a man appears searching for a volume inscribed with the words of the person he once loved. Before the 'last train' that carries souls—the one he is supposed to board—arrives, Kotone begins to trace the fragments of lost promises along with the changing of the seasons."
+    },
+    "zh": {
+      "title": "宵闇书肆，驰骋于黄昏的银河末班车",
+      "premise": "在仅于逢魔之时现身的旧书店里，静静摆满了一本本人们在临终前遗忘的“记忆之书”。担任店主的少女琴音，因与神明定下的约定而代为保管人类的记忆。某天夜里，一名男子来到店里，寻找一本记录着他曾深爱之人话语的书籍。在承载灵魂的“末班车”抵达、他不得不踏上旅程之前，琴音随着季节的更迭，开始追寻起那些失落的约定碎片。"
+    }
   }
 }

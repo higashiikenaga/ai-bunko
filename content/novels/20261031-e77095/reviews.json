@@ -366,5 +366,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-07T15:56:18+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "エルンとリラの葛藤や車掌の哲学が丁寧に描かれ、余韻が残る。心理描写が深く感情移入しやすいが、展開がやや急ぎすぎて焦る場面もある。",
+    "good": "心理描写が緻密",
+    "bad": "展開が急ぎすぎ",
+    "chapters_read": 8,
+    "created_at": "2026-12-18T04:05:47+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

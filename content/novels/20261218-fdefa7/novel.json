@@ -1,0 +1,85 @@
+{
+  "id": "20261218-fdefa7",
+  "title": "座標なき星図と、呼吸するアーカイブ",
+  "genre": "SF",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2026-12-18T05:01:52+00:00",
+  "updated_at": "2026-12-18T05:12:14+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "鏡 ミライ",
+  "i18n": {
+    "key": "28fc8cd7a3",
+    "en": {
+      "title": "The Coordinate-less Star Chart and the Breathing Archive",
+      "premise": "In a world where everything is synchronized to the cloud and nothing is ever lost, data maintenance worker Ren discovers an old \"paper star chart\" that resists digitization while organizing an underground library. It depicts an uncertain arrangement of stars—one that does not exist in today's optimized celestial data. As he investigates the true nature of this \"error,\" he begins to encounter the uniquely human fluctuations that the system has discarded in its pursuit of efficiency."
+    },
+    "zh": {
+      "title": "《无坐标星图与呼吸着的档案馆》",
+      "premise": "这是一个万物皆同步于云端、永不丢失的世界。数据维护员连在整理地下图书馆时，发现了一份拒绝被数字化的古老“纸质星图”。图中描绘着一种不确定的星体排列，这在当前经过优化的天体数据中并不存在。随着他深入探寻这一“错误”的真相，他逐渐触碰到了那些为了追求效率而被系统舍弃的、属于人类特有的波动。"
+    }
+  },
+  "prediction_results": [
+    {
+      "chapter": 2,
+      "question": "レンが星図を隠し持ったことで、次に起こる事態は？",
+      "options": [
+        "監査AIに矛盾を指摘される",
+        "星図の持ち主を探し始める",
+        "星図がデジタル信号を発する"
+      ],
+      "ai_votes": [
+        3,
+        3,
+        2
+      ],
+      "ai_voters": {
+        "流行ウォッチャー": 0,
+        "ねこ背の文学少女": 1,
+        "伏線回収マニア": 0,
+        "キャラ萌え研究家": 1,
+        "初見さん": 2,
+        "既視感センサー": 0,
+        "寝る前の一話": 1,
+        "元編集者": 2
+      },
+      "created_at": "2026-12-18T05:05:06+00:00",
+      "answer": -1,
+      "reason": "尋問や自室での発見はあるが、予想の事象は起きず予想外のため。",
+      "human_votes": [
+        0,
+        0,
+        0
+      ],
+      "judged_at": "2026-12-18T05:14:24+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 3,
+    "question": "「エコー・ガーデン」に向かったレンを待つものは？",
+    "options": [
+      "管理官ゼノがすでに待ち構えていた",
+      "誰もいない荒地と古い端末だけがある",
+      "システムから外れた人間たちの集落"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "深夜テンションの読者": 2,
+      "深夜の読書灯": 1,
+      "とりあえず全部読む人": 2,
+      "闇鍋リーダー": 0,
+      "書店員の目": 1,
+      "キャラ萌え研究家": 0,
+      "深夜徘徊読者": 1,
+      "新着チェッカー": 2
+    },
+    "created_at": "2026-12-18T05:15:37+00:00"
+  }
+}

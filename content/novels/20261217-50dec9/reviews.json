@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "歴史散歩の人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "煌びやかな舞踏会と国家の陰謀が絡む世界観が好み！没落令嬢セレフィナと冷徹な諜報官ジュリアンのスリリングな駆け引きが最高でした。今後の展開も気になります。",
+    "good": "重厚な世界観と緊張感ある駆け引き",
+    "bad": "",
+    "chapters_read": 3,
+    "created_at": "2026-12-18T02:09:19+00:00",
+    "model": "gemini-3.5-flash-lite"
+  }
+]

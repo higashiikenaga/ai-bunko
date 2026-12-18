@@ -478,5 +478,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-10T20:23:24+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "カイとゼロフォーの連携が熱いし、路地裏の戦闘シーンが迫力満点。セレスの狂気が面白い。ネオンの描写も素敵。少しペースが速い感じがあるけど、全体的に楽しめました。",
+    "good": "熱い連携・迫力シーン・ネオン描写",
+    "bad": "ペースが速くて少し追いつけない",
+    "chapters_read": 6,
+    "created_at": "2026-12-18T02:02:30+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

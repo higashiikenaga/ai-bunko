@@ -270,5 +270,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-14T18:42:02+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "熱水と呪いが絡む海底サーフィン。感情が武器になる場面が爽快。緊迫感はあるが、細部がやや唐突で物語が跳ねる感じに。",
+    "good": "感情を武器にしたサーフィン",
+    "bad": "細部が唐突で物語が跳ねる",
+    "chapters_read": 10,
+    "created_at": "2026-12-18T06:59:06+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

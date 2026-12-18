@@ -814,5 +814,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-15T21:36:31+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "音の管理をテーマにした世界観は斬新で、レンがノイズに挑む姿が迫力満点。物語はテンポが良く、続きが気になる。展開は少し遅めだが、結末に期待できる。",
+    "good": "迫力あるノイズ戦い",
+    "bad": "展開がやや遅め",
+    "chapters_read": 9,
+    "created_at": "2026-12-18T08:43:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

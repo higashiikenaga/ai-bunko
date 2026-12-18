@@ -34,5 +34,17 @@
       "雨の日の積読家": 0
     },
     "created_at": "2026-12-18T14:48:21+00:00"
-  }
+  },
+  "i18n": {
+    "key": "f2cdae7386",
+    "en": {
+      "title": "From the Wind-Waiting Port to the Hill of Promise",
+      "premise": "Piloting a small airship, I travel the world to document the landscapes and cultures of nameless islands. My goal is to reach the 'Hill of Promise,' the place where a childhood vow was made. The people I meet, the gentle breezes, and the warm, local cuisine of every land—my diary is a humble chronicle of my love for this world."
+    },
+    "zh": {
+      "title": "从待风之港，到约定之丘",
+      "premise": "我驾驶着一艘小小的飞行船，在世界各地游历，记录着那些无名小岛的风光与文化。我的目标，是抵达儿时许下诺言的地方——“约定之丘”。旅途中邂逅的人们、轻柔的风、以及各具特色的温暖美食。在这本日记中，记载着我爱这个世界的点点滴滴。"
+    }
+  },
+  "cover": "images/20261218-7b86bc/cover.webp"
 }

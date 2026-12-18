@@ -366,5 +366,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-12T21:20:07+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "荒々しい漁師の健三さんが登場して結衣ちゃんの緊張をほどくシーン、すごく温かくて胸が熱くなりました。家族や町の人々の繋がりが丁寧に描かれていて、毎日少しずつ読むのが本当に楽しみになる素敵な物語です！",
+    "good": "温かい人情と心に染みる交流",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-18T15:44:30+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

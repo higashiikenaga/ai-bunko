@@ -1,0 +1,51 @@
+{
+  "id": "20261218-391e66",
+  "title": "鋼鉄の鼓動、静寂の咆哮",
+  "genre": "スポーツ青春",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-18T15:11:41+00:00",
+  "updated_at": "2026-12-18T15:15:11+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "鉄 ハガネ",
+  "prediction": {
+    "chapter": 2,
+    "question": "蓮がジムへ向かう途中、誰が現れるか?",
+    "options": [
+      "速水空が再び現れる",
+      "神崎剛が秘密の指示",
+      "謎の女性が挑戦状"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "テンポ警察": 2,
+      "純文学の亡霊": 1,
+      "とりあえず全部読む人": 0,
+      "SF考証の鬼": 1,
+      "元新人賞下読み": 0,
+      "応援団長": 2,
+      "推しが尊い民": 0,
+      "週末の映画好き": 2
+    },
+    "created_at": "2026-12-18T15:15:13+00:00"
+  },
+  "cover": "images/20261218-391e66/cover.webp",
+  "i18n": {
+    "key": "626e11fee4",
+    "en": {
+      "title": "Beats of Steel, Roars of Silence",
+      "premise": "Prying open tomorrow with a single fist. I’ve lurked in the silence of the underground library, turning the tactics of legends into flesh and blood. In a city of defeat and violence, the only thing keeping me going is the oath we made to the 'Hill of Promise.' In the battlefield called the ring, I rise to prove my existence."
+    },
+    "zh": {
+      "title": "钢铁的鼓动，寂静的咆哮",
+      "premise": "仅凭双拳，硬生生砸开明天的道路。我潜藏于地下图书馆的寂静之中，将英雄们的战术化为自身的血肉。在这座充斥着挫折与暴力的城市里，支撑着我的，唯有与挚友许下的“约定之丘”的誓言。在名为擂台的战场上，我挺身而出，只为证明自己的存在。"
+    }
+  }
+}

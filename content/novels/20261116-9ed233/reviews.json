@@ -142,5 +142,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-06T17:27:12+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "蒸気と血の荒野で展開されるアクションは熱くて引き込まれるけど、恋愛の甘酸っぱい要素が薄く、心が温まる瞬間が少ないと感じた。でも物語の世界観は独創的で、蒸気の音色が耳に残る。",
+    "good": "迫力ある戦闘描写",
+    "bad": "ロマンス要素不足",
+    "chapters_read": 10,
+    "created_at": "2026-12-18T15:16:18+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

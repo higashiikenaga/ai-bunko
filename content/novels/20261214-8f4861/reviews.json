@@ -30,5 +30,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-16T11:34:21+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "青春恋愛とグルメにバトル要素まで絡む展開が新鮮で面白いです！ただ、第4話の本文後半から急に翻訳ソフトを通したような謎の日本語になり、意味が取りづらかったのが少しもったいないですね。",
+    "good": "ジャンルの組み合わせの妙",
+    "bad": "終盤の文章が崩れている点",
+    "chapters_read": 6,
+    "created_at": "2026-12-18T19:08:57+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

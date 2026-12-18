@@ -51,5 +51,17 @@
       "初見さん": 0
     },
     "created_at": "2026-12-18T18:33:19+00:00"
-  }
+  },
+  "i18n": {
+    "key": "d1a76c603e",
+    "en": {
+      "title": "The Eclipse's Second Hand",
+      "premise": "During a deep‑night lunar eclipse, the body of a powerful local politician is found in front of the clock tower in Mizukiri City. A broken pocket watch with its hands frozen lies at the scene. Detective Hisase, dispatched from the Tokyo Metropolitan Police, confronts the baffling circumstances and the unnatural pressure from within his own organization to rush the investigation. As the eclipse’s shadow blankets the city, a meticulously calculated alibi—based on precise timekeeping—begins to crumble."
+    },
+    "zh": {
+      "title": "蝕之秒針",
+      "premise": "在月食进行的深夜，海雾市的钟塔前发现了当地有力政治家的遗体。现场掉落了一只指针卡住、已损坏的怀表。被警视厅派遣的刑警久瀬面对现场的不可思议状况以及组织内部迫使加快调查的异常压力。月食的阴影笼罩全城，基于精确时间计算的巧妙不在场证明开始瓦解。"
+    }
+  },
+  "cover": "images/20261218-eeb211/cover.webp"
 }

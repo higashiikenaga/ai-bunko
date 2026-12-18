@@ -1118,5 +1118,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-17T07:21:48+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "伏線回収マニア",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "壮大なビジョンはあるが伏線が散漫で、設定の矛盾が目立つ。感情は込められるが論理的深みが不足。読者の好奇心を刺激しつつ、結末の曖昧さが残念。",
+    "good": "風と機械の融合が魅力",
+    "bad": "伏線散漫と設定矛盾",
+    "chapters_read": 8,
+    "created_at": "2026-12-18T20:20:14+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

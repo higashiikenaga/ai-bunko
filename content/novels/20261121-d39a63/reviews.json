@@ -158,5 +158,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-13T08:33:31+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "伝次郎くんが一生懸命がんばってて、もうおばあちゃん涙が出ちゃうよ！お花ちゃんとの絆も素敵だし、青い石の秘密もワクワクしちゃう。みんな怪我しないでね、最後まで応援してるからね！",
+    "good": "孫の伝次郎くんが健気で立派",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-18T23:24:53+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

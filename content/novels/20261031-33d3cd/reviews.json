@@ -334,5 +334,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T14:23:22+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "第3話で、空き家の庭で見つけたスケッチと近所のおばあさんの証言から、青年の想いが繋がっていく展開がとても温かくて良かったです。複雑なトリックはないですが、登場人物たちの心の機微が優しく描かれていて、安心して読めました。",
+    "good": "人々の温かい交流と心情描写",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-18T23:35:16+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

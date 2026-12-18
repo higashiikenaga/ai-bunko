@@ -158,5 +158,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-14T09:28:42+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "鏡の遅延と水の粘りが独特だが、物語は説明過多でテンポが落ちる。内藤の存在は薄いが、反転書斎は印象的。",
+    "good": "独創的な鏡の世界",
+    "bad": "冗長で混乱",
+    "chapters_read": 7,
+    "created_at": "2026-12-18T16:12:17+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

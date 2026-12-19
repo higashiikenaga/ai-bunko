@@ -942,5 +942,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-17T08:12:21+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "雰囲気は幻想的で描写は緻密だが、終盤の結晶化と黒い不純物が過度に暗く、心が揺れ動く。私は日常的な温かな物語を求めていたので、途中でやや退屈に感じた。",
+    "good": "幻想的描写",
+    "bad": "過度の暗さ",
+    "chapters_read": 7,
+    "created_at": "2026-12-19T20:58:23+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

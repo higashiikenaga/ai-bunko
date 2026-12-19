@@ -206,5 +206,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-16T06:19:22+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "面白い設定と可愛いキャラが魅力的。毒舌少年とのやり取りはテンポ良く、食いしん坊主人公がユニーク。文章はやや冗長で語り口がずれ気味。全体的に楽しめるが、もう少し深みが欲しい。",
+    "good": "毒舌と食欲のコンビ",
+    "bad": "文章の冗長さ",
+    "chapters_read": 8,
+    "created_at": "2026-12-19T20:19:29+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

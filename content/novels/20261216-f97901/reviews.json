@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-16T16:51:48+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "望月さんの琥珀色の瞳に胸が締め付けられ、手紙の切ない願いに泣きそうになりました。佐伯さんの優しい語りも心温まります。あの蒸気の音と共に過去がゆっくりと呼び覚まされて、胸が熱くなります。",
+    "good": "望月の瞳が切ない",
+    "bad": "",
+    "chapters_read": 2,
+    "created_at": "2026-12-19T17:57:34+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

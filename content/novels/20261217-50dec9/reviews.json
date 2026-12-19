@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-18T02:47:45+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 4,
+      "originality": 2
+    },
+    "comment": "文章は綺麗で雰囲気はいいんだけど、展開が早すぎて置いていかれた。特に終盤、便利すぎる能力で全部解決した感があるし、キャラの心情変化も駆け足。もっとじっくり泥臭く掘り下げてほしかったな。もったいない作品。",
+    "good": "美麗な情景描写と雰囲気",
+    "bad": "展開が早すぎ、解決が強引",
+    "chapters_read": 6,
+    "created_at": "2026-12-19T18:09:03+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

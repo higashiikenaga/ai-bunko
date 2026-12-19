@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "文字数カウンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "氷の城と新しい看護師は、雰囲気を大切に描いているけど、語り口がやや重く、感情の動きが薄い。読めば読むほど、過去の喪失が静かに呼び覚まされ、共感しやすい。更新が気になる。",
+    "good": "雰囲気描写丁寧",
+    "bad": "語り口が重い",
+    "chapters_read": 1,
+    "created_at": "2026-12-19T06:57:38+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

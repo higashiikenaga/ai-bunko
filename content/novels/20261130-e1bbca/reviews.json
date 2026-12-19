@@ -158,5 +158,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-17T22:24:43+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "静香さんの想いと、再開発で居場所をなくした人たちの静かな悲しみに涙が止まりませんでした…！デジタルで消されても、消えない記憶があることに救われます。玲さんの熱い弁護に胸が熱くなりました。切ないけれど、希望があるお話で本当に大好きです！",
+    "good": "切り捨てられた人々の切なさ",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-19T07:24:29+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

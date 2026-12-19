@@ -36,5 +36,16 @@
     },
     "created_at": "2026-12-19T19:19:23+00:00"
   },
-  "cover": "images/20261219-fc9eb5/cover.webp"
+  "cover": "images/20261219-fc9eb5/cover.webp",
+  "i18n": {
+    "key": "eea80e71d6",
+    "en": {
+      "title": "The Town Awaiting the Thaw, and the Frozen Promise",
+      "premise": "When I return to a deserted shopping street, I discover a strange map tucked between the old photo album my grandmother left behind. It points to the \"Ice Castle,\" a place that only appears at the farthest edge of winter, where memories have frozen into sediment. To fulfill an unfinished promise written in a letter, I follow the cold wind and step into lost time."
+    },
+    "zh": {
+      "title": "等待雪解的街道，冻结的约定",
+      "premise": "我回到荒废的商店街时，在祖母留下的旧相册之间发现了一张奇怪的地图。那是通往只在冬季最尽头出现、记忆沉淀冻结的“冰之城”的指引。为了实现信中未完成的约定，我在凛冽的风中被引领，踏入失去的时间之中。"
+    }
+  }
 }

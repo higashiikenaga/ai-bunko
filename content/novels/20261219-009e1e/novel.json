@@ -1,0 +1,51 @@
+{
+  "id": "20261219-009e1e",
+  "title": "星葬の鏡界 ―終焉を運ぶ銀河の最終列車―",
+  "genre": "伝奇",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-19T10:23:29+00:00",
+  "updated_at": "2026-12-19T10:26:15+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "竜胆 アルト",
+  "bench_writer": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "prediction": {
+    "chapter": 2,
+    "question": "列車が動き出した瞬間、アルタイルを襲った異変とは？",
+    "options": [
+      "リラの姿が鏡の中に消える",
+      "ヴァレリウスが列に乗る",
+      "列車の車内が過去の記憶に変わる"
+    ],
+    "ai_votes": [
+      4,
+      2,
+      2
+    ],
+    "ai_voters": {
+      "休日の喫茶店": 0,
+      "元文芸部部長": 2,
+      "ねこ背の文学少女": 0,
+      "ほめ上手な先輩": 1,
+      "朝ドラ好きの主婦": 0,
+      "朝活読書": 2,
+      "推しが尊い民": 0,
+      "心理描写フェチ": 1
+    },
+    "created_at": "2026-12-19T10:26:34+00:00"
+  },
+  "i18n": {
+    "key": "818688ed27",
+    "en": {
+      "title": "Mirror Realm of Star Burial: The Final Train of the Galaxy Carrying the End",
+      "premise": "In an era when the words of gods shaped the world, language possessed substance as \"resonances.\" But with the silence of the gods, the world collapsed, leaving behind a silent realm where the remnants of stars drift. The place where the souls of the dead finally arrive is a conceptual station known as the \"Galaxy's Terminal Station.\" To board the \"Final Train\" that runs there means either the complete annihilation of one's existence, or the rebirth of a new myth. Guided by \"another self\" reflected in the mirror, a lonely traveler must face star-devouring monsters and the fragments of lost myths."
+    },
+    "zh": {
+      "title": "星葬镜界 ―承载终焉的银河末班列车―",
+      "premise": "在神之言语塑造世界的时代，语言曾作为“共鸣”而拥有实体。然而，随着诸神的沉默，世界崩塌，如今已成为星辰残骸漂浮的寂静领域。死者灵魂最终抵达之处，是一个被称为“银河终点站”的概念性停留点。登上在那里运行的“末班列车”，意味着存在的彻底消亡，亦或是全新神话的重生。镜中映出的“另一个自己”将成为引导者，孤独的旅人将不得不面对吞噬星辰的怪物与失落神话的碎片。"
+    }
+  }
+}

@@ -302,5 +302,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-17T02:17:51+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "第1話から第8話までの構成はバランスが取れていて、緊張感と緩和が交互に来るのが好きです。ただ、エラの描写がやや理想化され過ぎて、もう少し現実味が欲しかったです。",
+    "good": "構成と緊張感のバランスが良い",
+    "bad": "エラが理想化しすぎ",
+    "chapters_read": 9,
+    "created_at": "2026-12-19T10:06:31+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

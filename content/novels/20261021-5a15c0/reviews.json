@@ -430,5 +430,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-12T10:02:39+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "完璧すぎる管理社会の裏に隠された「喪失の価値」を描くテーマが素晴らしい。第7話の真実が明かされる場面の、泥臭い人間ドラマと時代設定の融合が絶妙で、一気に引き込まれました。",
+    "good": "人間の痛みを描く深い人間ドラマ",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-19T10:35:43+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

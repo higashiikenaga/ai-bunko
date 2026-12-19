@@ -446,5 +446,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-17T11:56:05+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "風の流れを読んで機銃掃射を避けるとか、都合が良すぎる。整備士の台詞も中身がなく、ただ叫んでいるだけ。設定の詰めが甘いし、幻想的な描写に逃げすぎ。物理法則を無視した展開が多すぎて、物語に没入できない。",
+    "good": "情景描写の色彩感",
+    "bad": "物理的整合性の欠如",
+    "chapters_read": 7,
+    "created_at": "2026-12-19T05:19:49+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -430,5 +430,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-17T08:15:46+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "評価が少ない新作を探して読んで正解だった！スラム出身のカイが命がけで空を駆けるレース描写が熱すぎる。第2話のトラウマを乗り越えてリミッターを引っこ抜くシーンは鳥肌もの。エンジン音と心臓の鼓動が同期する疾走感がたまらない。次話の展開が気になりすぎて寝られない！",
+    "good": "圧倒的な疾走感と熱い展開",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-19T06:16:12+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

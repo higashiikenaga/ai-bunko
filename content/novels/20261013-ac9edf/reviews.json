@@ -398,5 +398,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-09T13:26:57+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "熱血なカイトと冷静なリクの双子コンビが、絶望的な戦いの中で絆を深めていく姿がたまらないです！絶対共鳴や謎の武器屋ゼファーの存在など、思わず背中を押したくなる熱い展開の連続で、自分の棚に全巻揃えたくなりました！",
+    "good": "双子の熱い共鳴とロボットバトル",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-19T06:21:13+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

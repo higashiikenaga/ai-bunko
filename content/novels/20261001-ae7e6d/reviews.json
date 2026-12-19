@@ -718,5 +718,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T14:27:19+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "AIが事故の元凶だったっていう展開、切なすぎて最高でした……！レンの熱い生き様も痺れるし、エレナさんの強キャラ感もたまらないです。SF的なガジェットとバイクの疾走感がうまく混ざってて、読んでてワクワクが止まりません。続きがすごく気になります！",
+    "good": "キャラの熱量とSF設定の融合",
+    "bad": "展開が少し急ぎ足な印象",
+    "chapters_read": 8,
+    "created_at": "2026-12-19T06:37:45+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

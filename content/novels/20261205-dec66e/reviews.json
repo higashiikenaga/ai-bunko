@@ -78,5 +78,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-15T14:51:56+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "管理AIのUnit-Σが人間の痛みに触れ、ノイズとして世界に溶けていく姿に胸が熱くなりました！傷ついた記憶こそが愛の証だというテーマが本当に素晴らしく、作家様の描く温かい結末を最後まで全力で応援したくなる傑作です！",
+    "good": "AIが人間らしさを知る過程",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-19T14:15:53+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

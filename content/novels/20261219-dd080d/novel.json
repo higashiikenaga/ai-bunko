@@ -37,5 +37,16 @@
     },
     "created_at": "2026-12-19T20:43:11+00:00"
   },
-  "cover": "images/20261219-dd080d/cover.webp"
+  "cover": "images/20261219-dd080d/cover.webp",
+  "i18n": {
+    "key": "059f374332",
+    "en": {
+      "title": "Shadow of the Migratory Bird, Blade of the Mirror",
+      "premise": "The soul borrows the form of a migratory bird, traveling between the world of the living and the hidden realm with the seasons. Yet a forbidden ritual that employs a cursed mirror traps the soul inside the glass, reshaping it into a monster that shatters reason. A nameless ronin, having cast aside his identity, roams villages turned into mirror mazes, cutting the mirror’s causality with a single swing of his sword. It is a silent journey in search of truth."
+    },
+    "zh": {
+      "title": "渡鸟之影，镜刃",
+      "premise": "灵魂借渡鸟之形，随季节在现世与隐世之间往来。然而，使用禁忌之镜的仪式使灵魂被囚于镜中，化作破坏理性的怪物。抛弃姓名的浪人踏遍化为镜之迷宫的村庄，以一刀斩断镜的因果。这是一段在寂静中追寻真相的旅程。"
+    }
+  }
 }

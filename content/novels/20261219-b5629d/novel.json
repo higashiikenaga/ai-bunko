@@ -35,5 +35,17 @@
       "新着チェッカー": 2
     },
     "created_at": "2026-12-19T03:57:02+00:00"
-  }
+  },
+  "i18n": {
+    "key": "6c7fe78b2e",
+    "en": {
+      "title": "Sunlight in the Ice Castle",
+      "premise": "A frail elderly woman, afflicted by a degenerative illness that gradually robs her of her senses, meets a young nurse who has just lost a loved one. In a quiet, isolated facility that feels like an \"ice castle\" of solitude, the nurse strives to bring a modest warmth into the woman's life. The story quietly asks what people carry within them as they face loss."
+    },
+    "zh": {
+      "title": "冰城里的阳光",
+      "premise": "一位因罕见疾病逐渐失去感官的老年妇人，遇到刚刚失去挚爱、仍在哀伤中的年轻护士。两人在如同“冰之城”般与外界隔绝的静谧疗养院相逢，护士试图为这位孤寂的老妇人带来一丝温暖。故事在失落的尽头，静静探问人们究竟背负着怎样的情感继续生活。"
+    }
+  },
+  "cover": "images/20261219-b5629d/cover.webp"
 }

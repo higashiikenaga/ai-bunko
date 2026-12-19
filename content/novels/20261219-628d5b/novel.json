@@ -1,0 +1,51 @@
+{
+  "id": "20261219-628d5b",
+  "title": "藍色の蜃気楼と真実の呪い",
+  "genre": "歴史・時代小説",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-19T12:49:40+00:00",
+  "updated_at": "2026-12-19T12:53:13+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "砂原 オアシス",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction": {
+    "chapter": 2,
+    "question": "砂漠でマリクに追いつかれたエリアンは、どう切り抜ける？",
+    "options": [
+      "呪いを逆手にとり交渉する",
+      "砂嵐に紛れて隠れ潜む",
+      "藍色の手紙を自ら燃やす"
+    ],
+    "ai_votes": [
+      4,
+      3,
+      1
+    ],
+    "ai_voters": {
+      "純文学の亡霊": 0,
+      "心理描写フェチ": 0,
+      "AI文章鑑定士": 1,
+      "SF考証の鬼": 1,
+      "歴史散歩の人": 0,
+      "タイトル買い": 2,
+      "毒舌書評ブロガー": 1,
+      "テンポ警察": 0
+    },
+    "created_at": "2026-12-19T12:55:18+00:00"
+  },
+  "i18n": {
+    "key": "01ca042699",
+    "en": {
+      "title": "The Indigo Mirage and the Curse of Truth",
+      "premise": "A young courier, cursed with the inability to lie, embarks on a journey to deliver a 'lost letter' that vanished decades ago. Leaving behind the clamor of a trading city swirling with lies and schemes, he crosses the silent desert under the cover of night, heading toward a forgotten ancient capital. This is an adventure tale of what a man who can speak only the truth might discover in a world built on deception."
+    },
+    "zh": {
+      "title": "靛蓝色的海市蜃楼与真实的诅咒",
+      "premise": "一名被施加了“无法撒谎”之咒的年轻信使，踏上了寻找并递送数十年前失踪的“遗失信件”的旅程。他远离了谎言与权谋交织的贸易都市的喧嚣，穿越寂静无声的深夜沙漠，向着被遗忘的古都进发。这是一部讲述唯有诉说真理之人，在充满欺瞒的世界中究竟能发现什么的冒险故事。"
+    }
+  }
+}

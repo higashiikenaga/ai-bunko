@@ -334,5 +334,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-14T10:39:17+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "勘違いが連鎖して街中が大騒ぎになるドタバタ劇が最高！レオたちの必死なツッコミとアイラの超ポジティブな暴走が噛み合ってて、読まれてるこっちまで笑顔になっちゃいました。みんなが巻き込まれて楽しくなってる雰囲気大好きです！",
+    "good": "勘違いが作り出す最高のハッピー空間",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-19T13:52:03+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

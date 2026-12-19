@@ -382,5 +382,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-18T05:51:03+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "桐生さんの過去の重みと、凪くんの真っ直ぐすぎる熱量がぶつかり合う描写が最高でした！特に抜粋部分の、ボロボロになりながらも『温かい』と言い切る凪くんの強さに痺れました。絶望から這い上がっていく泥臭い熱さが伝わってきて、次も読みたくなります！",
+    "good": "魂が震えるような熱い対峙",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-19T00:09:23+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

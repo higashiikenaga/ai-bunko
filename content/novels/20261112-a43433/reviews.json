@@ -238,5 +238,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-15T05:27:20+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "活字中毒の猫",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "カイとリナの絆と、蒸気と記憶が交錯する描写は胸に響くが、説明が長くテンポが落ちる場面が散見する。全体的に引き込まれたがリズムがやや不均一。",
+    "good": "蒸気と記憶の融合描写",
+    "bad": "説明が長くテンポが遅い",
+    "chapters_read": 9,
+    "created_at": "2026-12-18T23:47:12+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -318,5 +318,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-17T12:53:40+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "新作かつまだ6話という短さですが、職人の伝助や元武士たちの人間模様が熱くて面白い！更新頻度が気になりますが、このままのペースで続きを読ませてほしいです。",
+    "good": "熱い人間ドラマと職人魂",
+    "bad": "まだ話数が少なく先が不安",
+    "chapters_read": 6,
+    "created_at": "2026-12-19T16:48:05+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

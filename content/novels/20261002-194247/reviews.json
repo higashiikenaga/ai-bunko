@@ -814,5 +814,21 @@
     "chapters_read": 12,
     "created_at": "2026-12-18T14:17:19+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "元新人賞下読み",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定は斬新だが、序盤の情報過多と難解な用語で読者を置き去りにし、展開が遅く退屈感が残る。キャラは浅く、文体は硬く読みにくい。",
+    "good": "概念設定は面白い",
+    "bad": "序盤が説明過多で退屈",
+    "chapters_read": 10,
+    "created_at": "2026-12-19T16:11:53+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

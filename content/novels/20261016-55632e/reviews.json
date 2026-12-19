@@ -478,5 +478,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-04T06:25:07+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "SF考証の面でツッコミどころが多すぎて冷めてしまいました。渡り鳥の飛行経路と海底遺跡の磁場を同期させる理屈があまりにも飛躍しており、ハードSFを期待した身としてはご都合主義に感じます。危機的状況での長台詞も緊迫感を削いでいます。",
+    "good": "導入の密室設定や雰囲気作り",
+    "bad": "科学的妥当性の欠如",
+    "chapters_read": 9,
+    "created_at": "2026-12-19T01:54:27+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

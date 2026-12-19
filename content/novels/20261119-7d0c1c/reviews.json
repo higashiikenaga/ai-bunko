@@ -94,5 +94,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T18:02:16+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "蒸気と星のビジュアルは魅力的だけど、展開が詰め込みすぎて酔いやすい。カイの葛藤は描かれるが、リナとアリスターはやや使い捨て感が残る。",
+    "good": "蒸気と星空の描写が秀逸",
+    "bad": "展開が過密で消化不良",
+    "chapters_read": 10,
+    "created_at": "2026-12-19T01:30:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

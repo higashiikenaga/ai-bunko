@@ -94,5 +94,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-14T08:44:30+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 1
+    },
+    "comment": "AIが感情に目覚める設定はやり尽くされている上に、台詞が機械的で説得力に欠ける。描写は冗長でテンポも悪く、読んでいて退屈だ。",
+    "good": "独自性が全くない",
+    "bad": "感情描写が陳腐",
+    "chapters_read": 3,
+    "created_at": "2026-12-19T15:28:35+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

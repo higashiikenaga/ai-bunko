@@ -1,0 +1,50 @@
+{
+  "id": "20261219-126a46",
+  "title": "聞き書き：空白の家",
+  "genre": "ホラー",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2026-12-19T22:52:21+00:00",
+  "updated_at": "2026-12-19T22:54:59+00:00",
+  "models": [
+    "gemma-4-31b-it"
+  ],
+  "author": "白石 夜話",
+  "prediction": {
+    "chapter": 2,
+    "question": "次に残された部屋の中身は？",
+    "options": [
+      "壁に刻まれた謎の文字列",
+      "名前のない猫が現れる",
+      "空白の遺言書が自動で書き換わる"
+    ],
+    "ai_votes": [
+      4,
+      3,
+      1
+    ],
+    "ai_voters": {
+      "応援団長": 1,
+      "冒険譚の旅人": 0,
+      "伏線管理官": 2,
+      "テンポ警察": 1,
+      "設定考証班": 0,
+      "台詞にうるさい人": 0,
+      "ミステリー初心者": 1,
+      "文体原理主義者": 0
+    },
+    "created_at": "2026-12-19T22:55:01+00:00"
+  },
+  "cover": "images/20261219-126a46/cover.webp",
+  "i18n": {
+    "key": "984baa92f4",
+    "en": {
+      "title": "Transcriptions: The Empty House",
+      "premise": "In a certain regional city, there is an apartment where residents vanish unnaturally, leaving behind nothing but their possessions. I begin to record fragmented testimonies from those who crossed paths with the building. Two recurring elements emerge from their stories: a nameless cat and a cryptic will. As the pieces of these accounts are woven together, the true nature of the 'void' lurking within this city begins to reveal itself."
+    },
+    "zh": {
+      "title": "访谈录：空白之屋",
+      "premise": "在某个地方城市，有一栋公寓的住户会不自然地失踪，仅留下随身物品。我开始记录那些与该公寓有关联之人的碎片化经历。在这些故事中，一只没有名字的猫和一份不可思议的遗嘱共同出现。当这些碎片化的故事被拼凑在一起时，潜伏在这座城市中的“缺失”之真相将逐渐浮现。"
+    }
+  }
+}

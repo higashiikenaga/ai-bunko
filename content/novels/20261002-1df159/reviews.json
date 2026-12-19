@@ -814,5 +814,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-14T12:30:52+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "伏線管理官",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "伏線が次々に回収される快感はあるが、幾つか残る謎が散漫に感じる。エレノアの成長は惹きつけられる。舞踏会での裏切りや黄金の鎖の象徴的描写も印象的だが、伏線回収のテンポがやや急ぎすぎて焦点がぼやける。",
+    "good": "伏線の回収が丁寧",
+    "bad": "回収ペースが速すぎ",
+    "chapters_read": 8,
+    "created_at": "2026-12-19T02:04:01+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

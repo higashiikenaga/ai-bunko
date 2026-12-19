@@ -46,5 +46,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-13T15:05:31+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "エリアスの推理は理屈だけで感情が抜けてるし、ヴェインの説明は長々とした講義みたい。展開は面白いが、台詞が説明過多で読みにくい。",
+    "good": "謎解きの構造が緻密",
+    "bad": "説明的台詞が多すぎ",
+    "chapters_read": 4,
+    "created_at": "2026-12-19T03:40:15+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

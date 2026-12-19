@@ -542,5 +542,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-09T00:00:59+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "物語のテンポが遅く、情報過多な説明で読む手が止まらない。結末は薄っぺらで、キャラの深みも不足。",
+    "good": "キャラクターの成長",
+    "bad": "説明不足",
+    "chapters_read": 7,
+    "created_at": "2026-12-19T14:48:51+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

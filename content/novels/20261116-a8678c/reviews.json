@@ -206,5 +206,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-14T20:25:53+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "中性子星が宇宙の調律装置っていう設定がめちゃくちゃロマンありますね！難しい物理の話は正直いまいちでしたが、光の輪や巨大な歯車の描写が凄くて、映像的に楽しめました。カイエンの覚悟にはグッときたし、SFらしいワクワク感が最高でした！",
+    "good": "壮大な世界観と視覚的な描写",
+    "bad": "理論的な部分が少し難しい",
+    "chapters_read": 9,
+    "created_at": "2026-12-19T14:57:20+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

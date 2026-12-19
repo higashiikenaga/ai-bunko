@@ -142,5 +142,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-11T18:43:53+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "設定は面白いが、登場人物に深みがなく、場面描写が陳腐。技術的に薄っぺらく、物語の進行が遅い。",
+    "good": "氷晶要塞の独自設定",
+    "bad": "キャラ深み不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-19T07:43:06+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -558,5 +558,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-15T13:27:48+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "深夜にテンション爆上がりで一気読みした！ゼノスが自業自得のシステムに取り込まれる因果応報の展開が最高すぎる。ルゥの浄化とガルドの「終点までだ」のセリフがカッコよすぎて鳥肌立った。熱い群像劇最高！",
+    "good": "圧倒的なカタルシスと熱い展開",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-19T17:35:06+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

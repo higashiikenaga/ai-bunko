@@ -798,5 +798,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-17T17:46:16+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "文章は綺麗で雰囲気はいい。ただ、中盤から高城の口調が急に説明口調になって、設定を喋らせてる感が強いのが残念。瀬戸さんの静かな話し方は自然で好みだったけど、概念的な議論になると途端に「小説の台詞」っぽくなって白ける。",
+    "good": "静謐な世界観と導入部",
+    "bad": "後半の過剰な説明台詞",
+    "chapters_read": 8,
+    "created_at": "2026-12-20T04:22:55+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

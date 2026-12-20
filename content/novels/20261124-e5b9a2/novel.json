@@ -317,5 +317,12 @@
     "8": "images/20261124-e5b9a2/ch-008.webp",
     "9": "images/20261124-e5b9a2/ch-009.webp"
   },
-  "completed_at": "2026-12-12T02:58:05+00:00"
+  "completed_at": "2026-12-12T02:58:05+00:00",
+  "audio": {
+    "1": "audio/20261124-e5b9a2/001.m4a"
+  },
+  "audio_ver": {
+    "1": 2
+  },
+  "audio_voice": "Leda"
 }

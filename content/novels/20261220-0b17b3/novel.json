@@ -5,36 +5,83 @@
   "status": "ongoing",
   "target_chapters": 9,
   "created_at": "2026-12-20T22:17:55+00:00",
-  "updated_at": "2026-12-20T22:19:46+00:00",
+  "updated_at": "2026-12-20T22:40:36+00:00",
   "models": [
     "gemma-4-31b-it",
     "gemma-4-26b-a4b-it"
   ],
   "author": "七海 シグマ",
   "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction_results": [
+    {
+      "chapter": 2,
+      "question": "デバイスに触れたエリアスを待つ、衝撃の結末は？",
+      "options": [
+        "デバイスからソラの記憶が溢れ出す",
+        "システムの防衛プログラムが起動する",
+        "エリアスの記憶が強制的に消去される"
+      ],
+      "ai_votes": [
+        3,
+        3,
+        2
+      ],
+      "ai_voters": {
+        "通学バスの読者": 0,
+        "寝る前の一話": 0,
+        "初見さん": 1,
+        "新着チェッカー": 1,
+        "ファンタジー古参勢": 0,
+        "SF考証の鬼": 2,
+        "ミステリー初心者": 1,
+        "闇鍋リーダー": 2
+      },
+      "created_at": "2026-12-20T22:19:49+00:00",
+      "answer": 1,
+      "reason": "アーコンによる排除の動きが、システムの防衛プログラムに相当するため。",
+      "human_votes": [
+        0,
+        0,
+        0
+      ],
+      "judged_at": "2026-12-20T22:41:59+00:00"
+    }
+  ],
   "prediction": {
-    "chapter": 2,
-    "question": "デバイスに触れたエリアスを待つ、衝撃の結末は？",
+    "chapter": 3,
+    "question": "真実を知ったエリアスが、次に踏み出す一歩は？",
     "options": [
-      "デバイスからソラの記憶が溢れ出す",
-      "システムの防衛プログラムが起動する",
-      "エリアスの記憶が強制的に消去される"
+      "ソラと共にアーコンへ反旗を翻す",
+      "デバイスの記憶を自身に完全転送する",
+      "全ての記憶を捨てて現実へ逃避する"
     ],
     "ai_votes": [
       3,
-      3,
-      2
+      4,
+      1
     ],
     "ai_voters": {
-      "通学バスの読者": 0,
-      "寝る前の一話": 0,
-      "初見さん": 1,
-      "新着チェッカー": 1,
-      "ファンタジー古参勢": 0,
-      "SF考証の鬼": 2,
+      "お茶請け読書": 0,
       "ミステリー初心者": 1,
-      "闇鍋リーダー": 2
+      "ラブコメ中毒": 0,
+      "新着チェッカー": 1,
+      "キャラ萌え研究家": 0,
+      "元文芸部部長": 2,
+      "文字数カウンター": 1,
+      "台詞にうるさい人": 1
     },
-    "created_at": "2026-12-20T22:19:49+00:00"
-  }
+    "created_at": "2026-12-20T22:42:02+00:00"
+  },
+  "i18n": {
+    "key": "dddbdee73c",
+    "en": {
+      "title": "Raindrops of Quantum Regression",
+      "premise": "In a virtual reality city powered by Hawking radiation leaking from the event horizon, personal 'memories' are the only currency of value traded on the market. The protagonist, a Memory Tuner, visits a shop that manifests only on days when interference waves from the event horizon fall as 'rain.' There, they acquire a forbidden memory regarding the world's base reality—a cruel truth revealing that their current world is in the process of collapsing alongside the evaporation of a black hole."
+    },
+    "zh": {
+      "title": "量子回歸之雨音",
+      "premise": "在一個以事件視界洩漏的霍金輻射為能源的虛擬現實城市中，個人的「記憶」成了市場上唯一具有價值的貨幣。記憶調律師——主角在干涉波化作「雨」降下的日子裡，於一家神祕的店鋪中獲得了關於世界基底現實的禁忌記憶。而那記憶中揭示的，是個殘酷的真相：這個世界正隨著黑洞的蒸發而走向崩潰。"
+    }
+  },
+  "cover": "images/20261220-0b17b3/cover.webp"
 }

@@ -142,5 +142,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-19T12:38:40+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "クラウド化社会で紙の手紙が鍵になる斬新な設定。雫と蓮見の緊張感はあるが、語り口はやや説明的でリズムが崩れた印象。",
+    "good": "時代考証と人間ドラマ",
+    "bad": "語り口が重い",
+    "chapters_read": 4,
+    "created_at": "2026-12-20T14:12:07+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

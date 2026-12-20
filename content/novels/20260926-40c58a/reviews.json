@@ -622,5 +622,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-16T11:38:18+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "澪と朔の星図が織り成す静かな物語に心惹かれた。雨の匂いとサンダルウッドの香りが優しく包み、感情が穏やかに揺れた。そして、星空と列車の音が心に残る余韻を作る。",
+    "good": "星図の映像が美しい",
+    "bad": "結末が急ぎすぎ",
+    "chapters_read": 7,
+    "created_at": "2026-12-20T05:37:49+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -62,5 +62,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-18T09:19:02+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "最終列車の覚醒シーンは映像的に魅力的だが、列車やネットワークの仕組みが全く説明されず、設定の矛盾が目立つ。キャラの動機も浅く、感情の描写が不自然で置き去り感が強い。",
+    "good": "映像的な描写が秀逸",
+    "bad": "設定が曖昧で矛盾多い",
+    "chapters_read": 8,
+    "created_at": "2026-12-20T18:49:44+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

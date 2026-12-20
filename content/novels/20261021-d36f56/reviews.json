@@ -446,5 +446,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-15T01:13:51+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "鏡の中の自分と対峙する場面は雰囲気が濃い。時間が逆回転する描写も独特だが、論理的展開がやや重く感じる。",
+    "good": "雰囲気と情景描写が秀逸",
+    "bad": "論理的過ぎる場面がやや重い",
+    "chapters_read": 6,
+    "created_at": "2026-12-20T20:47:39+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -430,5 +430,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T07:39:48+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "文章は綺麗で世界観に引き込まれるけど、私が求めてるのはこういう重厚なドラマじゃなくて、海斗くんと栞ちゃんのもどかしい距離感なんだよ……！幼馴染設定があるのに恋愛描写がほぼないのが辛い。もっと甘酸っぱいシーンを期待してました！",
+    "good": "幻想的な情景描写",
+    "bad": "ラブコメ要素ゼロ",
+    "chapters_read": 8,
+    "created_at": "2026-12-20T03:07:15+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

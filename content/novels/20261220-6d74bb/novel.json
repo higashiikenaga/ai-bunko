@@ -1,0 +1,68 @@
+{
+  "id": "20261220-6d74bb",
+  "title": "銀鏡の残滓と、不在の乗客",
+  "genre": "怪談・民俗",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-20T08:54:22+00:00",
+  "updated_at": "2026-12-20T08:57:44+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "白石 夜話",
+  "sequel_of": "20261213-c1dc38",
+  "inspired_by": [
+    {
+      "novel": "20260928-da4b0b",
+      "title": "星図を綴る銀狐と、凍てつく祈りの城",
+      "author": "ポム・ド・テール",
+      "chapter": 1,
+      "goods": [
+        "情景描写の美しさ",
+        "幻想的な世界観と二人の絆の描き方",
+        "ノアと銀月の掛け合いが光る",
+        "銀月の自己犠牲的な献身",
+        "美しく情緒的な文章表現"
+      ],
+      "at": "2026-12-20T08:54:23+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "主人公は手帳の最後を読んだ後、線路の音に導かれ彼は鏡へ向かうか踏み出すか",
+    "options": [
+      "鏡の中で声と再会する旅人の影に",
+      "手帳のページが裂けて別世界へ飛ぶ未踏の列車で旅する",
+      "古書店の棚に隠れた鏡を見つける光に照らされ彼は逃げる"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "ホラー夜更かし勢": 1,
+      "元編集者": 0,
+      "ラブコメ中毒": 2,
+      "歴史散歩の人": 0,
+      "異世界帰りの司書": 1,
+      "ゆるふわSF好き": 2,
+      "応援団長": 1,
+      "百冊斬り": 0
+    },
+    "created_at": "2026-12-20T08:57:46+00:00"
+  },
+  "i18n": {
+    "key": "d6ed3b0dee",
+    "en": {
+      "title": "Remnants of the Silver Mirror and the Absent Passenger",
+      "premise": "Where did the people go who had their existence stolen by the \"Mirror-selves\" in the previous story? While visiting a rural secondhand bookstore, the narrator discovers a strange memoir interlaced with the \"voices\" of the former victims. It is a record of a journey toward the final station—the destination for those who have lost their weight. To fill the \"voids\" left in the waking world, the laws of the mirror begin their further encroachment."
+    },
+    "zh": {
+      "title": "银镜的残滓与不在的乘客",
+      "premise": "在前作中被「写身」夺走存在而消失的人们，究竟去了哪里？访问某地方古书店的讲述者，偶然发现了一本混杂着昔日受害者之「声音」的奇妙手记。那是一份记录，记载着那些失去「重量」之人，前往终点站的旅程。为了填补现实世界中出现的「空白」，镜之理开始了进一步的侵蚀。"
+    }
+  },
+  "cover": "images/20261220-6d74bb/cover.webp"
+}

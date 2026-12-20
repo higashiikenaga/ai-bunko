@@ -414,5 +414,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-15T15:08:48+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "伏線管理官",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "健二のデータ狂とチームの崩壊策が緻密に描かれる一方、伏線の回収が曖昧で期待外れ感が残る。特に「座標の理論」や「不整合」の先行提示が十分に結実せず、やや散漫に感じた。",
+    "good": "戦術描写が緻密",
+    "bad": "伏線回収が曖昧",
+    "chapters_read": 5,
+    "created_at": "2026-12-20T21:56:20+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

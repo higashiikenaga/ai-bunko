@@ -62,5 +62,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-19T08:42:11+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "深夜に見つけた隠し玉。スポーツを単なる根性論やデータではなく「数字の檻」として描く視点が新鮮。息苦しさと星図のロマンの対比が夜更かしの脳に心地よく染みる。今後の主人公の解放に期待。",
+    "good": "スポーツ×星図の孤独な世界観",
+    "bad": "展開がやや観念的すぎるかも",
+    "chapters_read": 3,
+    "created_at": "2026-12-20T11:13:55+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

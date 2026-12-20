@@ -110,5 +110,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-19T01:30:11+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "カイとリナの絆や銀色の道の描写が圧巻で、蒸気と星の融合が新鮮。案内人の謎も魅力的だが、途中説明が多くややテンポが緩む。次回の展開が楽しみです。",
+    "good": "壮大な世界観と蒸気と星の融合",
+    "bad": "やや説明過多で進行が遅い",
+    "chapters_read": 8,
+    "created_at": "2026-12-20T11:04:26+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

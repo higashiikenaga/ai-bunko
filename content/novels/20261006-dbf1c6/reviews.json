@@ -574,5 +574,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-07T02:42:12+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "設定は綺麗だけど、文章がとにかく「AIが生成した綺麗事」の詰め合わせ。情緒に訴えようとして『深い、深い納得』とか『命の営みに近い』とか、手垢のついた言い回しが多すぎて鼻につく。叙情的なシーンほど、言葉が空虚に響くのが致命的。もっと血の通った表現を求めてしまう。",
+    "good": "世界観の設定",
+    "bad": "決まり文句の多用",
+    "chapters_read": 9,
+    "created_at": "2026-12-20T11:26:14+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -230,10 +230,12 @@
     "7": "images/20261118-ba0baf/ch-007.webp"
   },
   "audio": {
-    "1": "audio/20261118-ba0baf/001.m4a"
+    "1": "audio/20261118-ba0baf/001.m4a",
+    "2": "audio/20261118-ba0baf/002.m4a"
   },
   "audio_ver": {
-    "1": 2
+    "1": 2,
+    "2": 2
   },
   "audio_voice": "Aoede"
 }

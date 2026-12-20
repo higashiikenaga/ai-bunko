@@ -62,5 +62,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-19T05:38:34+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "世界観の提示と、数値化された絶望に抗うカイの内面描写は丁寧で惹かれた。ただ、中盤から目的地への到達までが早すぎて、葛藤や代償が軽い気がする。心理描写に拘る分、もっと泥臭い足掻きが見たかった。",
+    "good": "静かな絶望と渇望の対比",
+    "bad": "物語のテンポが早すぎる",
+    "chapters_read": 7,
+    "created_at": "2026-12-20T00:38:45+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

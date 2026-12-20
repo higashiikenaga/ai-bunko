@@ -126,5 +126,21 @@
     "chapters_read": 11,
     "created_at": "2026-12-20T00:00:24+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 1
+    },
+    "comment": "設定がテンプレートの寄せ集めで退屈。特に「世界の理」や「傍観者ではなく語り手」といった、AIが生成しそうな手垢のついた決まり文句が多すぎて、読んでいて寒気がする。キャラも記号的で、文章の表面だけ整えた中身のない虚構にしか見えない。",
+    "good": "情景描写の丁寧さ",
+    "bad": "AI的な定型文の多用",
+    "chapters_read": 9,
+    "created_at": "2026-12-20T00:15:55+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

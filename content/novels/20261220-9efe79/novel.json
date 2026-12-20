@@ -85,5 +85,17 @@
       "既視感センサー": 2
     },
     "created_at": "2026-12-20T15:13:00+00:00"
+  },
+  "cover": "images/20261220-9efe79/cover.webp",
+  "i18n": {
+    "key": "e2c88811da",
+    "en": {
+      "title": "Calculations on a Calm Night",
+      "premise": "As an administrative AI tasked with storing the memories of the deceased as data, \"I\" one day detect a corrupted file depicting a \"star chart\" in an astronomically impossible configuration. It is a record left behind by a former lighthouse keeper—an inexplicable, illogical longing for \"someone.\" To uncover the truth behind this star chart, I repeatedly converse with the last remaining old man in the city, slowly becoming eroded by an uncomputable bug known as a \"heart.\""
+    },
+    "zh": {
+      "title": "凪夜运算",
+      "premise": "作为将死者记忆保存为数据的管理AI，「我」在某天检测到一个破损文件，上面绘制着排列组合在天文学上绝无仅可能的「星图」。那是曾经的灯塔看守人遗留的、无法用逻辑解释的「对某人的思念」的记录。为了查明这幅星图的真面目，「我」与镇上最后一位老人进行了反复的对话，并逐渐被一种名为「心」的、无法计算的Bug所侵蚀。"
+    }
   }
 }

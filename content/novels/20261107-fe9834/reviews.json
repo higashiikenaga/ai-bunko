@@ -190,5 +190,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-19T11:51:50+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "第7話の雪原での対峙シーンがとても映像的で、ラジオの声と二人の葛藤が一気に伝わってきました。テンポも速く、短時間で感情の揺れを味わえるのが良いです。",
+    "good": "雪原の対峙が映像的",
+    "bad": "展開がやや唐突",
+    "chapters_read": 7,
+    "created_at": "2026-12-20T15:33:34+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

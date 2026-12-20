@@ -318,5 +318,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-19T01:42:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "おにぎりと味噌汁を一緒に作る朝のシーンが最高でした！無言のなかに温かさがあって、父親の表情が柔らかくなった描写に胸が熱くなります。これから過去の呪縛をどう乗り越えていくのか、めちゃくちゃ応援したくなります！",
+    "good": "父娘で作るおにぎりの温かさ",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-20T16:04:29+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

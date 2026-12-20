@@ -702,5 +702,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-02T21:55:41+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 4,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "夜中に読むと、凍える村と揺れる金属片が緊張感を高め、志乃の謎に引き込まれました。展開のスピードも気持ちよく、止めどなく続く恐怖がたまらないです。特に、守屋徳造の重々しい語り口と、雪に潜む影の描写が背筋を凍らせます。",
+    "good": "緊迫感と雪景色が◎",
+    "bad": "序盤の説明がやや冗長",
+    "chapters_read": 7,
+    "created_at": "2026-12-20T01:24:29+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

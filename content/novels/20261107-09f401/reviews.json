@@ -238,5 +238,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-09T04:13:24+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 3,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "星の光で癒すカフェは癒し系だけど、剣と魔法の王道を求める僕には物足りない。人物関係は温かく、雰囲気は好き。",
+    "good": "温かい雰囲気と星の比喩",
+    "bad": "剣と魔法要素が足りない",
+    "chapters_read": 9,
+    "created_at": "2026-12-20T01:25:33+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-20T10:23:57+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "海底遺跡と香りの演出は美しいが、展開が遅く感情の動きが薄い。謎は魅力的だが、キャラの掘り下げが足りず、読後感がもどかしい。次回の展開が待ち遠しいが、今は情報不足でやや置き去り感が残る。",
+    "good": "香りと描写が美しい",
+    "bad": "展開が遅く感情薄い",
+    "chapters_read": 2,
+    "created_at": "2026-12-20T12:24:06+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

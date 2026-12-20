@@ -206,5 +206,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-19T15:40:57+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "音響都市の細部が生きているが、カイとルナの心理が浅く感じられ、物語の展開に重みが不足。音楽メタファーは魅力的だが、キャラの行動が予測可能で、読後感にやや残念。",
+    "good": "音響都市の描写",
+    "bad": "キャラの深み不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-20T12:28:09+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

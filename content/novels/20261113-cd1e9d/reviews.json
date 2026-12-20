@@ -222,5 +222,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-18T14:55:24+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "歴史ミステリーの定番要素を写真や暗室でうまく演出しつつ、境界を越える超自然的展開で外し方も斬新。描写は美しいが、謎が散漫になるところがややある。",
+    "good": "写真と暗室の描写が魅力的",
+    "bad": "謎が散漫でやや混乱",
+    "chapters_read": 8,
+    "created_at": "2026-12-20T10:10:27+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

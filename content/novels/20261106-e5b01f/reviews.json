@@ -190,5 +190,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-17T08:36:53+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "スチームパンクの世界観が濃厚で、第3話の巨大な心臓との遭遇シーンは特にワクワクしました。展開がスピーディで短く区切りよく読めて、すんなり眠れそうな心地よさがあります。",
+    "good": "圧倒的なスケールの真鍮の心臓",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-20T01:00:19+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

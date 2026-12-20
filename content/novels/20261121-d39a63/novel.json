@@ -309,5 +309,12 @@
     }
   ],
   "completed_at": "2026-11-25T10:31:09+00:00",
-  "sequel_id": "20261127-81bed9"
+  "sequel_id": "20261127-81bed9",
+  "audio": {
+    "1": "audio/20261121-d39a63/001.m4a"
+  },
+  "audio_ver": {
+    "1": 2
+  },
+  "audio_voice": "Orus"
 }

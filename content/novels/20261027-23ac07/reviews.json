@@ -270,5 +270,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-06T14:05:08+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "奏太の4分10秒の壁に悩むシーンや、結衣の優しい声掛け、如月の軽快な走りが印象的。数字に囚われる姿と感覚を取り戻す葛藤がリアルで胸に響くが、後半はややテンポが緩む。",
+    "good": "感情と数字の葛藤描写",
+    "bad": "展開がやや単調",
+    "chapters_read": 9,
+    "created_at": "2026-12-20T02:00:50+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

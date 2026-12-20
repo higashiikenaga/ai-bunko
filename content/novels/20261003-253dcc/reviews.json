@@ -686,5 +686,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-17T13:39:47+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "通勤中の短時間でも一気に引き込まれる圧倒的な世界観！有機物と無機物が混ざり合う不気味で美しい描写がたまりません。主人公が鉄と同化していくスリリングな展開から目が離せず、続きが気になって仕方ない傑作です！",
+    "good": "圧倒的で美しい独特の世界観",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-20T02:26:51+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

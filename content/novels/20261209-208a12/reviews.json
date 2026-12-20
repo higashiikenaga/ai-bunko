@@ -62,5 +62,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-19T20:57:18+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "世界の秩序と音をテーマにしつつ、章ごとの構成がやや散漫。エリアンとライラの対話は魅力的だが、展開が重い。",
+    "good": "音と鏡の独創的設定",
+    "bad": "章間のペースが不均衡",
+    "chapters_read": 5,
+    "created_at": "2026-12-20T13:22:46+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

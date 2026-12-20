@@ -1,0 +1,51 @@
+{
+  "id": "20261220-7c53e2",
+  "title": "骸鳥の渡り、虚砂の揺籃",
+  "genre": "伝奇",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2026-12-20T09:34:32+00:00",
+  "updated_at": "2026-12-20T09:36:17+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "丑満 ミコト",
+  "prediction": {
+    "chapter": 2,
+    "question": "拓海が井戸奥で目にしたものは？",
+    "options": [
+      "砂に覆われた古代の祭壇",
+      "鏡のように光る異界の鳥",
+      "血痕が残る無人の小屋"
+    ],
+    "ai_votes": [
+      4,
+      3,
+      1
+    ],
+    "ai_voters": {
+      "深夜の読書灯": 0,
+      "ミステリー初心者": 2,
+      "ハッピーエンド信者": 0,
+      "休日の喫茶店": 1,
+      "全話精読の批評家": 0,
+      "通勤電車の常連": 1,
+      "元編集者": 1,
+      "活字中毒の猫": 0
+    },
+    "created_at": "2026-12-20T09:36:19+00:00"
+  },
+  "i18n": {
+    "key": "5e1aad7ffc",
+    "en": {
+      "title": "Migration of the Skeleton Bird, Cradle of the Void Sand",
+      "premise": "Every few decades, a season arrives when migrating birds die in massive numbers. The village elders pray in terror, whispering that this is a sign of the \"Sand God\" devouring the sky. Takumi, a young man who has returned to his hometown from the city, finds himself drawn into the village's forbidden \"withered well.\" Spreading out before him is the maddened landscape of another world, appearing for just a fleeting moment like an oasis in the desert."
+    },
+    "zh": {
+      "title": "骸鸟之渡，虚沙摇篮",
+      "premise": "每隔数十年，就会迎来一个候鸟成片死绝的季节。村里的老人们一边献上祈祷，一边惶恐不安，认为这是“沙之神”吞噬苍穹的预兆。从都市返乡的青年拓海，却不由自主地踏入了村里的禁地——那口“枯井”。井底展开的，是一如沙漠绿洲般仅会现身一瞬的、疯狂的异界风景。"
+    }
+  },
+  "cover": "images/20261220-7c53e2/cover.webp"
+}

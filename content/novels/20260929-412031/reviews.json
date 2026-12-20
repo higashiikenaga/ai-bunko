@@ -814,5 +814,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-20T00:17:39+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "毒舌書評ブロガー",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "星座の謎解きにこだわりすぎてテンポが止まる。栞と海のやり取りは面白いが、感情描写が薄くて読者が入り込めない。",
+    "good": "栞と海の掛け合いが軽快",
+    "bad": "謎解きに時間がかかり過ぎ",
+    "chapters_read": 8,
+    "created_at": "2026-12-20T16:19:26+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

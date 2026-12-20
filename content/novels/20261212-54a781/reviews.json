@@ -62,5 +62,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-19T12:14:20+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "音を視覚化するシーンは圧倒的に凄く、結衣の冷たい囁きも印象的です。ただ、緊張感が止まらず、寝る前に読むと頭が冴えてしまい、眠れそうにありません。",
+    "good": "独特な音描写",
+    "bad": "眠れない",
+    "chapters_read": 4,
+    "created_at": "2026-12-20T16:25:01+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

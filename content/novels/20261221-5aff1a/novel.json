@@ -35,5 +35,17 @@
       "純文学の亡霊": 2
     },
     "created_at": "2026-12-21T02:19:26+00:00"
+  },
+  "cover": "images/20261221-5aff1a/cover.webp",
+  "i18n": {
+    "key": "1fd926b80a",
+    "en": {
+      "title": "Steel Wings Piercing the Firmament: The Sea of Dust and the Market of Memories",
+      "premise": "The tale of Leo, a young mechanic who carves a path through the scorching desert winds. At the 'Market of Memories,' he acquires the 'Memories of the Wind'—a record of an unknown flight route left behind by his late father. Setting his sights on the legendary floating continent, Leo takes to the skies in the 'Sky Raptor,' a small airship of his own making, alongside his partner and navigator, Ciel. Evading the fury of sandstorms and an Imperial Army determined to dominate the skies, they accelerate toward a truth guided by the song of the wind."
+    },
+    "zh": {
+      "title": "天穹を蹴る鋼の翼 ―砂塵の海と記憶の市場―",
+      "premise": "这是一个关于年轻机械师Leo，在沙漠热风中破空而行的故事。他在“记忆市场”中，得到了亡父留下的记载着未知飞行航线的《风之记忆》。为了前往传说中的浮游大陆，Leo与搭档航海士Ciel一同，驾驶着自制的小型飞空艇“天空猛禽号”冲向云霄。在摆脱沙尘暴的猛威与企图支配天空的帝国军追击后，他们将追随风之歌的指引，向着真相加速前行。"
+    }
   }
 }

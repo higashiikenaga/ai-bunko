@@ -686,5 +686,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-13T11:41:41+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "リナとカイの絆が光と音で紡がれる場面、涙が止まらなかった。特にセレスの哀しげな歌が胸に響く。展開もスピーディで胸が熱くなる。",
+    "good": "覚醒シーンが感動的",
+    "bad": "文章がやや説明的",
+    "chapters_read": 6,
+    "created_at": "2026-12-21T09:06:56+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

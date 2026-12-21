@@ -62,5 +62,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-21T00:44:01+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "1話から3話までサクサク読めて展開もスリリング！睡眠前にはちょっとハラハラしすぎたけど、ロジの正体が判明する引きが強くて気になって眠れなくなる一冊です。",
+    "good": "テンポ良く展開する緊迫感",
+    "bad": "スリリングすぎて眠れない",
+    "chapters_read": 3,
+    "created_at": "2026-12-21T15:07:44+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

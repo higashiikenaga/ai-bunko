@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-13T05:14:11+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "毎回新たな謎と鳥の描写が光り、登場人物の葛藤も深く描かれていて、更新が待ち遠しいです！特に第7話の『鳥の影と記憶の清算』で、過去と現在が交錯し、胸が締め付けられるような緊張感が最高です。",
+    "good": "謎解きと鳥描写が秀逸",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-21T16:51:26+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

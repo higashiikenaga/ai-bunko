@@ -318,5 +318,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-20T08:58:47+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "「空白の肯定」というテーマ自体は悪くないが、そこに至るまでの心理描写やドラマが定型的なエモーショナルさに頼りすぎていて、純文学としての深みや必然性が圧倒的に不足している。綺麗事に回収されがちな展開が物足りない。",
+    "good": "「空白」という主題の着眼点",
+    "bad": "ご都合主義的な感動の押し付け",
+    "chapters_read": 8,
+    "created_at": "2026-12-21T17:17:12+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -78,5 +78,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-17T18:36:05+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "子どもが書いたような温かさで、雫の不安と真道の探求が心に染みたよ。全体がほっこりしていて好きです。そして、銀の破片が語る過去の罪が淡く切なくて、読んでいて胸が熱くなる。",
+    "good": "温かい雫の不安と真道の探求",
+    "bad": "もう少し事件の緊張感が欲しい",
+    "chapters_read": 4,
+    "created_at": "2026-12-21T16:52:32+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -318,5 +318,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-10T09:54:23+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "熱の波を追いながら、カイルとリナの熱烈な絆に感動。冷たさと熱が混ざる世界で、心に火を灯す展開が魅力的。情熱のエネルギーが未来へとつながる感覚が素敵だ。",
+    "good": "キャラ共鳴",
+    "bad": "描写が重い",
+    "chapters_read": 8,
+    "created_at": "2026-12-21T18:12:38+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

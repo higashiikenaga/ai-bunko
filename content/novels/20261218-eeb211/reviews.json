@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-20T22:12:48+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "時計塔の描写や懐中時計のミステリアスさはすごく引き込まれた。特に佐伯の冷静な対応や、時計の止まった時刻と月食のリンクが面白く、謎が進むたびに胸が高まる。でも全体がやや重く、読後感がすっきりしないのが残念。",
+    "good": "雰囲気が濃い",
+    "bad": "テンポが遅い",
+    "chapters_read": 1,
+    "created_at": "2026-12-21T18:03:56+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

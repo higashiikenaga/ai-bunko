@@ -862,5 +862,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-13T01:49:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "週末の長編派",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "長編で山と谷があり、心理的な追跡が面白い。雨の古本屋と日記の謎が緊張を保ち続ける。",
+    "good": "緊張感と構成の秀逸さ",
+    "bad": "一部説明がやや冗長",
+    "chapters_read": 7,
+    "created_at": "2026-12-21T18:09:11+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

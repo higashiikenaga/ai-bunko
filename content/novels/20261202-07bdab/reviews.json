@@ -158,5 +158,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-20T11:16:29+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "音と色が交錯する描写が頭に浮かびやすく、特に第7話の繭と鍵のシーンは圧倒的な臨場感で胸が高鳴った。一方で設定説明がやや冗長に感じる場面もあるが、全体として迫力ある山場が多く楽しめた。",
+    "good": "映像的描写とクライマックスが秀逸",
+    "bad": "設定がやや説明過多",
+    "chapters_read": 8,
+    "created_at": "2026-12-21T01:36:20+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -206,5 +206,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-07T06:39:28+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "典型的ななろう系時代小説風のテンプレ展開で、会話も軽すぎて歴史物の重みや江戸の情緒が全く感じられません。敵の襲撃や幻想的な庭園といった要素もご都合主義的で、先が読めてしまい途中で読むのが苦痛になりました。もっと深みのある描写が欲しいです。",
+    "good": "特になし",
+    "bad": "軽すぎる会話とご都合主義な展開",
+    "chapters_read": 5,
+    "created_at": "2026-12-21T15:37:10+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

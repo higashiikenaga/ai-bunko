@@ -206,5 +206,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-19T22:17:04+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "地下書庫での静寂と父の不器用さが、母の味と共に温もりを育む。雰囲気は豊かだが、時折ペースがゆっくりしすぎて感じにくい。親子の対話が静かに揺れ、料理の香りが過去を呼び覚ます。",
+    "good": "温かい家族の再会と雰囲気",
+    "bad": "少しペースが遅い",
+    "chapters_read": 7,
+    "created_at": "2026-12-21T15:28:16+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -158,5 +158,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-21T18:17:31+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "銀粒子で語る記憶と熱の対比が静かに揺れ、人物心理に重みがある。物語はゆったり進むが、場面転換が少し急。読後に余韻が残るが、結末をもう少し深く掘り下げて欲しい。",
+    "good": "心理描写と静かな衝突の深み",
+    "bad": "場面転換が急すぎる",
+    "chapters_read": 6,
+    "created_at": "2026-12-21T21:20:03+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -574,5 +574,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-19T11:20:53+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "定番の脅かし描写を排し、冷徹な学術報告書の体裁で世界の凍結を描くアプローチが素晴らしい。エレーナやソーンの記録を通じて読者の認識まで侵食していく構成は、ホラー玄人もうならせる異様な恐怖と知的な興奮に満ちている。",
+    "good": "学術調の文体による高度な恐怖演出",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-21T12:09:38+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -53,5 +53,16 @@
     },
     "created_at": "2026-12-21T11:03:12+00:00"
   },
-  "cover": "images/20261221-c9db63/cover.webp"
+  "cover": "images/20261221-c9db63/cover.webp",
+  "i18n": {
+    "key": "9ce7af3287",
+    "en": {
+      "title": "The Stardust Gears and the Dawn Played by a Nameless Cat",
+      "premise": "Several months have passed since the stopped pocket watch began to tick once more. Aoi and Minato, finally freed from the shackles of their past, were striving to reclaim a peaceful everyday life. Yet, as time begins to flow, it occasionally brings with it unexpected little wanderers. In a corner of a city echoing with the sounds of steam, the two encounter a 'nameless cat' and the mysterious melody of a steam engine. This is a new tale destined to paint their once-stagnant future in even more vivid colors."
+    },
+    "zh": {
+      "title": "星尘齿轮与无名之猫奏响的黎明",
+      "premise": "怀表重新开始走动已有数月之久。葵与凑从过去的束缚中解脱出来，正努力找回平静的日常生活。然而，一旦时间开始流动，有时也会带来意想不到的小小迷途者。在蒸汽声回荡的城市角落，两人遇见了一只“无名之猫”以及奇妙的蒸汽机旋律。这是一个为了让两人停滞不前的未来变得更加绚烂多彩的新故事。"
+    }
+  }
 }

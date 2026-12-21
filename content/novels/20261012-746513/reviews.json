@@ -494,5 +494,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-18T02:02:30+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "もう、切なすぎてボロボロ泣きました…！ゼロフォーちゃんの正体が明かされたところ、本当に胸が締め付けられて辛かったです。絶望的な世界の中で二人で手を取り合って進む姿に涙が止まりませんでした。最高にエモいお話です！",
+    "good": "ゼロフォーの切ない設定",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-21T04:44:13+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

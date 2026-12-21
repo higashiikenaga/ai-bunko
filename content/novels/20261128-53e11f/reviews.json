@@ -126,5 +126,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-16T02:51:29+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "うちの可愛い孫が一生懸命書いたような、胸がキュンとする素晴らしいお話ですねえ。図書館のノートで心を通わせる二人が、月食の丘で見つめ合う場面なんて、おばあちゃん涙が出ちゃいましたよ。これからの展開も楽しみで仕方ありません。",
+    "good": "ノートを通じたピュアな心の交流",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-21T12:41:41+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

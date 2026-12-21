@@ -190,5 +190,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-13T08:07:31+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "全話精読の批評家",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 1,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "構成は散漫で、章ごとのテーマがぶつかり合う。人物は薄く、感情移入できず。文章は冗長で意味不明。",
+    "good": "独自設定",
+    "bad": "構造不安定、感情欠落",
+    "chapters_read": 8,
+    "created_at": "2026-12-21T12:32:35+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

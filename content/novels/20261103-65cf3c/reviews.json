@@ -270,5 +270,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-18T07:15:14+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エリオの「風を守りたい」思いとリーナのツッコミが心地よく、忘却の書庫シーンの描写が特に魅力的でした。ゼノの正体や影の獣との緊迫した戦闘も、胸を高鳴らせます。",
+    "good": "リーナの機体操作がかっこいい",
+    "bad": "展開がやや急ぎすぎ",
+    "chapters_read": 9,
+    "created_at": "2026-12-20T23:38:57+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-19T17:57:34+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "定番の「手紙の謎解き系」ですが、元客車の喫茶店という舞台設定や、過去の列車を巡る切ない人間ドラマの王道感が心地よいです。事件ではなく人の想いをほどく優しさが丁寧な筆致で描かれていて、安心して浸れました。",
+    "good": "客車の喫茶店と手紙の謎解きという雰囲気作り",
+    "bad": "王道の展開すぎて驚きは少なめ",
+    "chapters_read": 2,
+    "created_at": "2026-12-21T04:07:06+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

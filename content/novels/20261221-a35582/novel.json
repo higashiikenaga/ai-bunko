@@ -1,0 +1,50 @@
+{
+  "id": "20261221-a35582",
+  "title": "碧空の疾風艇（ゼファー）と、忘却の雲海地図",
+  "genre": "異世界ファンタジー",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-21T22:04:42+00:00",
+  "updated_at": "2026-12-21T22:06:22+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "天野 ソラ",
+  "prediction": {
+    "chapter": 2,
+    "question": "次回ゼファー号、何が起こる？",
+    "options": [
+      "ヴァレリウスに追われるまま",
+      "古代遺跡で故郷を発見",
+      "空中で謎の雲の巨人に出会う"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "ゆるふわSF好き": 2,
+      "深夜テンションの読者": 0,
+      "全話精読の批評家": 1,
+      "毒舌書評ブロガー": 1,
+      "几帳面な会計士": 1,
+      "ホラー玄人": 0,
+      "タイトル買い": 0,
+      "AI文章鑑定士": 2
+    },
+    "created_at": "2026-12-21T22:06:27+00:00"
+  },
+  "i18n": {
+    "key": "ac6d9934b9",
+    "en": {
+      "title": "Zephyr of the Azure Sky and the Map of the Forgotten Cloud Sea",
+      "premise": "A young mechanic inherits a dilapidated old airship and a mysterious will left by his late grandfather. The will reveals a shocking truth: his hometown, which vanished overnight, is located at the highest reaches of the world. Alongside a crew of eccentric companions, the boy sets out on an aerial journey to break through the forbidden storm zones and reclaim both his memories and his home."
+    },
+    "zh": {
+      "title": "碧空之疾风艇（Zephyr）与被遗忘的云海地图",
+      "premise": "一名年轻的整备师少年，继承了亡祖父留下的“神秘遗言”以及一艘破旧的旧式飞空艇。遗言中记载着一个令人震惊的事实：曾经在一夜之间消失的故乡村庄，竟然位于世界的最高层。少年与个性十足的伙伴们一起，突破被视为禁忌的暴风域，踏上了为了找回失去的记忆与故乡的天空之旅。"
+    }
+  }
+}

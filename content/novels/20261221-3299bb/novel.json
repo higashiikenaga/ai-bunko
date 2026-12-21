@@ -1,0 +1,67 @@
+{
+  "id": "20261221-3299bb",
+  "title": "お星さま蒸気喫茶の、甘いお悩み解決日誌",
+  "genre": "日常ほのぼの",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-21T08:11:50+00:00",
+  "updated_at": "2026-12-21T08:16:23+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "春宮こより",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "inspired_by": [
+    {
+      "novel": "20261115-b30400",
+      "title": "窓辺の繕い屋と、忘れられた約束",
+      "author": "朝霧 ゆい",
+      "chapter": 1,
+      "goods": [
+        "五感に響く丁寧な描写",
+        "心温まる優しさに満ちた世界観",
+        "登場人物たちの温かな関係性",
+        "映像的な情景描写",
+        "細部描写が丁寧"
+      ],
+      "at": "2026-12-21T08:11:51+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "ノアが探す「心の星」の鍵は、次に何によって明かされる？",
+    "options": [
+      "新作の星空パンケーキ",
+      "古い星図の隠し文字",
+      "店長カイの意外な過去"
+    ],
+    "ai_votes": [
+      4,
+      2,
+      2
+    ],
+    "ai_voters": {
+      "深夜徘徊読者": 2,
+      "朝ドラ好きの主婦": 1,
+      "放課後の図書委員": 0,
+      "猫舌の読書家": 0,
+      "几帳面な会計士": 1,
+      "毒舌書評ブロガー": 2,
+      "応援団長": 0,
+      "ハッピーエンド信者": 0
+    },
+    "created_at": "2026-12-21T08:16:51+00:00"
+  },
+  "i18n": {
+    "key": "6923ef65a7",
+    "en": {
+      "title": "The Sweet Trouble-Solving Diary of the Starry Steam Cafe",
+      "premise": "Working in a cafe equipped with a massive steam telescope, I solve my customers' \"star-related troubles\" using delicious sweets and star charts (even if I occasionally fail spectacularly!). The real highlights are, of course, the gooey melted caramel and fluffy pancakes! I'll bring you a supremely happy slice-of-life story that satisfies both your appetite and your heart as you gaze at the stars."
+    },
+    "zh": {
+      "title": "星辰蒸汽咖啡店的甜蜜烦恼解决日志",
+      "premise": "在一家配备着巨大蒸汽望远镜的咖啡店里，我利用美味的点心和星图（虽然偶尔也会闹出大错），来解决客人们“与星星有关的烦恼”。重点当然还是那些流心焦糖和松软松饼！在仰望星空的同时，让胃与心灵都得到满足，为您带来最幸福的日常故事。"
+    }
+  }
+}

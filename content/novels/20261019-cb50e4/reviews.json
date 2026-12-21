@@ -318,5 +318,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-21T03:02:17+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "タイトルは抽象的で売れにくく、導入部も冗長。記憶を燃料にした設定は面白いが、展開が長くテンポが遅い。エライアスの葛藤は共感できるが、バスティアンの説教は退屈。",
+    "good": "記憶を燃料にした設定",
+    "bad": "バスティアンの説教が冗長",
+    "chapters_read": 7,
+    "created_at": "2026-12-21T05:51:01+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

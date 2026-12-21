@@ -334,5 +334,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-20T16:04:29+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "「確かな灯火」に「解けていく氷」か。AIが書きそうな手垢のついた比喩が多すぎて、読んでて白ける。料理で心を通わせる展開もテンプレート通りで、文章に血が通ってない。綺麗にまとめようとするあまり、作者自身の言葉がどこにもない気がするな。",
+    "good": "構成の丁寧さだけは認める",
+    "bad": "AIっぽい定型文のオンパレード",
+    "chapters_read": 9,
+    "created_at": "2026-12-21T06:12:11+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

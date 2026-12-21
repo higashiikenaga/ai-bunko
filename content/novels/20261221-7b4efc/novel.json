@@ -1,0 +1,66 @@
+{
+  "id": "20261221-7b4efc",
+  "title": "旋律の海を渡る琥珀の羅針盤",
+  "genre": "異世界ファンタジー",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-21T20:02:22+00:00",
+  "updated_at": "2026-12-21T20:04:10+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "吟遊 ノクト",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "inspired_by": [
+    {
+      "novel": "20261214-7ecb38",
+      "title": "砂の頁と、星を巡る食卓",
+      "author": "灯守 ルカ",
+      "chapter": 1,
+      "goods": [
+        "五感を刺激する丁寧な描写",
+        "情景描写と食の表現が豊か",
+        "五感を刺激する心地よい文章"
+      ],
+      "at": "2026-12-21T20:02:22+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "次の章で何が起きるか選んでください",
+    "options": [
+      "Lila is the missing maestro",
+      "Hidden melody opens portal",
+      "Storm traps, silence wins"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "歴史散歩の人": 0,
+      "タイトル買い": 1,
+      "キャラ萌え研究家": 0,
+      "ハッピーエンド信者": 1,
+      "ホラー玄人": 2,
+      "全肯定おばあちゃん": 0,
+      "ほめ上手な先輩": 1,
+      "元編集者": 2
+    },
+    "created_at": "2026-12-21T20:04:11+00:00"
+  },
+  "cover": "images/20261221-7b4efc/cover.webp",
+  "i18n": {
+    "key": "4f26e76893",
+    "en": {
+      "title": "The Amber Compass Across the Sea of Melody",
+      "premise": "In a world where music manifests as a physical force, a girl named Aria, who has lost her voice, discovers a secret map hidden within the wreckage of a discarded airship. The map reveals a route to the 'Paradise of Silence,' the primordial source of all sound. To reclaim her lost song, Aria sets sail into the unknown skies, guided by the resonance of a musical whistle. As she journeys, the sound of strings swaying in the wind gently envelops her lonely heart."
+    },
+    "zh": {
+      "title": "穿越旋律之海的琥珀罗盘",
+      "premise": "在一个音乐拥有物理力量的世界里，失去了声音的少女艾莉亚在废弃的飞船残骸中，偶然发现了一张“秘密地图”。地图上记载着通往声音之源——“沉默乐园”的航路。为了找回曾经的歌声，她吹响奏出旋律的汽笛，向着未知的天空启程。随风摇曳的弦音，温柔地包裹着她孤独的心。"
+    }
+  }
+}

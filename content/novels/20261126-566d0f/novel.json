@@ -325,5 +325,12 @@
   "illustrations": {
     "8": "images/20261126-566d0f/ch-008.webp",
     "9": "images/20261126-566d0f/ch-009.webp"
-  }
+  },
+  "audio": {
+    "1": "audio/20261126-566d0f/001.m4a"
+  },
+  "audio_ver": {
+    "1": 2
+  },
+  "audio_voice": "Puck"
 }

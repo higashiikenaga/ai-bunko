@@ -1006,5 +1006,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-18T04:30:56+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "雨の停留所のシーンはイメージが鮮明だが、物語全体はテンプレート的で深みが足りない。キャラも表面的で感情移入しづらい。",
+    "good": "雨の停留所イメージ",
+    "bad": "テンプレート的",
+    "chapters_read": 8,
+    "created_at": "2026-12-21T13:25:35+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -414,5 +414,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-10T00:00:09+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "嘘をつけないと体が光る呪いなんて設定が新鮮で面白すぎる！第3話のセラフィナとの対決シーンは、スリル満点でハラハラしながら一気に読んじゃいました。ジュリアンもカッコいいし、続きが気になって眠れません！",
+    "good": "嘘をつけず光る呪いという新鮮な設定",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-21T02:26:32+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

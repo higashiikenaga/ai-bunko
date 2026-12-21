@@ -78,5 +78,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-19T20:43:50+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "正直、夏の喫茶店での謎解きは楽しいんだけど、科学的な裏付けが全くなくて考察できる余地が少ない。ハルの過去が少し掘り下げられていてキャラは好き。",
+    "good": "ハルの過去が掘り下げられた",
+    "bad": "科学的裏付けがない",
+    "chapters_read": 4,
+    "created_at": "2026-12-21T10:40:35+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

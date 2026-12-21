@@ -46,5 +46,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-19T05:32:23+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "全話精読の批評家",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 3
+    },
+    "comment": "構成が散漫で、六話までに設定が増えすぎて整理できず、キャラの動機も浅い。エリアンの独白は冗長、ジャクセンの皮肉が薄く、セラフィンの転回は安直。文体は説明過多で読みにくい。",
+    "good": "宇宙設定のビジョンは壮大",
+    "bad": "設定散漫で混乱",
+    "chapters_read": 6,
+    "created_at": "2026-12-21T05:14:15+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -135,5 +135,6 @@
   "illustrations": {
     "2": "images/20261124-6698f9/ch-002.webp",
     "3": "images/20261124-6698f9/ch-003.webp"
-  }
+  },
+  "fail_count": 1
 }

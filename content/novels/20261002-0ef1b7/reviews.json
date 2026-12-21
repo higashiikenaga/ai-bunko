@@ -686,5 +686,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-17T06:55:27+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "「思考の渦」に「瞳に熱いものが」……どこかで見たテンプレート表現の詰め合わせ。都会の効率主義vs田舎の温もりという対比も手垢がつきすぎている。日常系かと思えば急に蒸気ラインの修理に走る展開も唐突で、物語の軸がブレブレ。",
+    "good": "蒸気と食の結びつき設定",
+    "bad": "AI的な定型句の乱用",
+    "chapters_read": 9,
+    "created_at": "2026-12-21T07:55:49+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

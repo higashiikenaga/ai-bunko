@@ -1,0 +1,66 @@
+{
+  "id": "20261221-cf2820",
+  "title": "古物商・九条さんは、今日も聖剣（プラスチック製）を研いでいる",
+  "genre": "日常ほのぼの",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-21T07:27:32+00:00",
+  "updated_at": "2026-12-21T07:31:36+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "真鍋 コト",
+  "inspired_by": [
+    {
+      "novel": "20261206-6a6305",
+      "title": "星降る駅の、忘れもの郵便局",
+      "author": "小鳥遊 ひなた",
+      "chapter": 1,
+      "goods": [
+        "情景描写の丁寧さ",
+        "幻想的で美しい情景描写",
+        "温かい空気感と丁寧な描写",
+        "心に染みる優しい描写"
+      ],
+      "at": "2026-12-21T07:27:33+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "店を出た不良少年・佐伯瞬が次に起こす行動は？",
+    "options": [
+      "街の不良仲間を一斉に粛清する",
+      "プラスチックの剣を自慢して歩く",
+      "九条の店で床掃除の特訓を始める"
+    ],
+    "ai_votes": [
+      2,
+      2,
+      4
+    ],
+    "ai_voters": {
+      "初見さん": 0,
+      "通勤電車の常連": 2,
+      "休日の喫茶店": 2,
+      "既視感センサー": 1,
+      "猫舌の読書家": 2,
+      "星一つの鬼": 1,
+      "ジャンル横断者": 0,
+      "ねこ背の文学少女": 2
+    },
+    "created_at": "2026-12-21T07:32:45+00:00"
+  },
+  "i18n": {
+    "key": "c0eeebbf7b",
+    "en": {
+      "title": "Mr. Kujo, the Antique Dealer, is Polishing a Holy Sword (Made of Plastic) Again Today",
+      "premise": "Kujo, the shop owner, is merely a clumsy man with a passion for taking care of things. However, his appearance and his suspiciously intense concentration lead those around him to mistake him for a \"retired legendary assassin.\" Though he acts out of pure kindness, his every move is misinterpreted as a \"sophisticated code\" or a \"ruthless warning,\" causing the situation to snowball. A cozy slice-of-life drama where the town's peace is (miraculously) preserved through a chain of misunderstandings."
+    },
+    "zh": {
+      "title": "古物商九条先生，今天也在磨着圣剑（塑料制的）",
+      "premise": "店主九条只是个“单纯喜欢爱惜物品的笨拙男人”，但由于他的外貌和那近乎可疑的专注力，被周围的人误认为是“隐居的传说级刺客”。他本意是出于好心，但所有行为都被解读为“高深莫测的暗号”或“冷酷无情的警告”，事态也随之像滚雪球般扩大。这是一个通过误解的连锁反应，奇迹般地守护了城镇和平的、充满舒适不协和音的日常剧。"
+    }
+  },
+  "cover": "images/20261221-cf2820/cover.webp"
+}

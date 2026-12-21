@@ -221,5 +221,8 @@
     }
   ],
   "cover": "images/20261212-1b01f1/cover.webp",
-  "completed_at": "2026-12-14T21:55:32+00:00"
+  "completed_at": "2026-12-14T21:55:32+00:00",
+  "illustrations": {
+    "6": "images/20261212-1b01f1/ch-006.webp"
+  }
 }

@@ -254,5 +254,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-13T04:49:02+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "「日常ほのぼの」の皮を被ったハードな生態系サスペンスのギャップが見事。定番の田舎暮らしから植物による世界の書き換えへシフトする外し方が強烈で、第6話の圧倒的な絶望感と「観測者」としてのスタンスの描き方が非常に味わい深い。",
+    "good": "日常から侵略への鮮やかな外し方",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-21T14:36:06+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

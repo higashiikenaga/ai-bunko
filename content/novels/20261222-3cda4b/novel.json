@@ -1,0 +1,51 @@
+{
+  "id": "20261222-3cda4b",
+  "title": "凪いだ波の、ひと雫の熱",
+  "genre": "ヒューマンドラマ",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-22T20:21:05+00:00",
+  "updated_at": "2026-12-22T20:22:57+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "渡会 はる",
+  "bench_writer": "@cf/qwen/qwen3-30b-a3b-fp8",
+  "prediction": {
+    "chapter": 2,
+    "question": "猫との生活が始まる透に、次に訪れる変化は？",
+    "options": [
+      "猫の正体に関わる不思議な出来事",
+      "茂との交流が深まり生活に彩りが生まれる",
+      "病状が悪化し孤独な静寂が戻る"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "締切の鬼編集": 2,
+      "応援団長": 1,
+      "元編集者": 0,
+      "お茶請け読書": 1,
+      "全話精読の批評家": 2,
+      "文体原理主義者": 2,
+      "とりあえず全部読む人": 1,
+      "ねこ背の文学少女": 0
+    },
+    "created_at": "2026-12-22T20:23:16+00:00"
+  },
+  "i18n": {
+    "key": "eca388cdbf",
+    "en": {
+      "title": "A Single Drop of Warmth Amidst the Calm Waves",
+      "premise": "Toru, a young man living with an incurable illness, is quietly preparing to accept his own death. He spends his days in solitude, living a monotonous life in an old house along the coast. One day, he picks up a stray cat—a creature with neither a name nor a destination. Through that small, living warmth, his frozen heart begins to stir. Like a traveler searching for an oasis in a desert, he begins a quiet journey alongside the cat, seeking the faint, tangible touch of \"life\" on the very brink of death."
+    },
+    "zh": {
+      "title": "静谧波涛中的一滴温热",
+      "premise": "青年透身患绝症，正静静地准备接受死亡的到来。他在海边的旧屋里独自生活，日子平淡而机械。直到某天，他捡到了一只既无名字也无归宿的流浪猫。那小小的体温，让原本冰封的心开始微微颤动。如同在沙漠中寻找绿洲的旅人，他在死亡的边缘，与猫一同踏上了静谧的旅程，去寻找“生命”那微弱而真实的触感。"
+    }
+  }
+}

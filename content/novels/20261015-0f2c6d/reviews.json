@@ -414,5 +414,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-19T21:52:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "エレナの「約束」の真意が明かされる場面で、もう涙が止まりませんでした……！テオとリリアが旅の記憶を重ねていく姿が美しすぎて、心があたたかい感動で満たされます。世界観も本当に素敵で最高でした！",
+    "good": "エレナの残した約束と旅の記憶の共有が泣ける",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-22T03:16:34+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

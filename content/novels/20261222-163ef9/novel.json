@@ -1,0 +1,50 @@
+{
+  "id": "20261222-163ef9",
+  "title": "名もなき星座の余白と、雨の日の調律師",
+  "genre": "SF",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-22T15:33:58+00:00",
+  "updated_at": "2026-12-22T15:37:55+00:00",
+  "models": [
+    "gemma-4-31b-it"
+  ],
+  "author": "鏡 ミライ",
+  "sequel_of": "20261218-fdefa7",
+  "prediction": {
+    "chapter": 2,
+    "question": "星図に記された座標の先に待っていたのは？",
+    "options": [
+      "ミアが隠し持つ、レンの過去の記録",
+      "旧都市に眠る管理システムの残骸",
+      "レン自身の筆跡で描かれた未知の星図"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "初見さん": 0,
+      "深夜テンションの読者": 1,
+      "元編集者": 2,
+      "深夜徘徊読者": 0,
+      "闇鍋リーダー": 1,
+      "ゆるふわSF好き": 2,
+      "伏線回収マニア": 2,
+      "深夜の読書灯": 0
+    },
+    "created_at": "2026-12-22T15:37:59+00:00"
+  },
+  "i18n": {
+    "key": "207f84c673",
+    "en": {
+      "title": "Margins of the Nameless Constellation and the Rain-Day Tuner",
+      "premise": "After their administrative system collapses, Ren and his companions find themselves in a world that is inconvenient yet free. However, the people cannot shake their yearning for the \"optimized comfort\" of the past. Journeying between a memory shop that appears only on rainy days and an old lighthouse standing at the edge of the world, Ren searches for the true meaning of \"loss.\""
+    },
+    "zh": {
+      "title": "无名星座的余白与雨日调律师",
+      "premise": "管理系统崩溃后，Ren一行人来到了一个充满不便却也充满自由的世界。然而，人们始终无法割舍对过去“经过最优化的舒适感”的渴望。穿梭于只在雨天出没的记忆商店与伫立于世界尽头的古老灯塔之间，Ren开始探寻“失去”真正的意义。"
+    }
+  }
+}

@@ -78,5 +78,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-18T04:24:44+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "エルナが黒猫と対峙し、ラジオのノイズと闇の影に飲み込まれるシーンは圧倒的に引き込まれたが、旅や仲間との冒険的要素がほとんどなく、全体的に暗く重い雰囲気が続くので好みとは少しずれる。",
+    "good": "黒猫とラジオの描写が鮮烈",
+    "bad": "冒険要素がほとんどない",
+    "chapters_read": 5,
+    "created_at": "2026-12-22T21:42:17+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

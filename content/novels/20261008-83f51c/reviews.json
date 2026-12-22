@@ -382,5 +382,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-12T12:19:30+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "自分がシステムのエラーでしかなかったなんて絶望的すぎる……！命を削った反逆すら計画の一部だったなんて残酷で涙が出ました。でもライラの「もっとデタラメに！」っていう叫びに救われて、ここからどう逆転するのか気になって仕方ありません！",
+    "good": "絶望的な真実と相棒の叫び",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-22T12:42:34+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

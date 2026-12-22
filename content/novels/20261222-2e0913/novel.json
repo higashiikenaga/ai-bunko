@@ -36,5 +36,17 @@
       "AI文章鑑定士": 2
     },
     "created_at": "2026-12-22T12:16:40+00:00"
+  },
+  "cover": "images/20261222-2e0913/cover.webp",
+  "i18n": {
+    "key": "5a8c27db84",
+    "en": {
+      "title": "The Labyrinth of Silver Sands and the Azure Phantom",
+      "premise": "Alma is a young courier searching for the legacies of a lost civilization buried beneath golden sands. One day, in a corner of a market, he acquires an old, strangely shaped mirror—an object shunned by many as something 'that must never be looked into.' But the mirror does not reflect the desert around him; instead, it reveals the lush, verdant landscapes of the 'Hill of Promise,' a place that was once meant to nourish the world. Guided by the mirror's visions, Alma embarks on a solitary journey to uncover the truth hidden beyond the sandstorms."
+    },
+    "zh": {
+      "title": "银砂迷宫与琉璃色幻影",
+      "premise": "青年运送者阿尔玛，致力于寻找埋藏在黄金沙漠中的失落文明遗产。某天，他在市场的角落里得到了一面形状扭曲的古镜，这面镜子被人们视为“绝不可窥视”的禁忌之物。然而，镜中映出的并非现实中的荒漠，而是曾经滋养世界的“约定之丘”那郁郁葱葱的景象。仿佛受镜中景象的指引，阿尔玛踏上了孤独的旅程，去寻找那隐藏在沙尘暴彼端的真相。"
+    }
   }
 }

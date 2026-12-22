@@ -158,5 +158,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-12T00:09:40+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ご都合主義ハンター",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "大正×スチームパンク×怪異という設定は惹かれるけど、主人公が危険な村に無警戒に入り込む動機が弱くて冷めちゃった。初対面の佳代の警告もすんなり聞き入れるし、危機感がないのが気になる。",
+    "good": "世界観のビジュアル",
+    "bad": "主人公の行動の動機が弱い",
+    "chapters_read": 4,
+    "created_at": "2026-12-22T13:00:29+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

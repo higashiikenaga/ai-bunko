@@ -606,5 +606,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-18T22:28:03+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "音楽が世界を動かす設定は斬新だが、セリフが時に重くて声に出しにくい。キャラの個性は際立つが、展開が重複気味で、物語の流れが少し遅い印象。",
+    "good": "斬新設定・個性豊かなキャラ",
+    "bad": "セリフが重く声出しにくい",
+    "chapters_read": 7,
+    "created_at": "2026-12-22T14:53:57+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

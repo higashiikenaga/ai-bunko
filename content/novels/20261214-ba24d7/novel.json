@@ -68,7 +68,8 @@
     }
   },
   "illustrations": {
-    "1": "images/20261214-ba24d7/ch-001.webp"
+    "1": "images/20261214-ba24d7/ch-001.webp",
+    "3": "images/20261214-ba24d7/ch-003.webp"
   },
   "prediction_results": [
     {

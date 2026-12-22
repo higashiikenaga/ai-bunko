@@ -382,5 +382,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-20T19:13:57+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "ヴァレリウスが規律から解放される瞬間やライラが自分を道具と知る描写が胸に残った。大規模な戦闘描写はやや派手だけど、心理の揺らぎは丁寧で惹き込まれた。",
+    "good": "心理描写が深い",
+    "bad": "展開が過剰",
+    "chapters_read": 8,
+    "created_at": "2026-12-22T16:47:38+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

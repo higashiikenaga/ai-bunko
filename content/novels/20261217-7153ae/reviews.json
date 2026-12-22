@@ -30,5 +30,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-20T10:46:42+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "祖母の手紙や料理を通じて、過去と現在が織り交ざる暖かな物語。氷の城のシーンは雰囲気が凍る。だが、物語の進行はやや遅く、テンポが足りない。",
+    "good": "家族記憶が味わえる描写",
+    "bad": "物語の進行が遅い",
+    "chapters_read": 6,
+    "created_at": "2026-12-22T20:57:33+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

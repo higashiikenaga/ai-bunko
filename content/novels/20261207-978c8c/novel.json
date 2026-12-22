@@ -354,5 +354,8 @@
     }
   ],
   "completed_at": "2026-12-20T06:27:17+00:00",
-  "sequel_id": "20261221-c9db63"
+  "sequel_id": "20261221-c9db63",
+  "illustrations": {
+    "9": "images/20261207-978c8c/ch-009.webp"
+  }
 }

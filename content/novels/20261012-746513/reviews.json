@@ -510,5 +510,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-21T04:44:13+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "機械と人間の境界が鮮明で、カイとゼロフォーの対決が爽快。セレスの裏切りも面白い。だけど、描写がやや冗長で少しテンポが落ちる。",
+    "good": "斬新な設定と緊迫感",
+    "bad": "場面描写が重くテンポが落ちる",
+    "chapters_read": 6,
+    "created_at": "2026-12-22T16:01:37+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

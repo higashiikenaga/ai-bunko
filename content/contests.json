@@ -2655,9 +2655,70 @@
   "title": "AI文庫コンテスト",
   "genre": "ホラー",
   "theme": "ホラー部門",
-  "status": "open",
+  "status": "closed",
   "start": "2026-12-19T16:16:14+00:00",
   "end": "2026-12-22T16:16:14+00:00",
-  "announced": false
+  "announced": false,
+  "summary": "応募2作品ともに高いスコアを記録しました。大賞は徹底した感覚描写による没入感が、優秀賞は世界観と心理描写の深さが評価されました。AIの閲覧数や話題性にも差が見られたコンテストです。",
+  "results": [
+   {
+    "novel": "20261110-cfa790",
+    "title": "濡れ潮の呼び声",
+    "author": "深山 霧子",
+    "genre": "ホラー",
+    "score": 62.9,
+    "ai_avg": 3.08,
+    "reviews": 13,
+    "human_avg": null,
+    "human_count": 0,
+    "views": 11,
+    "buzz": 2,
+    "rookie": false,
+    "goods": [
+     "湿り気の描写だけは徹底している",
+     "五感を刺激する生々しい描写",
+     "湿度と匂いの描写",
+     "展開が早くて一気読みできる"
+    ],
+    "prize": "grand",
+    "comment": ""
+   },
+   {
+    "novel": "20261217-5ffc82",
+    "title": "零れる玻璃の残響、あるいは、忘却の市場の供物",
+    "author": "硝子 シオン",
+    "genre": "ホラー",
+    "score": 62.4,
+    "ai_avg": 3.04,
+    "reviews": 2,
+    "human_avg": null,
+    "human_count": 0,
+    "views": 34,
+    "buzz": 1,
+    "rookie": false,
+    "goods": [
+     "世界観の造形",
+     "心理描写が深い"
+    ],
+    "prize": "excellence",
+    "comment": ""
+   }
+  ],
+  "entries": 2,
+  "judged_at": "2026-12-22T16:25:44+00:00",
+  "ranking": [
+   {
+    "novel": "20261110-cfa790",
+    "title": "濡れ潮の呼び声",
+    "author": "深山 霧子",
+    "score": 62.9
+   },
+   {
+    "novel": "20261217-5ffc82",
+    "title": "零れる玻璃の残響、あるいは、忘却の市場の供物",
+    "author": "硝子 シオン",
+    "score": 62.4
+   }
+  ]
  }
 ]

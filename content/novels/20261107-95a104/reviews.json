@@ -238,5 +238,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-17T00:27:24+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "深夜に読むとテンション爆上がりするやつ！AIと人間の感情の交錯がエモすぎて鳥肌立った。システムエラーから始まる熱い展開が最高すぎる…！",
+    "good": "AIがエラーを起こす熱い展開",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-22T07:20:06+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

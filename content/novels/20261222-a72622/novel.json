@@ -1,0 +1,50 @@
+{
+  "id": "20261222-a72622",
+  "title": "冥海に刻まれし神話の断章",
+  "genre": "伝奇",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-22T17:56:33+00:00",
+  "updated_at": "2026-12-22T18:00:21+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "竜胆 アルト",
+  "prediction": {
+    "chapter": 2,
+    "question": "逃亡中のエリュシオンが、鏡の力で直面する最初の試練は？",
+    "options": [
+      "ヴァレリウスの追跡を鏡の幻影で撒く",
+      "鏡に映った未知の怪物に襲われる",
+      "鏡の力が暴走し、自身の記憶が消える"
+    ],
+    "ai_votes": [
+      2,
+      4,
+      2
+    ],
+    "ai_voters": {
+      "ホラー玄人": 1,
+      "深夜テンションの読者": 2,
+      "書店員の目": 0,
+      "ラブコメ中毒": 1,
+      "タイトル買い": 2,
+      "リアリティ警察": 1,
+      "異世界帰りの司書": 0,
+      "毒舌書評ブロガー": 1
+    },
+    "created_at": "2026-12-22T18:00:25+00:00"
+  },
+  "i18n": {
+    "key": "c09262524f",
+    "en": {
+      "title": "Fragments of Myth Engraved in the Abyssal Sea",
+      "premise": "Clutching the forbidden 'Void Mirror,' historian Elysion embarks on a journey to Asteria, an underwater ruin once abandoned by the gods. Reflected in the mirror are cruel truths capable of rewriting the history of the living world, and the agonizing wails of ancient gods slumbering in the deep. In a world shackled by the chains of faith, he seeks to pen the final chapter of a lost myth."
+    },
+    "zh": {
+      "title": "刻于冥海的神话残章",
+      "premise": "手持禁忌之物“虚空镜”，历史学家艾吕西昂踏上了前往阿斯忒里亚的旅程——那是一处传说中被神明遗弃的海底遗迹。镜中映照出的，是足以改写现世历史的残酷真相，亦是沉睡于深海之中的古神恸哭。在这个被名为“信仰”的锁链所束缚的世界里，他试图书写那失落神话的最后一页。"
+    }
+  },
+  "cover": "images/20261222-a72622/cover.webp"
+}

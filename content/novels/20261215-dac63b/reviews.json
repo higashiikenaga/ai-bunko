@@ -46,5 +46,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-22T16:09:43+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "週末の長編派",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "手鏡の一件で終わりかと思いきや、新たな謎が広がる展開にしびれました！次から次へと伏線が重なっていく長編ならではの構成が最高です。神田の闇に向かう次巻からの展開が気になって一気に読んじゃいました！",
+    "good": "風呂敷の広がり方とワクワクする展開",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-22T18:10:30+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-22T14:54:59+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "伏線管理官",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "祖母の手紙と地図が暗示した“氷の城”への道が序盤から匂わせられ、健二の現実主義が逆に不安を煽る点が秀逸。ただ、序章が長くて展開が遅く感じた。",
+    "good": "伏線が巧妙に張られる",
+    "bad": "導入が冗長",
+    "chapters_read": 1,
+    "created_at": "2026-12-22T18:50:40+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

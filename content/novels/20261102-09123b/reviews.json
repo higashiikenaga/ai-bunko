@@ -270,5 +270,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-20T12:50:41+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "レンが懐中時計を握りしめてブリッジになるシーンが胸に刺さりました。ルナの必死な表情とリスナーの想像力が融合する描写がとても温かく、感動的です。",
+    "good": "ブリッジシーンが感動",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-22T18:49:39+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

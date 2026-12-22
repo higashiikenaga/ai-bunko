@@ -302,5 +302,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-20T06:55:45+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "設定考証班",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "蒸気機関が江戸に突如現れる設定は歴史的整合性に欠けるし、機構説明も曖昧。猫の存在や感情描写は好みだが、全体的に無理が目立つ。",
+    "good": "猫の描写が温かい",
+    "bad": "時代設定が無理",
+    "chapters_read": 5,
+    "created_at": "2026-12-22T18:52:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-20T18:03:38+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "星図と紅桜の描写は美しいが、物語の動機やキャラの内面が薄く、文学的必然性を感じない。さらに、戦闘描写はテンポ良いが感情の揺れが薄く、読後に余韻が残らない。",
+    "good": "緻密な描写",
+    "bad": "人物内面不足",
+    "chapters_read": 1,
+    "created_at": "2026-12-22T02:00:53+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

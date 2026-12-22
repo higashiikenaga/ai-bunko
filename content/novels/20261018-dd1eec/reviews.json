@@ -398,5 +398,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-16T18:24:53+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "街の灰色と色欠乏が象徴的で、緊迫感はあるが人物の内面描写が浅く、構成の跳躍感が読みにくい。",
+    "good": "色の象徴性",
+    "bad": "人物内面不足",
+    "chapters_read": 5,
+    "created_at": "2026-12-22T01:59:51+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

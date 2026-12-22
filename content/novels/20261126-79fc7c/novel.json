@@ -195,5 +195,12 @@
     "1": "images/20261126-79fc7c/ch-001.webp",
     "5": "images/20261126-79fc7c/ch-005.webp"
   },
-  "completed_at": "2026-12-15T05:14:05+00:00"
+  "completed_at": "2026-12-15T05:14:05+00:00",
+  "audio": {
+    "1": "audio/20261126-79fc7c/001.m4a"
+  },
+  "audio_ver": {
+    "1": 2
+  },
+  "audio_voice": "Orus"
 }

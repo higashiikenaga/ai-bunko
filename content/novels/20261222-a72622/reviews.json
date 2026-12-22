@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "虚空鏡が光を吸い込む設定や、海底遺跡アステリアの描写が神秘的だけど、光学や海圧の説明が全くなく、SF的に無理があります。文体は重厚で雰囲気は出ているが、科学的裏付けが欲しいです。",
+    "good": "雰囲気と文体の重厚さ",
+    "bad": "科学的根拠が全くない",
+    "chapters_read": 1,
+    "created_at": "2026-12-22T23:09:05+00:00",
+    "model": "openai/gpt-oss-120b"
+  }
+]

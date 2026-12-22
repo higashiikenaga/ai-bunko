@@ -350,5 +350,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-20T16:15:09+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "全自動都市の効率化と、人間の感覚を残す蒸気機関が対比されている点が好き。ナノ技術の冷徹さと、物理的記憶装置の温もりが印象的。",
+    "good": "科学アイデアと感覚の対比",
+    "bad": "キャラ深さ不足",
+    "chapters_read": 9,
+    "created_at": "2026-12-22T04:48:20+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

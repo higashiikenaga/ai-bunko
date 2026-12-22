@@ -50,5 +50,16 @@
       "台本読みの声優": 1
     },
     "created_at": "2026-12-22T09:03:32+00:00"
+  },
+  "i18n": {
+    "key": "0bc6004b3d",
+    "en": {
+      "title": "The Rusted Mirror and the Sandstorm Testament",
+      "premise": "It isn't rain that falls from the sky, but shards of rusted electronic components. As a scavenger, I scrape by day to day, salvaging relics of a bygone era buried beneath the sandstorms. One day, I stumble upon a useless piece of junk: a \"mirror that records the consciousness of its owner.\" But the final words left by the dying man reflected in that mirror hold enough power to overturn this dying world. I have made my decision—to cross the sea of sand, bearing a burden far too heavy to carry."
+    },
+    "zh": {
+      "title": "锈蚀之镜与遗言沙暴",
+      "premise": "从天而降的并非雨水，而是锈蚀电子零件的碎石。作为一名废料商，我靠在沙尘暴中搜寻被埋没的旧时代遗物来维持生计。某天，我发现了一件毫无用处的破烂——所谓的“记录了持有者意识的镜子”。然而，映照在镜中那名垂死男子的遗言，却拥有足以颠覆这个濒死世界的价值。我决定背负起这份沉重的负担，横渡这片沙之海。"
+    }
   }
 }

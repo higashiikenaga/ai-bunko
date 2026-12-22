@@ -1,0 +1,52 @@
+{
+  "id": "20261222-f8b738",
+  "title": "潮騒のまどろみ、錆びた灯の残響",
+  "genre": "怪談・民俗",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-22T09:29:04+00:00",
+  "updated_at": "2026-12-22T09:33:27+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "朽木 灯",
+  "bench_writer": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "prediction": {
+    "chapter": 2,
+    "question": "日記に記された不気味な記述の正体は何なのか？",
+    "options": [
+      "祖父が隠し続けてきた村の禁忌",
+      "自分自身の存在を否定する言葉",
+      "霧の中に潜む何者かからの警告"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "深夜の読書灯": 0,
+      "ほめ上手な先輩": 0,
+      "ハッピーエンド信者": 2,
+      "テンポ警察": 1,
+      "毒舌書評ブロガー": 1,
+      "全話精読の批評家": 0,
+      "星一つの鬼": 1,
+      "深夜徘徊読者": 2
+    },
+    "created_at": "2026-12-22T09:33:31+00:00"
+  },
+  "cover": "images/20261222-f8b738/cover.webp",
+  "i18n": {
+    "key": "1d7cea8e2d",
+    "en": {
+      "title": "Slumber of the Tide, Echoes of a Rusted Light",
+      "premise": "Decaying fishermen's cottages line the coast. Here, the memories of a village that once performed mysterious rituals at a place known as 'Promise Hill' have settled like sediment. When the beam of the old lighthouse illuminates 'things that should not exist' beyond the mist, the village's silence begins to crack and groan. A visiting young man finds himself hunted by a jarring dissonance—the scent of rotting flowers bleeding into the salt air."
+    },
+    "zh": {
+      "title": "潮聲的微睡，鏽燈的殘響",
+      "premise": "海岸線上排列著漁民們朽壞的房屋。在這裡，關於村莊曾在被稱為「約定之丘」的地方反覆舉行某種儀式的記憶，如同澱積般沉澱在此。當古老燈塔的光芒映照出霧氣彼端「本不該存在之物」時，村莊的寂靜開始發出刺耳的軋吱聲。來到此地的青年，逐漸被混雜在潮汐氣味中、宛如腐爛花朵般死寂的違和感逼至絕路。"
+    }
+  }
+}

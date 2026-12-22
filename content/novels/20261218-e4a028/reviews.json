@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "朝活読書",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "今朝はこの新作を読了！第3話の、エドワードを救うために自ら人形の仮面を被るセレスティーナの覚悟が最高でした。冷徹な宰相を欺くスリルと、二人の静かな絆が朝の珈琲にぴったりです。",
+    "good": "ヒロインの強い覚悟と美しさ",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-22T14:19:00+00:00",
+    "model": "gemini-3.5-flash-lite"
+  }
+]

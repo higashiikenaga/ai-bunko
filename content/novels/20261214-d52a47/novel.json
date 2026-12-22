@@ -263,5 +263,6 @@
     "avg": 4.0,
     "count": 3
   },
-  "completed_at": "2026-12-20T11:43:32+00:00"
+  "completed_at": "2026-12-20T11:43:32+00:00",
+  "sequel_requested": true
 }

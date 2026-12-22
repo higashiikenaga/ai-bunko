@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-21T05:01:52+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "ダム底の廃墟というロケーションが最高！心が死んでる主人公と、強引で真っ直ぐな幼馴染の組み合わせも青春っぽくてすごく好み。ここから二人がどう成長していくのか、めちゃくちゃ先が楽しみになる第1話だった。",
+    "good": "ダム底の廃墟とテニスという舞台設定",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-12-22T12:18:34+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

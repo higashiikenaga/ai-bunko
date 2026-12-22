@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-20T00:11:31+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "レンが記憶のノイズでヴェインを崩すシーンは圧巻。ライラとのシンクロが感情豊かで、世界観のディテールも光る。サイバーパンクの美学が存分に楽しめました。",
+    "good": "記憶と戦闘の融合が斬新",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-21T23:59:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -35,5 +35,17 @@
       "深夜徘徊読者": 0
     },
     "created_at": "2026-12-22T05:38:08+00:00"
+  },
+  "cover": "images/20261222-0e891b/cover.webp",
+  "i18n": {
+    "key": "e27653e059",
+    "en": {
+      "title": "Dive Full Throttle: The Azure Bullet",
+      "premise": "Kai is a problem child gifted with raw speed but zero control. His life changes when he meets Rin, a former prodigy who vanished from the spotlight. Now leading a bottom-tier team, Kai strives to reach the summit dominated by an absolute champion under Rin's guidance. From their base in a weathered lighthouse, these boys dive headfirst into the depths of the abyss."
+    },
+    "zh": {
+      "title": "Dive Full Throttle：绀碧的最速弹",
+      "premise": "拥有天赋速度却无法掌控自身的麻烦少年——凯，与因故淡出舞台的前天才少女——凛相遇。在她的指导下，率领着最底层队伍的凯，向着绝对王者君临的顶点发起挑战。以一座古旧的灯塔为据点，少年们向着深海的深渊疾驰而去。"
+    }
   }
 }

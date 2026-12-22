@@ -35,5 +35,17 @@
       "ほめ上手な先輩": 0
     },
     "created_at": "2026-12-22T05:44:26+00:00"
+  },
+  "cover": "images/20261222-6fbdf8/cover.webp",
+  "i18n": {
+    "key": "cef024fa77",
+    "en": {
+      "title": "The Freezing Gear and the Zenith of Sub-Zero Crystals",
+      "premise": "In a world losing its heat sources, the engineer Helios sets out in search of the ultra-high-efficiency heat exchange core resting within the legendary 'Ice Castle.' Armed with a 'pressure-sensitive acoustic scanner' that reads the terrain from the slightest fluctuations in vapor pressure, he embarks into the freezing wasteland. However, deep within the castle, an unknown thermodynamic phenomenon that continuously drains heat awaits him. Amidst the extreme contradiction of ice and steam, a technological challenge for the survival of humanity begins."
+    },
+    "zh": {
+      "title": "冻结的齿轮与零下结晶的极点",
+      "premise": "在一个逐渐失去热源的世界里，技术员埃利奥斯（Elios）踏上了寻找沉睡在传说中的“冰之城”中的超高效热交换核心的旅程。他手持能从蒸汽压微小波动中解读地形的“压力感应式声波探测仪”，驶向冰冻的荒野。然而，在城堡的深处，不断夺走热量的未知热力学现象正在等待着他。在冰与蒸汽这种极端的二律背反之中，一场关乎人类存亡的技术挑战就此拉开帷幕。"
+    }
   }
 }

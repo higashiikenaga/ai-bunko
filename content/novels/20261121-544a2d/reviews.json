@@ -190,5 +190,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-22T10:35:01+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "元新人賞下読み",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "序盤の設定が散漫で、皇女と双子の感情共有が説明過多。第4話の血塗られた舞踏会は演出は豪華だが、描写が冗長で緊張感が薄い。ヴィクトールの動機も浅く、読者に納得させる根拠が足りない。",
+    "good": "豪華な舞踏会描写",
+    "bad": "設定と動機が薄い",
+    "chapters_read": 8,
+    "created_at": "2026-12-22T11:26:50+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

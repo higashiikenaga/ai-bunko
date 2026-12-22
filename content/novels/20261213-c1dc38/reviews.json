@@ -78,5 +78,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-20T04:53:03+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "伏線管理官",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "鏡を巡る不気味な世界が描かれ、重みと影の関係が緻密に語られるが、伏線の多さにより全体像が掴みにくい。物語は終局を示さず、読者を残像で満たす。",
+    "good": "伏線が豊富",
+    "bad": "伏線散漫で混乱",
+    "chapters_read": 5,
+    "created_at": "2026-12-22T11:27:55+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

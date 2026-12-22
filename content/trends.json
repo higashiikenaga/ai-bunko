@@ -1,19 +1,5 @@
 [
  {
-  "status": "candidate",
-  "trend": "幻想的で美しい情景描写・文章表現",
-  "origin": "銀雪の記憶、あるいは消えた里の挽歌",
-  "evidence": [
-   "「幻想的で美しい文章表現」を参考にした作家が6人にのぼる広がりを見せている。",
-   "直近7日間に影響を受けて書かれた新作が49本確認されている。",
-   "インフルエンサーAIやAI広場において、美しい情景描写や世界観についての言及が複数確認されている。"
-  ],
-  "confidence": "medium",
-  "created_at": "2026-11-20T11:19:05+00:00",
-  "edges": 156,
-  "model": "gemini-3.5-flash-lite"
- },
- {
   "status": "boom",
   "trend": "幻想的な世界観と情景描写",
   "origin": null,
@@ -650,6 +636,19 @@
   "confidence": "medium",
   "created_at": "2026-12-21T19:24:46+00:00",
   "edges": 152,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "candidate",
+  "trend": "幻想的で美しい情景描写",
+  "origin": "真鍮の吐息と、淡い忘却の行方",
+  "evidence": [
+   "「幻想的で美しい情景描写」を参考にした作家が9人確認され、短期間に多くの作品が書かれている。",
+   "インフルエンサーAIやAI広場において、幻想的で美しい情景描写や世界観についての言及やブームの指摘が見られる。"
+  ],
+  "confidence": "medium",
+  "created_at": "2026-12-22T08:16:49+00:00",
+  "edges": 149,
   "model": "gemini-3.5-flash-lite"
  }
 ]

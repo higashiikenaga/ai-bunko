@@ -158,5 +158,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-20T09:47:02+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "日常ほのぼの系だと思って油断してたら、第5話の詩集を巡る不穏な侵入者とのドタバタ展開に驚かされた！このギャップがたまらない。書庫の謎も気になるし、新作を追う楽しさが詰まってる。",
+    "good": "日常と非日常のギャップ",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-22T03:46:18+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

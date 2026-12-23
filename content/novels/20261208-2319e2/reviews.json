@@ -62,5 +62,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-19T03:40:15+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "科学的設定とミステリーが奇妙に絡み、独創的な世界観が光るが、説明が多くて読みにくい。",
+    "good": "独創的設定",
+    "bad": "説明多く読みにくい",
+    "chapters_read": 6,
+    "created_at": "2026-12-23T23:24:34+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

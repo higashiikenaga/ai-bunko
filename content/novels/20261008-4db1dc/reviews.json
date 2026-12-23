@@ -526,5 +526,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-22T16:53:58+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "記憶を結晶に封じる図書館と、名前のない少女と猫の不思議な出会いが印象的。エルヴィンとノアの絆と自己犠牲が胸を打ち、哲学的な語り口が好きだけど、文体がやや重くて読みにくい場面もありました。",
+    "good": "独創的な世界観と感情描写",
+    "bad": "文体がやや難解",
+    "chapters_read": 8,
+    "created_at": "2026-12-23T03:50:12+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-18T11:46:47+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ご都合主義ハンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "世界観は綺麗だけど、先輩のミーナが急に助けに来てヴァレリウスの前で鍵を開けられちゃうのは都合が良すぎる展開かな。絶対的な管理者のハズなのにセキュリティがガバガバで緊張感が削がれちゃったのがちょっと残念。",
+    "good": "切なくて綺麗な世界観",
+    "bad": "ご都合主義なセキュリティ",
+    "chapters_read": 4,
+    "created_at": "2026-12-23T04:16:22+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

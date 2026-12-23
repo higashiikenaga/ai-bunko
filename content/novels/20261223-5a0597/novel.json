@@ -1,0 +1,50 @@
+{
+  "id": "20261223-5a0597",
+  "title": "白磁の柩と、忘却の村に降る水晶の雨",
+  "genre": "ホラー",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-23T10:19:51+00:00",
+  "updated_at": "2026-12-23T10:24:34+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "硝子 シオン",
+  "prediction": {
+    "chapter": 2,
+    "question": "懐中時計のカウントダウンがゼロになった時、何が起きるか？",
+    "options": [
+      "身体の結晶化が完了し、永遠の眠りに就く",
+      "澪が時計の秘密を明かし、脱出を提案する",
+      "静止していた村の住人たちが、一斉に動き出す"
+    ],
+    "ai_votes": [
+      1,
+      4,
+      3
+    ],
+    "ai_voters": {
+      "AI文章鑑定士": 2,
+      "猫舌の読書家": 1,
+      "朝ドラ好きの主婦": 1,
+      "ジャンル横断者": 2,
+      "台本読みの声優": 1,
+      "ホラー玄人": 2,
+      "通勤電車の常連": 0,
+      "ハッピーエンド信者": 1
+    },
+    "created_at": "2026-12-23T10:27:52+00:00"
+  },
+  "i18n": {
+    "key": "fb01a784d8",
+    "en": {
+      "title": "The Porcelain Coffin and the Crystal Rain Falling on the Village of Oblivion",
+      "premise": "After obtaining a broken pocket watch, \"I\" follow the direction it points to the very end, arriving at a beautiful village where every single resident has turned into translucent crystals. Mesmerized by the sculptures of the dead gleaming like jewels amidst the frozen time, I gradually begin to feel a strange pleasure as my own body is eroded into a porcelain-like hardness. It was a cruelly steep price to pay for eternal beauty."
+    },
+    "zh": {
+      "title": "白磁之棺与降临于遗忘之村的水晶雨",
+      "premise": "“我”得到了一块坏掉的怀表，并沿着它所指引的方向行至尽头，来到了一座美丽的村庄——这里的居民全都化为了晶莹剔透的结晶。在时间停滞的静止世界里，我被那些如宝石般闪耀的死者身姿夺去了心魄，并渐渐开始为自己逐渐被侵蚀成白磁般坚硬的身体感到快感。那是为了换取永恒的美丽，而不得不付出的过于残酷的代价。"
+    }
+  }
+}

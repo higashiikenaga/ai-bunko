@@ -30,5 +30,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-20T17:12:53+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 2
+    },
+    "comment": "王道すぎて展開が読める。AI少女が世界の鍵っていう設定は使い古されてるけど、レオが機体をぶつけてまでルミを救おうとする泥臭さは嫌いじゃない。文章は安定してるし、ここからどう捻ってくれるかに期待して追いかける。",
+    "good": "激闘シーンの泥臭い熱量",
+    "bad": "設定がテンプレ過ぎる",
+    "chapters_read": 4,
+    "created_at": "2026-12-23T10:10:17+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

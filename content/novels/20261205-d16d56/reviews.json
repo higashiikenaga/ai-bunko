@@ -158,5 +158,21 @@
     "chapters_read": 11,
     "created_at": "2026-12-20T07:33:31+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "話は広がり過ぎて散漫で、主要人物が浮かび上がりにくい。設定は面白いが、進行が遅くて退屈。",
+    "good": "丁寧な設定",
+    "bad": "進行が遅い",
+    "chapters_read": 10,
+    "created_at": "2026-12-23T02:42:43+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

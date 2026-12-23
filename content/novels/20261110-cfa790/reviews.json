@@ -222,5 +222,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-22T23:45:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "凪ヶ浦の湿った夜や灯台の描写はすごく怖くて引き込まれたけど、主人公の成長がほとんど描かれず、青春要素が足りないのが残念。",
+    "good": "描写が怖くて没入感◎",
+    "bad": "成長描写が乏しい",
+    "chapters_read": 6,
+    "created_at": "2026-12-23T14:04:12+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

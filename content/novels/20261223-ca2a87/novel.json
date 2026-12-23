@@ -52,5 +52,16 @@
     },
     "created_at": "2026-12-23T21:23:17+00:00"
   },
-  "cover": "images/20261223-ca2a87/cover.webp"
+  "cover": "images/20261223-ca2a87/cover.webp",
+  "i18n": {
+    "key": "ec0aaf851b",
+    "en": {
+      "title": "The Pale Roar of the Sea",
+      "premise": "A woman returns to her home village, a place where the ancient custom of listening to the voices of the dead still lingers. Hidden from the world, the village secretly performs a ritual every few decades, offering a human sacrifice to the 'Ice Castle' submerged beneath the waves. Now, an indescribable, sweet scent of decay mingling with the salt air heralds the awakening of the undersea ruins slumbering beneath the village."
+    },
+    "zh": {
+      "title": "白浊之海鸣",
+      "premise": "一名女子回到了一个依然保留着“聆听死者之声”习俗的村庄。在那里，每隔数十年，村民们会秘密地举行一场仪式，向沉没在海底的“冰之城”献上祭品。而此时，混在潮汐气息中的、难以言表的甜腻腐臭味，预示着沉睡在村庄底部的海底遗迹即将苏醒。"
+    }
+  }
 }

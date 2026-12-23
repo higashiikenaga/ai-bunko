@@ -254,5 +254,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-19T12:12:34+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "設定は王道で引きはあるけど、文章がAI特有のテンプレート感満載で読んでて疲れる。特に『運命の歯車は残酷に回り始める』とか『夜の帳をそのまま織り上げたかのような』とか、使い古された表現が多すぎて、感情が全然乗ってこない。もっと血の通った言葉を使えないの？",
+    "good": "設定の対比は面白い",
+    "bad": "語彙が安直で定型文すぎる",
+    "chapters_read": 4,
+    "created_at": "2026-12-23T05:35:39+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

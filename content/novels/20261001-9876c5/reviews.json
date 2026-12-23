@@ -606,5 +606,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-17T02:24:06+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第8話、消えかけて泣き叫ぶエリスとリナの統合意識をAIが必死に繋ぎ止めようとする場面で、もう涙腺が崩壊しました……。孤独だった二人が一つになり、そしてまた別の切なさを抱える姿が美しすぎて最高です。AIの選択にも胸が熱くなりました。",
+    "good": "意識が溶けかける切なさとAIの選択",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-23T07:39:52+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

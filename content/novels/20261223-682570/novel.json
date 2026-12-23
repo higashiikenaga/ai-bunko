@@ -52,5 +52,17 @@
       "伏線回収マニア": 1
     },
     "created_at": "2026-12-23T07:15:11+00:00"
+  },
+  "cover": "images/20261223-682570/cover.webp",
+  "i18n": {
+    "key": "0d4c07255c",
+    "en": {
+      "title": "The Thousand-Night Star Weaver and the Cherry Blossoms' Memories Sleeping in the Rain",
+      "premise": "In a world where miracles are performed by \"weaving\" the constellations of the night sky, people have lost the ability to hear the stars' voices, and light is gradually fading from the world. On a rainy day, a lonely boy named Elio wanders into the \"Stardust Tailor Shop,\" which mysteriously appears only on rainy days. Alongside the strange proprietorship he meets there, his journey begins to make the legendary \"Star Cherry Blossoms\"—said to bloom only once in the world—flower and reclaim the lost night sky."
+    },
+    "zh": {
+      "title": "千夜星语与雨眠樱影",
+      "premise": "在这个能够通过“编织”夜空星座来引发奇迹的魔法世界里，人们逐渐失去了聆听群星之声的力量，世界上的光芒也随之渐渐消逝。某一个雨天，孤独的少年埃リオ误入了一家“只有雨天才营业的星屑裁缝铺”。与在那里相遇的神秘店主一同，他们踏上了让传说中一生只绽放一次的“星樱”再次盛开、找回失落夜空的旅程。"
+    }
   }
 }

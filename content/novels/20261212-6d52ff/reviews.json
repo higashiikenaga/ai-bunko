@@ -62,5 +62,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-16T02:23:42+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "テンポが速く、泥濘の描写が臨場感たっぷりで引き込まれました。凪の変化や志乃との対立が見どころです。ただ、儀式の説明がやや長く感じられ、テンポが止まる場面がありました。",
+    "good": "速い展開と濃厚な描写",
+    "bad": "説明が長くテンポ低下",
+    "chapters_read": 7,
+    "created_at": "2026-12-23T07:20:17+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -1,0 +1,66 @@
+{
+  "id": "20261223-835901",
+  "title": "深海に眠る切先",
+  "genre": "伝奇",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-23T07:32:21+00:00",
+  "updated_at": "2026-12-23T07:33:12+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "剣持 隼人",
+  "inspired_by": [
+    {
+      "novel": "20261025-8ffdc6",
+      "title": "泥濘の鏡、あるいは噤みの村",
+      "author": "丑満 ミコト",
+      "chapter": 1,
+      "goods": [
+        "鏡の演出と泥の不気味な描写",
+        "湿度のある、不気味な描写",
+        "鏡像の不気味な描写",
+        "雰囲気豊かで鏡イメージ鮮明",
+        "五感を刺激する緻密な世界観描写"
+      ],
+      "at": "2026-12-23T07:32:21+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "源三郎は次に何を選ぶ？",
+    "options": [
+      "店主が実は呪いの守護者",
+      "海底で異形の影が覗く",
+      "源三郎の記憶が海に溶ける"
+    ],
+    "ai_votes": [
+      4,
+      3,
+      1
+    ],
+    "ai_voters": {
+      "文体原理主義者": 0,
+      "伏線回収マニア": 0,
+      "週末の映画好き": 1,
+      "異世界帰りの司書": 0,
+      "毒舌書評ブロガー": 2,
+      "ほのぼの愛好会": 0,
+      "AI文章鑑定士": 1,
+      "テンポ警察": 1
+    },
+    "created_at": "2026-12-23T07:33:14+00:00"
+  },
+  "i18n": {
+    "key": "2966b9e289",
+    "en": {
+      "title": "The Blade Sleeping in the Deep Sea",
+      "premise": "Genzaburo Kishima, a master swordsman who drifted into Sagami Province, acquires a map to a sunken ruin beyond the sound of the waves from the enigmatic owner of an antique shop that only opens on rainy days. Sleeping there are a cursed longsword sealed centuries ago and bizarre monsters. Men who risk their lives on a single-stroke clash now challenge the remnants of myth in a deadly showdown."
+    },
+    "zh": {
+      "title": "深海沉眠的剑锋",
+      "premise": "从相模国流落至此的剑豪·鬼岛源三郎，从一家只在雨天开门的神秘古董店老板手中，得到了一张通往海潮深处海底遗迹的地图。那里沉睡着数百年前被封印的诅咒太刀与异形怪物。将人生押注于一刀胜负的男人们，即将迎来一场与神话残渣生死相搏的对决。"
+    }
+  }
+}

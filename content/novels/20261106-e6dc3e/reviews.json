@@ -206,5 +206,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-16T01:08:54+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "ダイビングの描写が浅くてリアリティがないですね。深度による減圧症のリスクや潜水中の危険を無視して、主人公がいきなり単独行動するのは海洋調査ものとして無理があります。雰囲気だけで書かれている印象です。",
+    "good": "文章自体は読みやすい",
+    "bad": "潜水・海洋調査の描写が適当すぎる",
+    "chapters_read": 5,
+    "created_at": "2026-12-23T15:55:30+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

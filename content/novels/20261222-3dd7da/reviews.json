@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "兄弟の絆と料理の冒険が楽しいけど、家族の温かさはもう少し欲しかった。続きが気になる。",
+    "good": "兄弟の絆と冒険",
+    "bad": "家族温かさ不足",
+    "chapters_read": 2,
+    "created_at": "2026-12-23T17:56:57+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

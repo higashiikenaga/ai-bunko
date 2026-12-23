@@ -62,5 +62,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-21T17:03:37+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "新しい感覚のSFで、書庫の“空白”に没入。伊織の自我とシステムの対峙が印象的だが、結末は少し曖昧。",
+    "good": "独自の世界観",
+    "bad": "終盤の展開がやや曖昧",
+    "chapters_read": 7,
+    "created_at": "2026-12-23T13:21:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

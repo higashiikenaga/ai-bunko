@@ -94,5 +94,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-19T14:42:29+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "潮鳴りの告解は、海の呪いを背景にしたサスペンス。波のリズムが真実を暴くが、主人公の成長過程が薄く残る。それでも、海の音と恐怖が読者を引き込み、謎解きの緊張感は高い。",
+    "good": "独創的設定と緊張感",
+    "bad": "成長描写不足",
+    "chapters_read": 3,
+    "created_at": "2026-12-23T13:24:16+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -142,5 +142,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-19T22:37:55+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "第7話の描写が特に魅力的で、蒸気舟と苔の光景が目に浮かぶよう。キャラの内面描写も丁寧で感情移入しやすいです。全体的に世界観が緻密で、蒸気と自然が融合した雰囲気が新鮮です。",
+    "good": "蒸気と自然の描写が秀逸",
+    "bad": "中盤の展開がやや冗長",
+    "chapters_read": 8,
+    "created_at": "2026-12-23T10:51:55+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

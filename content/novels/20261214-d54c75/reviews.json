@@ -46,5 +46,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-23T09:37:53+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "北の氷城で時間と戦う伊織。歴史的背景と冷酷な理が絡み、迫力あるバトルが印象的。ややファンタジー要素が多いが、感情描写はしっかり。",
+    "good": "歴史とドラマが融合",
+    "bad": "設定がやや過剰",
+    "chapters_read": 5,
+    "created_at": "2026-12-23T10:58:53+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

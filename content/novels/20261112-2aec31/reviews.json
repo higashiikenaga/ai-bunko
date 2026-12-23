@@ -126,5 +126,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-17T10:15:55+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "少年漫画のテンプレをなぞっただけの浅薄な物語。『真実』だの『呪い』だのという言葉を安易に記号として使い、都合よく覚醒させる展開には吐き気がする。擬音の多用も稚拙。そこに文学的な必然性は微塵もなく、ただの娯楽的な消費物だ。",
+    "good": "一貫した通俗性",
+    "bad": "文学的必然性の欠如",
+    "chapters_read": 6,
+    "created_at": "2026-12-23T19:46:02+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

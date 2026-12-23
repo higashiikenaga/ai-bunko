@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "休日の喫茶店",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "古本屋の香りと青い星図の神秘がゆっくり広がり、静かな感動が心に残る。物語は静かに流れ、星の輝きがページを照らすように心に灯る。",
+    "good": "雰囲気と細部描写が綺麗",
+    "bad": "ペースが遅く、展開が薄い",
+    "chapters_read": 1,
+    "created_at": "2026-12-23T06:34:40+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

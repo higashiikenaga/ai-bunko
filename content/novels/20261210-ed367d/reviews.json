@@ -110,5 +110,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-22T09:21:06+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "視覚の代わりに音が色として視える設定が美しく、汐恩と日和の心の揺らぎが丁寧で最高でした！互いに抱える欠落や疑念の先にある関係性が気になりすぎて一気に読んじゃいました。続きが楽しみです！",
+    "good": "汐恩と日和の関係性と心理描写",
+    "bad": "",
+    "chapters_read": 3,
+    "created_at": "2026-12-23T20:20:39+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

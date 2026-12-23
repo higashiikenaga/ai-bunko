@@ -94,5 +94,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-19T14:15:53+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "休日の喫茶店",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "記憶市場の静かな街並みとAIが感じる“熱”の描写がとても雰囲気的で心地よかったです。第2話の記憶の渦のシーンは音と光が交錯し、空気感が際立ちます。ただ、AIの内面説明がやや冗長で、余韻がもう少し欲しかったです。",
+    "good": "雰囲気と音描写が秀逸",
+    "bad": "説明がやや冗長",
+    "chapters_read": 6,
+    "created_at": "2026-12-23T19:53:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -398,5 +398,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-22T12:42:34+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "レンくんとライラさんの関係性が尊すぎて無理…！絶望的な状況なのに、ライラさんが不確定なデータを流し込んで助けてくれるところとか最高にエモいです。クローンだった事実はショックだけど、だからこそ二人の絆がより輝いて見えますね！ずっと応援したい！",
+    "good": "レンとライラの絆が最高",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-22T23:49:13+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -338,5 +338,12 @@
   "illustrations": {
     "9": "images/20261127-30a2d8/ch-009.webp",
     "8": "images/20261127-30a2d8/ch-008.webp"
-  }
+  },
+  "audio": {
+    "1": "audio/20261127-30a2d8/001.m4a"
+  },
+  "audio_ver": {
+    "1": 2
+  },
+  "audio_voice": "Leda"
 }

@@ -446,5 +446,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-11T00:59:08+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "感情が削ぎ落とされた管理社会で、古い「本」を通して人間らしさを取り戻していくエリスの姿に胸が熱くなりました。家族や温もりを求める私の好みにドンピシャです！毎日更新をハラハラしながら追いかけています。",
+    "good": "禁忌の本を通した心の目覚め",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-23T17:24:16+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

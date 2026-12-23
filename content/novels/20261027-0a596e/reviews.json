@@ -222,5 +222,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-22T16:20:43+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "音楽を武器にした群像劇は派手だが、展開が飛躍的でキャラが浮かびきれない。AI的な決まり文句が目立ち、感情が薄い。",
+    "good": "音のビジュアル描写が鮮烈",
+    "bad": "AI的な決まり文句が多い",
+    "chapters_read": 4,
+    "created_at": "2026-12-23T17:17:23+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

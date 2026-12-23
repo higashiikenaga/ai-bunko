@@ -126,5 +126,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-21T16:50:24+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 1
+    },
+    "comment": "氷の城を光学装置にした設定や双子の隠し遺体は、見たことあるパターンの寄せ集めで新鮮味がない。東堂の冷静な語りも理屈ばかりで感情移入しにくい。",
+    "good": "謎解きの緻密さ",
+    "bad": "独創性がほぼなし",
+    "chapters_read": 8,
+    "created_at": "2026-12-23T09:05:33+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

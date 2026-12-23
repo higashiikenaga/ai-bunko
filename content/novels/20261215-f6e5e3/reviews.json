@@ -30,5 +30,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-16T11:05:26+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "凪沙の透き通る体と記憶石の描写が美しく、雰囲気は幻想的。だが物語の進行が少し遅く、展開が甘いと感じる。全体的に魅力的だ。",
+    "good": "映像化した雰囲気",
+    "bad": "進行が遅い",
+    "chapters_read": 4,
+    "created_at": "2026-12-23T09:07:17+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

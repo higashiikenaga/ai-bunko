@@ -622,5 +622,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-16T08:43:46+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 3
+    },
+    "comment": "設定や伝奇的な雰囲気は良かったのに、終盤で同じセリフや地の文が何度もループする致命的な文章の不備があり、せっかくの心理描写や緊迫感が台無しになってしまった。非常にもったいない。",
+    "good": "不穏な村と伝奇の設定",
+    "bad": "同じ文章の異常なループ",
+    "chapters_read": 9,
+    "created_at": "2026-12-23T12:10:37+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

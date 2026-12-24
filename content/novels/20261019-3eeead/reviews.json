@@ -222,5 +222,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-19T09:45:24+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "休日の喫茶店",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "江戸の長屋の匂いや灯りが目に浮かび、兄弟の再会シーンは緊張感と温かさが交錯していて心地よかったです。ただ、展開がやや急ぎすぎる感じがありました。",
+    "good": "江戸の空気感と兄弟の対比が秀逸",
+    "bad": "展開が急ぎすぎる",
+    "chapters_read": 6,
+    "created_at": "2026-12-24T06:17:33+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

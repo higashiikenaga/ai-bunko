@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-24T05:41:40+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "音と蒸気が織りなすスチームパンクの世界観が魅力的です。特に第6話で記憶の雨を不完全な歌で浄化する場面は、人間ドラマと設定の融合が見事で引き込まれました。",
+    "good": "音と蒸気が融合した独特の世界観",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-24T06:28:52+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

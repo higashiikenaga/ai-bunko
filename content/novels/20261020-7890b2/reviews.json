@@ -270,5 +270,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-23T05:35:39+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "嘘が礼節の世界で真実を語るセラフィナとアルリックの関係に引き込まれたが、語り口が重くて臨場感が薄い。",
+    "good": "独創的な設定と緊迫感",
+    "bad": "説明が多く会話が不自然",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T01:34:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

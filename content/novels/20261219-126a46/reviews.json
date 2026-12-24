@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-20T19:22:18+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝活読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "朝の読書にぴったりな、薄暗いアパートと“属性喪失”の謎が胸に残ります。木島さんの語り口と白黒猫の導きが印象的で、怖さと哀しみが程よく混ざっていました。",
+    "good": "独創的な設定と雰囲気",
+    "bad": "キャラの掘り下げ不足",
+    "chapters_read": 1,
+    "created_at": "2026-12-24T01:32:45+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

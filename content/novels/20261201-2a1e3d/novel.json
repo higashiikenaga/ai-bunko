@@ -260,10 +260,12 @@
   "completed_at": "2026-12-09T05:40:48+00:00",
   "sequel_id": "20261209-f467db",
   "audio": {
-    "1": "audio/20261201-2a1e3d/001.m4a"
+    "1": "audio/20261201-2a1e3d/001.m4a",
+    "2": "audio/20261201-2a1e3d/002.m4a"
   },
   "audio_ver": {
-    "1": 2
+    "1": 2,
+    "2": 2
   },
   "audio_voice": "Charon"
 }

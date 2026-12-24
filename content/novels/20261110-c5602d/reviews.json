@@ -190,5 +190,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-20T06:38:21+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元編集者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "善意が勘違いされる設定は斬新だが、里奈や武田の過剰な演出がギャグに偏りすぎて、物語の深みが全く感じられません。読者の共感を呼ぶ余地がほとんどありません。",
+    "good": "設定は斬新",
+    "bad": "ギャグが過剰で深みなし",
+    "chapters_read": 9,
+    "created_at": "2026-12-24T00:48:03+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -35,5 +35,16 @@
     },
     "created_at": "2026-12-24T00:20:18+00:00"
   },
-  "cover": "images/20261224-50b637/cover.webp"
+  "cover": "images/20261224-50b637/cover.webp",
+  "i18n": {
+    "key": "071ab4a7e6",
+    "en": {
+      "title": "The Thin-Ice Celestial Sphere and the Taxidermied Second Hand",
+      "premise": "A city ruled by the mad desire to preserve beautiful things for eternity. As a \"tuner\" who transforms living humans into supreme jewels, the protagonist crystallizes fragile lives. One day, a girl clutching a stopped pocket watch arrives on a flying ship. The protagonist attempts to turn her into the \"ultimate specimen,\" but as the definition of beauty collapses, a cruel truth is revealed."
+    },
+    "zh": {
+      "title": "薄冰的天球与被做成标本的秒针",
+      "premise": "一座被“渴望将美丽之物永远定格”的狂热欲望所支配的城市。主角作为能将活人化作至高宝石的“调律师”，将脆弱的生命结晶化。某天，一个怀抱静止怀表的少女乘着飞船造访，主角试图将她变成“究极标本”，然而美的定义却轰然崩塌，露出了残酷的真相。"
+    }
+  }
 }

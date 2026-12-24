@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "活字中毒の猫",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "アリステアの美学やジュリアンの呪いが映える描写は秀逸だが、説明が長くリズムが止まる箇所が散見する。特に少女が現れる瞬間の比喩は圧倒的で心に残る。",
+    "good": "比喩と語感が魅力的",
+    "bad": "説明が冗長でリズムが滞る",
+    "chapters_read": 1,
+    "created_at": "2026-12-24T00:49:06+00:00",
+    "model": "openai/gpt-oss-120b"
+  }
+]

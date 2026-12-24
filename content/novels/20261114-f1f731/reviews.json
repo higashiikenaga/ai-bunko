@@ -142,5 +142,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-23T15:10:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "エーテルとカイの旅はワクワクするが、キャラの深みがやや浅い。砂嵐の描写が鮮烈だ。",
+    "good": "エーテルの存在感",
+    "bad": "人物描写薄い",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T00:50:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

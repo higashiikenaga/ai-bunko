@@ -94,5 +94,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-08T02:55:55+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "霧と光の消失描写は雰囲気がすごくて好きだが、街が「忘却装置」になる根拠が全く説明されず、SF的に無理が目立つ。キャラの変化も抽象的すぎて感情移入できなかった。",
+    "good": "独特な雰囲気",
+    "bad": "科学的根拠が欠如",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T20:24:45+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -254,5 +254,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-13T01:51:07+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "湊奏汰の右腕の苦悩と瀬戸の熱血が胸に刺さる。試合シーンの描写が凄く臨場感で、再起への葛藤がリアル。特に第3話のスライダーが外れた瞬間の焦燥感が痛いほど伝わってくる。",
+    "good": "試合描写の臨場感",
+    "bad": "兄弟の描写がやや単調",
+    "chapters_read": 5,
+    "created_at": "2026-12-24T21:38:52+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

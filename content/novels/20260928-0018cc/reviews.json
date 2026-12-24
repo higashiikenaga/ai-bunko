@@ -846,5 +846,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-19T23:34:36+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "ストーリーは平坦で、人物も薄っぺら。文章は冗長で比喩が多すぎる。全体的に味気ない。もう一歩踏み込んだ感情描写が欲しかった。",
+    "good": "直接的な構成",
+    "bad": "過剰な比喩",
+    "chapters_read": 8,
+    "created_at": "2026-12-24T21:42:41+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

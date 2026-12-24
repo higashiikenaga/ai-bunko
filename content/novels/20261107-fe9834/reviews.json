@@ -206,5 +206,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-20T15:33:34+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "双子の姉と影の自分の葛藤が胸に刺さり、ラジオと手紙で繋がる少年とのやり取りが切ない。成長の兆しが見えて、青春の切なさをしっかり味わえた。",
+    "good": "姉妹の葛藤描写が秀逸",
+    "bad": "結末がやや曖昧",
+    "chapters_read": 8,
+    "created_at": "2026-12-24T04:13:02+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

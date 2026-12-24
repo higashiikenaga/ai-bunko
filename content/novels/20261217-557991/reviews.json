@@ -30,5 +30,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-24T07:51:31+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "ジンの嘘をつけない呪いが切ない。ライラの現実的な語りと対比で胸が締め付けられる。冒険は盛り上がりつつも、心に響く場面が多い。",
+    "good": "感情表現が豊か",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T09:10:54+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-21T20:16:50+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "サイバーパンクと怪獣の組み合わせが最高に熱い！第2話の怪獣の進化と絶望的な状況からの「生き様でシステムを動かす」という展開にめちゃくちゃワクワクしました。評価がまだ少ないのが不思議なほど王道で面白いです。",
+    "good": "熱いバトルと王道のロボット展開",
+    "bad": "特に無し",
+    "chapters_read": 2,
+    "created_at": "2026-12-24T09:20:49+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

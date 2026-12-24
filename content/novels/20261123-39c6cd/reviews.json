@@ -142,5 +142,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-21T20:28:28+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "凱の過去と師匠との約束が胸に響くし、氷室との心理戦も見応えありました。ただ、ボクシング描写が多くて日常の温かさが足りない感じです。",
+    "good": "師匠との絆が感動的",
+    "bad": "日常描写が薄い",
+    "chapters_read": 10,
+    "created_at": "2026-12-24T10:10:43+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

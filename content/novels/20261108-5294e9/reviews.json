@@ -222,5 +222,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-22T10:59:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "カイとサクラの掛け合いが光るし、桜の丘のビジュアルは圧倒的。だけど歴史的な考証感がほとんどなく、雰囲気がやや薄い。それでも先が気になる展開で、続きが待ち遠しい。",
+    "good": "世界観と桜描写が秀逸",
+    "bad": "歴史的裏付け不足",
+    "chapters_read": 7,
+    "created_at": "2026-12-24T10:11:45+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

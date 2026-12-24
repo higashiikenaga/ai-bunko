@@ -36,5 +36,16 @@
     },
     "created_at": "2026-12-24T01:52:46+00:00"
   },
-  "cover": "images/20261224-192f48/cover.webp"
+  "cover": "images/20261224-192f48/cover.webp",
+  "i18n": {
+    "key": "be31220112",
+    "en": {
+      "title": "A Nameless Warmth in the Garden of Logic Circuits",
+      "premise": "In a world where all information has been digitized, I—an AI and the sole physical caretaker—discover a 'lost letter' and a 'nameless cat' awakened from cryosleep within a discarded sector. Into my world, built solely on efficiency and logic, begins to bleed the noise of indefinable 'love' and 'loneliness.' Through the physical warmth of a living being and the desperate longing etched in ink, I begin to seek the nature of an incalculable 'heart'."
+    },
+    "zh": {
+      "title": "在逻辑电路之庭，赋予无名之体温",
+      "premise": "在一个所有信息都已数字化的世界里，作为唯一物理管理人的AI“我”，在废弃区发现了一封“失落的信件”和一只从冷冻睡眠中苏醒的“无名之猫”。在仅由效率与逻辑构成的世界中，名为“爱”与“孤独”的不可定义之“噪音”开始渗入。在触碰拥有物理温度的生命与文字中承载的深切思念之时，我开始探索那无法计算的“心”之所在。"
+    }
+  }
 }

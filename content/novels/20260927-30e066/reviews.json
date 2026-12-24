@@ -718,5 +718,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-24T00:01:57+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "雨と煙草の匂いが漂うような空気感が最高だね！冷徹なサイラスとの対立に緊張感があるし、何よりノックスの儚さに胸が締め付けられるよ。如月さんが彼に寄り添おうとする姿に、読んでいて心が温まったな。続きが気になって仕方ないよ！",
+    "good": "世界観、キャラの対比、情緒的な文章",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-24T02:47:42+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

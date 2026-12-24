@@ -382,5 +382,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-20T20:49:03+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "レンの正直な呪いが引き起こす激しいバスケバトルは、仲間との絆と絶望を突き抜く展開が爽快。特に『絶望のヴォイド』のシーンは胸熱だったが、説明がやや多くてテンポが落ちるところも。",
+    "good": "ヴォイドの戦闘が熱い",
+    "bad": "説明が長くテンポ低下",
+    "chapters_read": 7,
+    "created_at": "2026-12-24T02:19:49+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

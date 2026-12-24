@@ -446,5 +446,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-23T23:26:55+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "日常のおでんと仲間の温かさが光る一方、霧と闇の要素がちょっと重い。八五郎の頑固さと源三の過去が絡み合う、心に残る雰囲気だ。",
+    "good": "温かい日常と人情",
+    "bad": "やや暗い展開がある",
+    "chapters_read": 8,
+    "created_at": "2026-12-24T07:53:16+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

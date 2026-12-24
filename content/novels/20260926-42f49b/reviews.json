@@ -814,5 +814,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-10T23:53:21+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "Renの熱意はぶっ張るが動機が曖昧。データ怪獣の設定は斬新だが、感情描写が浅く、世界観が散漫。全体としては楽しめるが、深みが足りない。",
+    "good": "データ怪獣の斬新さ",
+    "bad": "動機と心の描写が浅い",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T07:47:30+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

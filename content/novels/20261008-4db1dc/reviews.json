@@ -542,5 +542,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-23T03:50:12+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "休日の喫茶店",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "忘却の地下図書館や深淵の描写がとても雰囲気的で心に染みました。エルヴィンとノアの絆が静かに揺れ、読んでいて時間がゆっくり流れる感覚が好きです。",
+    "good": "雰囲気と世界観が秀逸",
+    "bad": "展開がやや冗長",
+    "chapters_read": 10,
+    "created_at": "2026-12-24T14:45:58+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

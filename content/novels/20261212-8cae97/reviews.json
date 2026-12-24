@@ -110,5 +110,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-23T13:24:16+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "つらい過去が明らかになる切ない展開だけど、第4話でかおるちゃんと再会できたのがすごく感動的！このままみんなが救われて本当の幸せを見つけられると信じて、最後まで全力で応援しながら読みます！",
+    "good": "かおるちゃんとの再会に希望があること",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T15:03:27+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

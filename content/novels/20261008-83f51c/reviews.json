@@ -414,5 +414,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-22T23:49:13+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "全体的にサイバーパンクの典型的設定を踏襲しているが、比喩や説明が多く、テンプレート感が残る。データの流れやコードの描写は斬新だが、人物像に深みが足りない。",
+    "good": "斬新なコード概念",
+    "bad": "比喩と説明が多い",
+    "chapters_read": 8,
+    "created_at": "2026-12-24T15:56:29+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

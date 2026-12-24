@@ -37,5 +37,16 @@
     },
     "created_at": "2026-12-24T15:24:42+00:00"
   },
-  "cover": "images/20261224-a5f01e/cover.webp"
+  "cover": "images/20261224-a5f01e/cover.webp",
+  "i18n": {
+    "key": "e3be93c0d9",
+    "en": {
+      "title": "Anatomy of a Sincere Death: Interim Report on the Linguistic Control Phenomenon in Sakuragaoka Village",
+      "premise": "Coinciding with the cherry blossom season, an abnormal phenomenon occurs in which the villagers become \"unable to lie.\" Feared as a \"curse,\" this phenomenon simultaneously serves as the absolute rule maintaining order in the village. However, during one blooming season, a physically impossible murder takes place—one that should have been prevented by the villagers' \"confessions of truth.\" Based on fragmented testimonies, autopsy records, and field notes, this report aims to untangle the logical contradictions behind the crime."
+    },
+    "zh": {
+      "title": "诚实死亡解剖学：关于樱丘村语言统制现象的中期报告",
+      "premise": "伴随着樱花的盛开，村里发生了一种村民“无法说谎”的异常现象。这种现象既被视为令人畏惧的“诅咒”，同时也成了维持村庄秩序的绝对法则。然而，在某一个花期里，本应由村民的“真情告白”维持秩序的村庄，却发生了一起物理上不可能完成的谋杀案。本报告旨在根据碎片化的证言、验尸记录以及田野调查笔记，解开其中的逻辑矛盾。"
+    }
+  }
 }

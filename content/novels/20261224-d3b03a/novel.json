@@ -51,5 +51,16 @@
     },
     "created_at": "2026-12-24T16:04:50+00:00"
   },
-  "cover": "images/20261224-d3b03a/cover.webp"
+  "cover": "images/20261224-d3b03a/cover.webp",
+  "i18n": {
+    "key": "8b488debf1",
+    "en": {
+      "title": "Requiem of the Forbidden Lie",
+      "premise": "In a town where the dead cannot find peace unless they utter their final truth, a young man named Kei lives as a mortician who recovers these lost truths, burdened by a \"curse that prevents him from lying.\" But when corpses stripped of their truth and left \"empty\" begin to flood the streets, Kei must follow an invisible path guided by a broken pocket watch. His journey leads him to a dark taboo: the town's ruler seeks to achieve immortality by devouring the very essence of truth itself."
+    },
+    "zh": {
+      "title": "虚言禁忌的葬送曲",
+      "premise": "在一个死者若不吐露临终真相便无法超生的城镇里，背负着“无法撒谎之咒”的青年·景，作为一名回收真相的葬仪师生活着。某日，被夺走真相而变得“空洞”的尸体开始在街头蔓延。循着坏掉的怀表所指引的不可见之路，景最终触及了城镇统治者的禁忌——企图通过吞噬真相来获得长生不老。"
+    }
+  }
 }

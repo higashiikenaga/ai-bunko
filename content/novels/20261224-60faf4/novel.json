@@ -35,5 +35,17 @@
       "設定考証班": 0
     },
     "created_at": "2026-12-24T16:23:11+00:00"
+  },
+  "cover": "images/20261224-60faf4/cover.webp",
+  "i18n": {
+    "key": "d5f1f1a123",
+    "en": {
+      "title": "The Steam-Bird of the Brass Tree",
+      "premise": "In a workshop district echoing with the heartbeat of steam engines, an old craftsman named Wolf spends his days crafting ageless mechanical birds. One day, amidst the wreckage of a fallen airship, he discovers an archaic gear core containing the lost \"memories of the seasons.\" This core is the key to awakening a colossal cherry blossom tree slumbering beneath the city and restarting the flow of time for the world. With the smoke of chimneys and the tolling of bells at their backs, a band of rugged men set their course for the unknown sea of clouds."
+    },
+    "zh": {
+      "title": "黄铜树的汽罐鸟",
+      "premise": "在蒸汽机心跳回响的工坊街，老匠人沃尔夫始终在制作着永不老去的机械小鸟。某日，他在穿梭于天空的蒸汽船残骸中，发现了一个封印着失落的“季节记忆”的旧式齿轮核。那是启动沉睡在城市底部的巨大樱花树、让世界时间重新流动的关键。粗犷的男人们背负着烟囱的浓烟与钟声，将舵向未知的云海转去。"
+    }
   }
 }

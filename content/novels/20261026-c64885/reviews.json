@@ -398,5 +398,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-19T13:32:57+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "感情をデータ化したサーバーというアイデアは斬新で、月食の記憶が揺れる場面が印象的。ただ、展開がやや散漫で結末に至るまでにもう少し緊張感が欲しかった。",
+    "good": "感情データのイメージが鮮明",
+    "bad": "結末が曖昧で満足感不足",
+    "chapters_read": 10,
+    "created_at": "2026-12-24T16:34:07+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

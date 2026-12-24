@@ -110,5 +110,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-13T06:51:18+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ホラー夜更かし勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "他者の絶望の記憶を買い集めるライバルの設定が、ジワジワと背筋が凍るような不気味さがあって良かった。こけおどしじゃない恐怖の出し方が好み。",
+    "good": "記憶を買い集める不気味な設定",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-24T21:32:53+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

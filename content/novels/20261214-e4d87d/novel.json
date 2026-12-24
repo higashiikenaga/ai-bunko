@@ -383,7 +383,8 @@
   },
   "cover": "images/20261214-e4d87d/cover.webp",
   "illustrations": {
-    "1": "images/20261214-e4d87d/ch-001.webp"
+    "1": "images/20261214-e4d87d/ch-001.webp",
+    "10": "images/20261214-e4d87d/ch-010.webp"
   },
   "completed_at": "2026-12-19T22:26:28+00:00"
 }

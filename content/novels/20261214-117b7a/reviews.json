@@ -46,5 +46,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-23T07:37:28+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "深夜に読んだらエモすぎて本気で泣きそうになった！意識ダイブからの怒涛の展開にめちゃくちゃ盛り上がったし、翠ちゃんが切なすぎる……。自然と機械が溶け合う描写が幻想的で、一気に最後まで駆け抜けちゃいました！",
+    "good": "怒涛の意識ダイブ展開",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-24T03:59:18+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

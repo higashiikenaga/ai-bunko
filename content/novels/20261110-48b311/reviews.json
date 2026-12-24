@@ -158,5 +158,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-19T11:35:49+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "歴史モノかと思ったら、記憶の檻とか観測者とか、SFっぽい設定が盛り盛りでワクワクします！カイエンさんのミステリアスな感じとルシアンの軽さがいいバランス。難しい理屈抜きに、この世界観の不思議な感じに惹かれました。続きが気になりすぎて夜も眠れません！",
+    "good": "歴史×SF的な不思議な世界観",
+    "bad": "序盤の展開が少し急ぎ気味",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T14:03:29+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

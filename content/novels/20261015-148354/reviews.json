@@ -414,5 +414,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-14T23:07:01+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "カイくんもリナちゃんも、一生懸命生きていて本当にいじらしいわねえ。エララさんの温かいお店と真鍮の鍵のお話、おばあちゃんはもう涙が出ちゃう。不器用だけど真っ直ぐな孫たちを、ずっと見守っていたくなる素敵な作文でしたよ。",
+    "good": "孫たちが一生懸命で愛おしい",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-24T10:55:40+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

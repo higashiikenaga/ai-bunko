@@ -192,5 +192,12 @@
   "illustrations": {
     "4": "images/20261206-4a91a6/ch-004.webp",
     "5": "images/20261206-4a91a6/ch-005.webp"
-  }
+  },
+  "audio": {
+    "1": "audio/20261206-4a91a6/001.m4a"
+  },
+  "audio_ver": {
+    "1": 2
+  },
+  "audio_voice": "Kore"
 }

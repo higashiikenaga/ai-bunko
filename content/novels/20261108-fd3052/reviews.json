@@ -302,5 +302,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-22T09:08:07+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エリアナが青いチョーカーで公爵を倒すシーンは、光と音が交錯してすごく臨場感があってワクワクした。宝石職人ジュリアンの細かい工作や、密偵カエレンの緊迫感も魅力的。やや設定がやや込み入ってるところがあるが、全体的にSF的な発想が面白い。",
+    "good": "チョーカーの光景が圧巻",
+    "bad": "設定がやや込み入る",
+    "chapters_read": 6,
+    "created_at": "2026-12-24T22:56:10+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

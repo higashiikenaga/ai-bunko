@@ -30,5 +30,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-24T18:17:46+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "古本屋と双子の掛け合いは微笑ましいし、正体不明の箱や図面の謎解きが面白い。ただ、序盤の説明が長くてテンポがやや停滞するのが残念です。",
+    "good": "謎解きが楽しい",
+    "bad": "導入が冗長",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T22:53:47+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

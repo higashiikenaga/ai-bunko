@@ -206,5 +206,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-17T22:03:08+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "深夜に読むとテンション爆上がりする勢いと絶望感がたまらん！ゴミ溜めみたいな世界で「青い空」の絵本に出会うシーン、胸が熱くなりすぎて寝られなくなった。泥臭いサバイバルから巨大なシステムに挑む展開が最高です！",
+    "good": "圧倒的な熱量と勢いのある展開",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-24T19:29:28+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

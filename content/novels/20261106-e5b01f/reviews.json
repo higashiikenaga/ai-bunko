@@ -206,5 +206,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-20T01:00:19+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "サイラスが義手で世界の鼓動を感じるシーンは映像的に面白いが、音響で電磁パルスを打ち消す設定は全く無理。エレーナの冷徹さは光るが感情移入しにくい。文体は硬く、独創性はあるがリアリティ欠如が目立つ。",
+    "good": "映像的シーンは魅力的",
+    "bad": "設定の科学的根拠が全くない",
+    "chapters_read": 8,
+    "created_at": "2026-12-23T23:55:47+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

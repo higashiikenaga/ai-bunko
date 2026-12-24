@@ -142,5 +142,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-12T07:37:27+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "AIのノアが人間の矛盾した感情に触れ、システムエラーを越えて痛みを受け入れていく過程が本当に尊くて胸が熱くなりました！久遠先生、最高のエモーショナルSFをありがとうございます。ノアの伸び代と未来を全力で応援しています！",
+    "good": "AIが感情を獲得するドラマの美しさ",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-24T05:11:36+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

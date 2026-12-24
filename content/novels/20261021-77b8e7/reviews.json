@@ -430,5 +430,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-20T22:49:22+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "最高だった！機械を限界まで追い込むカイルの熱いエンジニア魂と、仲間を信じる王道展開が本当に胸アツ。ピンチからの逆転劇にしびれました。ルナとの絆も美しくて次巻が待ちきれない！",
+    "good": "カイルの熱いエンジニア魂",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-24T05:20:33+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

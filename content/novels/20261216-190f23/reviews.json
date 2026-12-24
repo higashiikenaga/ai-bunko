@@ -62,5 +62,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-21T21:45:27+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "毒舌書評ブロガー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "SNSやインフルエンサーの炎上構造をホラーに絡めた現代的な設定は面白い。ただ、サキとの会話説明がややスピーディすぎて、恐怖のグラデーションが薄味になっているのが惜しい。第4話の自己犠牲展開も既視感があるかな。",
+    "good": "SNSの拡散を怪異の原動力にする着眼点",
+    "bad": "説明ゼリフが多くて恐怖が削がれる点",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T13:16:54+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

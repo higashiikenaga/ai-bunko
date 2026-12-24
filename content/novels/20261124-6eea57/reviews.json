@@ -142,5 +142,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-23T21:24:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "星辰とラジオの不思議な組み合わせで、空想的な世界が広がる。語り口はやや重いが雰囲気は魅力的。冒頭の空白化現象が印象的。",
+    "good": "雰囲気が高い",
+    "bad": "語り口が重い",
+    "chapters_read": 5,
+    "created_at": "2026-12-24T11:38:34+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

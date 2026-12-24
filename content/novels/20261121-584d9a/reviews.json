@@ -318,5 +318,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-21T15:30:16+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "カイが恐怖の震えを推進力に変える瞬間は迫力があるが、心の葛藤や内面の揺れが薄く、読者の共感が十分に得られない。",
+    "good": "震えを推進力に変える独創的設定",
+    "bad": "感情描写が薄い",
+    "chapters_read": 10,
+    "created_at": "2026-12-24T11:37:32+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

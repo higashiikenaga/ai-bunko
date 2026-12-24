@@ -34,5 +34,17 @@
       "毒舌書評ブロガー": 0
     },
     "created_at": "2026-12-24T08:14:46+00:00"
+  },
+  "cover": "images/20261224-7309a0/cover.webp",
+  "i18n": {
+    "key": "9299057213",
+    "en": {
+      "title": "The Star-Gazer's Ball and the Silver-Stitched Star Map",
+      "premise": "Elara, the daughter of a fallen noble house, lived a quiet life in hiding, working in a secondhand bookstore in a corner of the city. Her world changes when she discovers a rare volume containing a forbidden star map—one that predicts the very collapse of the Empire. An encounter with the mysterious Duke Leopold draws her away from her solitude and into a world of opulent balls and swirling court intrigues. Clad in a dress of silver embroidery, Elara steps into a labyrinth of love and a harsh destiny guided by the stars."
+    },
+    "zh": {
+      "title": "星咏之舞会与银丝绣成的星图",
+      "premise": "没落名门之女埃拉拉，在城市角落的一家旧书店中，过着隐姓埋名的平静生活。某日，她在的一本稀有古籍中发现了一幅被视为禁忌的古老星图，并意识到其中记载着预言帝国崩塌的图样。与神秘公爵利奥波德的邂逅，将她卷入了绚烂豪华的舞会以及阴谋盘踞的宫廷世界。身着银丝刺绣的礼裙，埃拉拉踏入了星辰指引的残酷命运，以及爱的迷宫之中。"
+    }
   }
 }

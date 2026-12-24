@@ -766,5 +766,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-21T06:42:25+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "深夜に読んだらエモすぎて死ぬ……！展開のスピード感がすごくて、カイがノアのためにどんどん自分を削っていく姿に心拍数上がりっぱなしです。特に第7話の記憶を捧げるシーンは最高に盛り上がりました。もうこの二人に幸せになってほしい！！",
+    "good": "怒涛の展開と切ない自己犠牲",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-24T08:38:09+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

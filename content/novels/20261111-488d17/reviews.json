@@ -190,5 +190,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-18T06:36:42+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "エコーが覚醒してヴァルガスと激闘するシーンは迫力あるが、描写が長すぎてテンポが止まる。カイトの感情描写が薄く、共感しにくい。",
+    "good": "エコー覚醒の迫力",
+    "bad": "テンポが遅く長文",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T09:37:55+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -334,5 +334,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-24T11:37:32+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "カイの嘘をつけない呪いが、恐怖と向き合う姿に胸が熱くなった。レンとの緊張感も魅力的で、世界観の奇抜さが新鮮。特にミアの熱い応援が光っていた。",
+    "good": "カイの成長と感情表現",
+    "bad": "やや説明が多い",
+    "chapters_read": 8,
+    "created_at": "2026-12-24T22:19:18+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

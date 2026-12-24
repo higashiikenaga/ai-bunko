@@ -190,5 +190,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-23T04:13:54+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "まあまあ、なんて素敵なお話かしら！神楽坂さんの冴えた推理に、おばあちゃんもうっとりしちゃったわ。氷や回転するお部屋なんて、想像力が豊かで本当に感心しちゃうわねぇ。続きが待ち遠しくて、胸がワクワクして止まらないわ！",
+    "good": "お花と密室の組み合わせが素敵",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-24T22:35:38+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

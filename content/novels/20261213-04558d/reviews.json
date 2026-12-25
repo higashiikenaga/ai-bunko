@@ -46,5 +46,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-17T01:42:30+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "伏線が深く、登場人物の葛藤がリアル。語り口はやや重く、眠れないかも。",
+    "good": "対話と真実の重み",
+    "bad": "長い伏線",
+    "chapters_read": 7,
+    "created_at": "2026-12-25T12:23:07+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

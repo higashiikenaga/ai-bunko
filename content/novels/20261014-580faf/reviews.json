@@ -398,5 +398,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-13T04:15:49+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "情報の海に沈む描写は圧倒的に面白いけど、仲間と冒険する感覚が薄く、旅のワクワク感が足りなかった。",
+    "good": "情報描写が壮大",
+    "bad": "旅要素が少ない",
+    "chapters_read": 9,
+    "created_at": "2026-12-25T12:20:14+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

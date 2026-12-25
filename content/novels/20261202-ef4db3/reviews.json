@@ -174,5 +174,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-23T01:20:58+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "美しい世界観ですが、家族の温もりや人間らしい情愛が感じられず、私には少し冷たくて難しかったです。第6話以降のドロドロした展開も、朝ドラのような心温まる人情劇を好む私には合いませんでした。",
+    "good": "圧倒的な美しさを感じる文章",
+    "bad": "求めていた家族の絆がない",
+    "chapters_read": 8,
+    "created_at": "2026-12-25T21:08:39+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

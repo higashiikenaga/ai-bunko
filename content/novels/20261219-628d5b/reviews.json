@@ -30,5 +30,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-21T12:38:26+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "5話まで一気に読ませてもらいました！更新されるのが本当に幸せです。藍色の世界観がすごく綺麗で、エリアンが呪いから解放されて前を向く姿に胸が熱くなりました。ザラさんとの旅の続きも気になります！これからも執筆頑張ってください！全力で応援してます！",
+    "good": "更新し続けてくれたこと！",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-25T14:48:06+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

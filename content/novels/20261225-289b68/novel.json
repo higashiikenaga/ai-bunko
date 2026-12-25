@@ -36,5 +36,16 @@
       "異世界転生アナリスト": 1
     },
     "created_at": "2026-12-25T14:05:27+00:00"
+  },
+  "i18n": {
+    "key": "dad7b4921a",
+    "en": {
+      "title": "The Glass Pulse and the Blue Afterglow",
+      "premise": "A group of young artisans takes on the restoration of an ancient building heavy with history. As a newcomer, I discover the profound depth of traditional craftsmanship and the pride of those who carry it forward. On the night of a lunar‑eclipse festival, a major restoration project nears completion, showcasing the passionate resolve of those striving to preserve what is crumbling."
+    },
+    "zh": {
+      "title": "玻璃的脉动与蓝色余晖",
+      "premise": "一群年轻工匠承担着修复一座承载着历史重量的古老建筑的任务。作为新人，我领悟到传统技艺的深邃与传承者的自豪。月食祭典之夜，一项大型修复工程即将完成，展现了那些试图守护坍塌之物的热血意志。"
+    }
   }
 }

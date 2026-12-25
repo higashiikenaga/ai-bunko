@@ -766,5 +766,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-12T06:43:38+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "凪ヶ浦の薄暗い路地や光る瓶の描写が胸に残る。志乃の震える指先や櫂の裏切れた笑みが情景と結びつき、記憶の船内の光景は圧巻。展開はやや説明的な部分があるが、全体の雰囲気は好き。",
+    "good": "描写が圧倒的に美しい",
+    "bad": "一部説明が冗長",
+    "chapters_read": 6,
+    "created_at": "2026-12-25T16:40:49+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

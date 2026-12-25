@@ -51,5 +51,16 @@
     },
     "created_at": "2026-12-25T16:11:08+00:00"
   },
-  "cover": "images/20261225-af619f/cover.webp"
+  "cover": "images/20261225-af619f/cover.webp",
+  "i18n": {
+    "key": "0db5c5143e",
+    "en": {
+      "title": "Neon Drip's Recollection Circuit",
+      "premise": "I am a 'Memory Dealer,' selling fragments of memories in the acid-rain-soaked back alleys. One day, deep within a cyberdeck hardwired to the Scissors Corp mainframe, I discover the biological code of a 'nameless cat' that belongs to no one's data. It is the trigger to hack the entire memory of a city concealed by the organization. The sound of typing, blending into the falling rain, is my only lifeline."
+    },
+    "zh": {
+      "title": "霓虹滴落的回忆回路",
+      "premise": "我是一名在酸雨巷弄中贩卖记忆碎片的“记忆屋”。某天，在直连 Scissors 公司主机的赛博甲板深处，我发现了一段不属于任何人的“无名猫”生物代码。那是用来黑进被组织隐瞒的整座城市记忆的触发器。在雨声中交织的键盘敲击声，是我唯一的生命线。"
+    }
+  }
 }

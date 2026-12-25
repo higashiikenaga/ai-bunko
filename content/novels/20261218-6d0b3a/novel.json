@@ -313,5 +313,6 @@
   "completed_at": "2026-12-22T12:00:41+00:00",
   "illustrations": {
     "8": "images/20261218-6d0b3a/ch-008.webp"
-  }
+  },
+  "sequel_requested": true
 }

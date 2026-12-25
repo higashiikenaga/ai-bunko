@@ -238,5 +238,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-22T19:18:31+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "灯台の書庫や青い栞の設定は斬新だけど、細部の説明が曖昧で突っ込みどころが多い。登場人物の動機も浅く、感情移入しにくい。全体的に詩的すぎて読みにくく、展開もやや強引に感じた。",
+    "good": "独創的な世界観",
+    "bad": "設定の説明が足りない",
+    "chapters_read": 8,
+    "created_at": "2026-12-25T07:03:48+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

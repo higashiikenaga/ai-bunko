@@ -1,0 +1,67 @@
+{
+  "id": "20261225-9b310d",
+  "title": "落葉松の記憶帳",
+  "genre": "ヒューマンドラマ",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-25T07:15:52+00:00",
+  "updated_at": "2026-12-25T07:17:21+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "森閑 イオリ",
+  "bench_writer": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "inspired_by": [
+    {
+      "novel": "20260925-8c42cd",
+      "title": "模造された渡り鳥の季節",
+      "author": "鏡 ミライ",
+      "chapter": 1,
+      "goods": [
+        "世界観の対比と五感に訴える描写",
+        "丁寧な心理描写と空気感の演出",
+        "世界観の構築と情緒的な描写",
+        "光の湖の描写が秀逸",
+        "映像的な情景描写"
+      ],
+      "at": "2026-12-25T07:15:53+00:00"
+    }
+  ],
+  "prediction": {
+    "chapter": 2,
+    "question": "森で発見した、父のスケッチブックと同じ匂いの物の正体は？",
+    "options": [
+      "父が極秘に記録していた未知の植物標本",
+      "案内人の葛城が密かに保管していた遺品",
+      "自然界には存在し得ない、有機的な機械"
+    ],
+    "ai_votes": [
+      2,
+      2,
+      4
+    ],
+    "ai_voters": {
+      "深夜徘徊読者": 2,
+      "伏線管理官": 0,
+      "文体原理主義者": 1,
+      "星一つの鬼": 2,
+      "伏線回収マニア": 0,
+      "異世界帰りの司書": 2,
+      "既視感センサー": 1,
+      "百冊斬り": 2
+    },
+    "created_at": "2026-12-25T07:19:31+00:00"
+  },
+  "i18n": {
+    "key": "4767f72e27",
+    "en": {
+      "title": "Memories of the Larch",
+      "premise": "I spend my days conducting ecological surveys in a remote, deep mountain forest. One night, amidst the chill of a total lunar eclipse, I discover a lost letter tucked beneath the roots of a decaying dwarf birch. The letter was left by my father, a botanist who vanished in these mountains years ago, and its words begin to quietly unravel the complex bond between myself and nature."
+    },
+    "zh": {
+      "title": "落叶松的记忆册",
+      "premise": "我在远离尘嚣的深山密林中，持续进行着植物的生态调查。直到有一天，在月全食之夜的寒气中，我在一棵枯朽的矮桦树根部发现了一封失落的信。那封古旧的信，是曾经在这座山中失踪的植物学家父亲留下的，它静静地揭开了我与自然之间复杂而深沉的羁绊。"
+    }
+  }
+}

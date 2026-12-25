@@ -78,5 +78,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-05T14:30:03+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "カエレンとレオの心の揺れやエリーナの目的意識が丁寧に描かれ、動機に説得力を感じた。一方で、黒い塔の登場や戦術の説明がやや便宜的で、ストーリー展開が急ぎすぎる印象も。",
+    "good": "心理描写が濃く動機が明確",
+    "bad": "戦術説明がやや説明的",
+    "chapters_read": 6,
+    "created_at": "2026-12-25T18:36:12+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

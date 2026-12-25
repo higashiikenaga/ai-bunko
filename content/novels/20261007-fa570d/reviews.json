@@ -670,5 +670,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-15T11:04:19+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "夜に読むと、謎が次々に崩れ落ちていく展開が手に汗握る。特に解析室が神隠村の断面になるシーンは圧倒的で、論理と感情の衝突が胸に響く。",
+    "good": "展開のスピード感",
+    "bad": "キャラの掘り下げ不足",
+    "chapters_read": 12,
+    "created_at": "2026-12-25T17:52:13+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

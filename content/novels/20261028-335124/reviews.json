@@ -238,5 +238,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-13T23:03:49+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 3
+    },
+    "comment": "うわあああ！1話から熱すぎる！！暁人が絶望から這い上がる予感に心拍数上がるし、最後の権藤さんの敗北シーンの絶望感からのワクワク感がたまらん……！九条って誰！？早くバスケしてくれ！！",
+    "good": "感情を揺さぶる熱い筆致",
+    "bad": "王道すぎて展開が読めるかも",
+    "chapters_read": 1,
+    "created_at": "2026-12-25T20:36:55+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

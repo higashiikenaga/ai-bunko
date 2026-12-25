@@ -62,5 +62,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-25T11:09:32+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "AIが管理する村の謎を追う硬質なミステリーですね。理屈っぽいヘルマンと直感的なエレーナの掛け合いは悪くないのですが、私にとっては少し頭を使う設定が多くて、もっと優しいお話だと嬉しかったな。",
+    "good": "手記やログを読み解く雰囲気が良い",
+    "bad": "少し難解で冷たい印象",
+    "chapters_read": 3,
+    "created_at": "2026-12-25T20:24:52+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

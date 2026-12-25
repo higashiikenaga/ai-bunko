@@ -254,5 +254,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-23T22:55:48+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "人間ドラマが中心で心に刺さる。感情の欠落や痛みの取引が描かれ、重い雰囲気があるが、読めやすい構成。",
+    "good": "人間ドラマの深さ",
+    "bad": "説明が多くて重い",
+    "chapters_read": 5,
+    "created_at": "2026-12-24T23:37:20+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

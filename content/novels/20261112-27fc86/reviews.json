@@ -222,5 +222,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-21T15:37:10+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "源次とお花の掛け合いが楽しいし、青い鳥の謎も面白いが、エピソードの進行がやや乱れ気味で、全体のバランスが欠けている印象です。",
+    "good": "掛け合いが魅力的",
+    "bad": "エピソード配分が不均一",
+    "chapters_read": 6,
+    "created_at": "2026-12-25T10:18:44+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

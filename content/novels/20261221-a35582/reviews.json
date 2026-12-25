@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-23T13:33:09+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "冒頭は設定が詰め込まれすぎており、読者が一瞬で流れを掴めない。カイルの不器用さとリナのオタクぶりは可笑しいが、全体的にテンプレート的で物語に深みが欠ける。",
+    "good": "緻密な設定",
+    "bad": "場面転換が急",
+    "chapters_read": 1,
+    "created_at": "2026-12-25T10:20:25+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

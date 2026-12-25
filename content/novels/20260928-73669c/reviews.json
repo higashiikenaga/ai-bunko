@@ -750,5 +750,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-18T13:27:18+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "潮の音と記憶の波が交差する、雰囲気重視の怪談。光と闇が揺れ動く構図は美しいが、伏線の多さに息苦しさを覚える。月明かりの下で、記憶を抱える灯台守の孤独が静かに響く。",
+    "good": "光と闇の対比、雰囲気が濃い",
+    "bad": "伏線多くて息苦しさ",
+    "chapters_read": 9,
+    "created_at": "2026-12-25T15:43:42+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

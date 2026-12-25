@@ -238,5 +238,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-20T10:10:27+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "写真を通じて紡がれる切なくも温かい愛の形に胸が締め付けられました！佐伯さんと手を繋ぎながら光の境界へ飛び込むシーンは、じれったさの中にも確かな絆を感じられて最高にキュンとしました。祖父の不器用な優しさも泣けます。",
+    "good": "佐伯さんとの手繋ぎシーンの甘酸っぱさ",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-25T21:43:40+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

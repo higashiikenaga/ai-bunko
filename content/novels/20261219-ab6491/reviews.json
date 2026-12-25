@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-22T02:00:53+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "いきなり戦闘から始まってテンポ最高！ガウルのぶっきらぼうな感じがいいし、最後に猫耳っ娘が出てきて一気に引き込まれました。紅い桜の描写も綺麗で、続きを電車の中でサクサク読みたい感じ。期待してます！",
+    "good": "展開が早くて読みやすい",
+    "bad": "キャラ設定が王道すぎるか",
+    "chapters_read": 1,
+    "created_at": "2026-12-25T21:41:32+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

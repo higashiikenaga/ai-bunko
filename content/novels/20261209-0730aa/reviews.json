@@ -94,5 +94,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-21T10:40:35+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "猛暑のオアシスみたいな喫茶店で、ハル君と空ちゃんが過去の秘密や特製レモネードを巡って心を通わせていく展開が最高！お互いの絆が深まる冒険のような夏物語に大満足です！",
+    "good": "二人の絆が深まる熱い展開",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-25T17:09:22+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

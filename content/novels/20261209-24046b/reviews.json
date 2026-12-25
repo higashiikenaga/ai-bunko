@@ -94,5 +94,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-13T01:02:06+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "耳の聞こえない狼の獣人ガロウと鳥の亜人リラが出会い、ラジオの振動を通して心を通わせていく雰囲気がとっても優しいです。殺伐とした世界観だけど二人の絆が温かくて、これからの展開がすごく楽しみになりました！",
+    "good": "ガロウとリラの温かい絆",
+    "bad": "",
+    "chapters_read": 2,
+    "created_at": "2026-12-25T01:27:48+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -286,5 +286,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-19T21:09:32+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "リリアの不安とカイルの優しさが胸に響くし、アステリア号の覚醒シーンは圧巻。でも、謎の敵ノクティスがやや説明不足で、先が読めず不安になる。",
+    "good": "リリアとカイルの絆",
+    "bad": "ノクティスの動機が曖昧",
+    "chapters_read": 8,
+    "created_at": "2026-12-25T19:17:04+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

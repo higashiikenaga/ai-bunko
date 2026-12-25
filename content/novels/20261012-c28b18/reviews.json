@@ -478,5 +478,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-16T14:30:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "毒舌書評ブロガー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "エコーと死桜の融合を謳う前半は興味を引くが、説明過多でテンポが崩れ、湊の感情が浅く描かれる。宗像の独壇場も説得力に欠け、全体が理屈臭くなりすぎて没入感が失われる。",
+    "good": "設定は斬新",
+    "bad": "描写が冗長",
+    "chapters_read": 9,
+    "created_at": "2026-12-25T11:10:34+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

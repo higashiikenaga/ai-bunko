@@ -254,5 +254,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-16T01:57:13+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "活字中毒の猫",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エコーが差し出す紙の手紙と、AIが感じる“火花”の描写が胸に残った。哲学的な問いは面白いが、ログや技術説明が長くてテンポがやや抜ける感じがした。",
+    "good": "エコーと紙の対比が秀逸",
+    "bad": "説明的なログが多くリズムが停滞",
+    "chapters_read": 3,
+    "created_at": "2026-12-25T22:07:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

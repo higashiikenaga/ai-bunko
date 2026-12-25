@@ -318,5 +318,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-15T14:50:25+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元編集者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定やキーワードは悪くないが、厨二病的な演出が滑り気味。敵の煽りや絶望からの反逆といった展開がテンプレ的で、先が読めてしまうのが痛い。もっと構成に捻りが欲しい。",
+    "good": "サイバーパンクな世界観",
+    "bad": "展開がワンパターン",
+    "chapters_read": 8,
+    "created_at": "2026-12-25T13:37:00+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

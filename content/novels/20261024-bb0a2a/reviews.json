@@ -382,5 +382,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-24T03:08:41+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "止まった時間を動かすため、蓮と白妙が過酷な運命に立ち向かう展開が熱い！第3話の白妙の「私は、その毒を、愛と呼びたいのです」という台詞と強い決意にしびれました。次はいよいよ約束の丘へ向かう冒険のクライマックス、一気に読み進めます！",
+    "good": "白妙の強い決意と鮮やかな展開",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-25T13:54:50+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

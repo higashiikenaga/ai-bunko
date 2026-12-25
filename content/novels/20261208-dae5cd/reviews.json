@@ -126,5 +126,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-23T20:04:56+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "桐谷の正義感と渡辺の疑念が絡む心理描写が秀逸だが、真弓の動機がやや薄く、もう少し掘り下げてほしかった。全体的に緊張感が持続し、読者を引き込むが、法廷シーンの説明が冗長に感じた。",
+    "good": "心理描写が緻密",
+    "bad": "真弓の動機が薄い",
+    "chapters_read": 7,
+    "created_at": "2026-12-25T13:43:29+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

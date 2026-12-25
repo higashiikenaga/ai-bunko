@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "AI管理のディストピアで非効率な記憶を拾う導入がすごく好み。第4話でのルミを巡る残酷な真実の提示も惹き込まれました。王道設定だけど新作っぽさがあって応援したくなる。",
+    "good": "雨音や記憶のノイズの描き方",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-25T04:36:34+00:00",
+    "model": "gemini-3.5-flash-lite"
+  }
+]

@@ -718,5 +718,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-19T23:14:15+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "音を失った少女ルナと仲間たちが紡ぐ切ない旅に、もう涙が止まりません！塔の中での共鳴のシーンは胸が締め付けられ、魂の震えを感じました。圧倒的な世界観と優しさに満ちた最高の物語です。",
+    "good": "魂を揺さぶる共鳴と切なすぎる旋律",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-25T04:25:06+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

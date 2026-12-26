@@ -78,5 +78,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-25T20:24:52+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "SFとミステリーが融合した重厚な世界観に一気に引き込まれました！ヘルマンの理屈っぽさとエレーナの直感の対比が絶妙で、カイルの手記の哲学的な響きもゾクッとします。ログや資料の使い方がすごく巧みで、次はどんな矛盾が見つかるのか、続きが気になって仕方ありません！",
+    "good": "緻密な設定と考察の深さ",
+    "bad": "",
+    "chapters_read": 3,
+    "created_at": "2026-12-26T18:43:52+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

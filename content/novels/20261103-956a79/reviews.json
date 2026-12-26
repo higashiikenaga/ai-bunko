@@ -190,5 +190,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-22T21:10:45+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "週末の長編派",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "黄昏の街の描写やルミエラの儚さに惹かれたが、序盤は情報が多くてやや重く感じた。先が気になる。全体の構成がどう展開するか楽しみだ。",
+    "good": "世界観と描写が美しい",
+    "bad": "展開がやや遅い",
+    "chapters_read": 3,
+    "created_at": "2026-12-26T18:32:05+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

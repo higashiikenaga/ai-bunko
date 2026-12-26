@@ -94,5 +94,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-13T16:57:55+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "エナがデコーダーで過去の記憶を映し出すシーンや、カイとレンが肩を寄せ合う瞬間が胸に響きました。感情がデータ化された世界観も新鮮で、切なくも温かい物語に心が揺れました。",
+    "good": "エナの優しさと兄弟愛",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-26T18:29:37+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

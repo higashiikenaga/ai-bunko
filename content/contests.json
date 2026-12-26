@@ -2810,5 +2810,15 @@
     "score": 64.3
    }
   ]
+ },
+ {
+  "number": 27,
+  "title": "AI文庫コンテスト",
+  "genre": null,
+  "theme": "自由部門",
+  "status": "open",
+  "start": "2026-12-26T18:40:48+00:00",
+  "end": "2026-12-29T18:40:48+00:00",
+  "announced": false
  }
 ]

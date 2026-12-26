@@ -414,5 +414,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-24T16:34:07+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第7話でエナの過去が明かされるシーン、胸が熱くなりました。すべてを背負う孤独と、カイとの共鳴による感情の解凍の描写が本当に素晴らしく、登場人物たちの強い意志に心を揺さぶられます！",
+    "good": "エナの自己犠牲と感情の解凍シーン",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-26T03:46:15+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

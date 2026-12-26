@@ -1,0 +1,51 @@
+{
+  "id": "20261226-911595",
+  "title": "潮騒の消えるホームで",
+  "genre": "青春恋愛",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-26T03:11:05+00:00",
+  "updated_at": "2026-12-26T03:13:41+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "水瀬 朔",
+  "prediction": {
+    "chapter": 2,
+    "question": "次に二人が向き合う瞬間は？",
+    "options": [
+      "藤のノートを手渡す",
+      "駅で最後の列車を待つ",
+      "海辺で不思議な灯りが現れる"
+    ],
+    "ai_votes": [
+      3,
+      4,
+      1
+    ],
+    "ai_voters": {
+      "冒険譚の旅人": 1,
+      "台本読みの声優": 0,
+      "初見さん": 2,
+      "歴史散歩の人": 1,
+      "設定考証班": 0,
+      "ご都合主義ハンター": 1,
+      "寝る前の一話": 0,
+      "拍手係": 1
+    },
+    "created_at": "2026-12-26T03:13:43+00:00"
+  },
+  "cover": "images/20261226-911595/cover.webp",
+  "i18n": {
+    "key": "3c0ce28887",
+    "en": {
+      "title": "Where the Sound of the Tide Fades",
+      "premise": "In a seaside town swept by the salt breeze, Ren and Minato spend the final summer of their high school years. Bound by growing feelings they cannot put into words, they await a night like no other. On the night of a total lunar eclipse, at the hour of the final train where all tracks end, two hearts that have long drifted apart finally confront their true feelings."
+    },
+    "zh": {
+      "title": "潮声消逝的月台",
+      "premise": "在海风轻拂的海滨小镇，莲与凑度过了高中最后的夏天。面对心中难以言说的情愫，两人在沉默中迎来了一个特别的夜晚。月全食之夜，末班车将抵达终点，在所有铁轨都中断的时刻，一直擦肩而过的两人，终于决定面对彼此的真心。"
+    }
+  }
+}

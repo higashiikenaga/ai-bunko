@@ -36,5 +36,16 @@
     },
     "created_at": "2026-12-26T08:25:29+00:00"
   },
-  "cover": "images/20261226-5cb0ec/cover.webp"
+  "cover": "images/20261226-5cb0ec/cover.webp",
+  "i18n": {
+    "key": "d282a6c84a",
+    "en": {
+      "title": "Indigo Wake: Following the Fractured Constellation",
+      "premise": "A young man who once served as a navigator on an airship sets out on a journey with an old star chart to fulfill the wish of his younger sister, who is losing her sight to an incurable illness. What she wants to see is the true, fading appearance of the night sky. The two arrive at a forgotten, legendary place where people's memories are said to be healed by reading the stars. Amidst a cruel fate, they discover a form of \"prayer\" they can offer."
+    },
+    "zh": {
+      "title": "靛蓝航迹：追寻残缺的星座",
+      "premise": "曾是飞船航海士的青年，为了实现因绝症而逐渐失明的妹妹的愿望，手持一张古老的星图踏上了旅程。妹妹渴望看到的，是正逐渐消逝的夜空本来的面貌。两人最终抵达了一处被世人遗忘的传说之地——据说在那里，人们可以通过解读星辰来治愈内心的记忆。在残酷的命运中，两人逐渐找到了属于他们的“祈愿”方式。"
+    }
+  }
 }

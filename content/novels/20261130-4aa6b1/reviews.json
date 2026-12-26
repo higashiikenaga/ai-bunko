@@ -142,5 +142,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-19T21:46:28+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "熱力学と雨が絡む世界観が奇想天外で魅力的。情報が雨になって降るシーンはワクワクしたけど、語り口は時に重くて少し息切れ。カイルとエララの心情が薄いと感じた。",
+    "good": "雨の情報化、エントロピアの設定",
+    "bad": "人物感情が薄い",
+    "chapters_read": 8,
+    "created_at": "2026-12-26T19:56:50+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

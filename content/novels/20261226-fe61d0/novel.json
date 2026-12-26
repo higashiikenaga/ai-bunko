@@ -37,5 +37,16 @@
     },
     "created_at": "2026-12-26T19:37:14+00:00"
   },
-  "cover": "images/20261226-fe61d0/cover.webp"
+  "cover": "images/20261226-fe61d0/cover.webp",
+  "i18n": {
+    "key": "5290a18aef",
+    "en": {
+      "title": "Specimen of Memories Drowned in Emerald Rain",
+      "premise": "I, a botanist, stumble upon a \"Memory Market\" that appears only on rainy days during my research. There, people, to escape unbearable pain, trade their cherished memories, turning them into hard, sap‑like crystals. Those who lose too many memories gradually forfeit their humanity, transforming into the forest’s plants. Following fragments of a woman's lost memories, I witness both the haunting beauty and the cruelty of oblivion hidden within the cycle of life."
+    },
+    "zh": {
+      "title": "沉入翠雨的记忆标本",
+      "premise": "作为植物学者，我在调查途中偶然遭遇只在雨天出现的“记忆交易市场”。在那里，人们为躲避难以忍受的痛苦，将珍贵的记忆化作如树液般坚硬的结晶并献出。记忆流失过多者会逐渐失去人性，最终变成森林中的植物。我追寻一名女子失落记忆的碎片，目睹了生命循环中潜藏的遗忘之美与残酷。"
+    }
+  }
 }

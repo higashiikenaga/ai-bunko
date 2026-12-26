@@ -339,5 +339,12 @@
     "6": "images/20261214-117b7a/ch-006.webp",
     "8": "images/20261214-117b7a/ch-008.webp"
   },
-  "completed_at": "2026-12-24T03:20:25+00:00"
+  "completed_at": "2026-12-24T03:20:25+00:00",
+  "audio": {
+    "1": "audio/20261214-117b7a/001.m4a"
+  },
+  "audio_ver": {
+    "1": 2
+  },
+  "audio_voice": "Charon"
 }

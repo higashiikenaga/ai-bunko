@@ -478,5 +478,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-23T06:08:49+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "朝の通学バスで読んだら目が覚めた！崩壊する氷の城を脱出しながら、黄金の心臓を武器に回収機の群れへ突撃するレオンが熱すぎる。零式との共闘も最高で、この先の展開から目が離せない！",
+    "good": "回収機の群れへの突撃シーン",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-26T05:36:13+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

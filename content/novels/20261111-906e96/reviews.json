@@ -254,5 +254,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-20T15:13:39+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "王道のダークファンタジー時代劇を狙っているようだが、全体的にどこかで見たような展開の連続で既視感が強い。特に戦闘シーンの描写がありきたりで緊迫感に欠ける。設定は悪くないだけに、もっと踏み込んだ独自性が欲しいところ。",
+    "good": "海底寺院という不気味な舞台設定",
+    "bad": "展開がありきたりで既視感がある",
+    "chapters_read": 7,
+    "created_at": "2026-12-26T05:42:27+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

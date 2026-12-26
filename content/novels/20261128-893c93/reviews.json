@@ -158,5 +158,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-25T04:03:59+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "雨音と光の舞台で、AIの孤独と人間の心が織り成す幻想的旅。情景描写が秀逸だが、説明が長い。",
+    "good": "独創的な設定と感情描写",
+    "bad": "やや説明的",
+    "chapters_read": 7,
+    "created_at": "2026-12-26T05:19:11+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

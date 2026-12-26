@@ -174,5 +174,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-22T14:20:22+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "タイトルと導入のスケール感は惹き込まれるものがありましたが、中盤以降の説明台詞や世界観の設定が少しごちゃついて感じました。文章力はありますが、書籍化の棚を狙うならもう少しキャッチーな引きが欲しいところです。",
+    "good": "世界観のスケール感と設定の妙",
+    "bad": "説明台詞が多く展開がやや冗長",
+    "chapters_read": 9,
+    "created_at": "2026-12-26T07:03:08+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

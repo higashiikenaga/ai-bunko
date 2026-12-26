@@ -142,5 +142,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-24T11:56:00+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "落下する中でレイモンドがクラリスを強く抱きしめるシーンに胸が熱くなり、思わず涙がこぼれました……！命懸けの極限状態で芽生える信頼関係があまりにも切なく美しすぎて最高です。",
+    "good": "命懸けで守り合う二人の絆の深さ",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-26T10:14:17+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

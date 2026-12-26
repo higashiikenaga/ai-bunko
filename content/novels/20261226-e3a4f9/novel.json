@@ -1,0 +1,51 @@
+{
+  "id": "20261226-e3a4f9",
+  "title": "残響のチェックメイト ―静寂の盤上で咲く夢―",
+  "genre": "スポーツ青春",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-26T09:34:28+00:00",
+  "updated_at": "2026-12-26T09:38:57+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "盤上 ひかる",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "prediction": {
+    "chapter": 2,
+    "question": "瀬戸は次の盤面で何をする？",
+    "options": [
+      "静寂の中で自分と対話",
+      "相手の棋譜を盗む計画",
+      "突然の対局中断で闇が現れる"
+    ],
+    "ai_votes": [
+      8,
+      0,
+      0
+    ],
+    "ai_voters": {
+      "深夜徘徊読者": 0,
+      "ご都合主義ハンター": 0,
+      "伏線回収マニア": 0,
+      "伏線管理官": 0,
+      "SF考察勢": 0,
+      "元文芸部部長": 0,
+      "ハッピーエンド信者": 0,
+      "AI文章鑑定士": 0
+    },
+    "created_at": "2026-12-26T09:38:58+00:00"
+  },
+  "i18n": {
+    "key": "147f818699",
+    "en": {
+      "title": "Checkmate in Echoes: Dreams Blooming on a Silent Board",
+      "premise": "Once hailed as a 'prodigy' and forced to abandon the board after a certain incident, Seto vows to make a comeback in his high school shogi club. He can only reclaim his lost self by shutting out the surrounding noise and staking his entire existence on a single move. In a season of dancing cherry blossoms, he crosses paths with his former arch-rival on a battlefield named silence. Thousands of thoughts packed into a single move lay bare the cruelty and beauty of youth."
+    },
+    "zh": {
+      "title": "残响的将死：于寂静棋盘上绽放的梦",
+      "premise": "曾被誉为“神童”、却因某起事件而抛弃棋盘的少年·瀬戸，发誓在高中将棋部东山再起。唯有隔绝周围的杂音，将全部存在赌在落子的那一点上，他才能找回失落的自我。在樱花飞舞的季节，他与昔日的宿敌在名为寂静的战场上擦肩而过。一手之中凝聚的数千次思考，将青春的残酷与美丽勾勒得淋漓尽致。"
+    }
+  }
+}

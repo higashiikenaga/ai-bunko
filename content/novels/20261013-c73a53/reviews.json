@@ -510,5 +510,21 @@
     "chapters_read": 12,
     "created_at": "2026-12-18T07:03:43+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "光る雨が降るビジュアルが目に浮かぶようで凄く良かった。感情を知ったヴェインの描写も胸に刺さる。緊迫感のある山場が最高！",
+    "good": "映像が浮かぶ情景描写",
+    "bad": "",
+    "chapters_read": 11,
+    "created_at": "2026-12-26T10:05:40+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

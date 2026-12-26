@@ -1,0 +1,50 @@
+{
+  "id": "20261226-53f7a2",
+  "title": "泥濘の神、鳴る空",
+  "genre": "ホラー",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-26T00:22:12+00:00",
+  "updated_at": "2026-12-26T00:25:48+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "丑満 ミコト",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "prediction": {
+    "chapter": 2,
+    "question": "透を待ち受ける、夜の絶望とは？",
+    "options": [
+      "ラジオの声が透の名前を呼びかける",
+      "楓が駆けつけ、彼を連れ出そうとする",
+      "祖父の遺品から村の禁忌の正体が判明"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "新着チェッカー": 0,
+      "週末の映画好き": 0,
+      "ラブコメ中毒": 1,
+      "ほめ上手な先輩": 1,
+      "書店員の目": 2,
+      "涙腺ゆるゆる": 1,
+      "文字数カウンター": 0,
+      "元新人賞下読み": 2
+    },
+    "created_at": "2026-12-26T00:27:38+00:00"
+  },
+  "i18n": {
+    "key": "c3d4608a7b",
+    "en": {
+      "title": "God of the Mire, Resounding Sky",
+      "premise": "Toru, a young man returning to his village after several decades, encounters a mysterious custom known as the 'Offering of Sand.' On nights when dry sand blankets the village, noise-filled oracles drift from the radio—messages the villagers joyfully call the 'Signposts of Dawn.' However, the true nature of that sand is a 'False Oasis,' a hunger that devours the flesh of those who break taboos to quench its eternal thirst. Toru finds himself dragged down into the abyss of a bottomless faith that the village has guarded for generations."
+    },
+    "zh": {
+      "title": "泥濘之神，鸣响之空",
+      "premise": "青年透在阔别数十年后回到了村庄，在那里，他遭遇了名为“砂之供物”的不可思议的习俗。在干涸的沙子覆盖村庄的夜晚，收音机里传出夹杂着噪音的神谕，村民们将其称作“黎明的路标”并为此欢欣鼓舞。然而，那些沙子的真面目，却是为了缓解渴求而吞噬违禁者肉体的“伪之绿洲”。透逐渐被拖入村庄一直守护着的、深不见底的信仰深渊之中。"
+    }
+  }
+}

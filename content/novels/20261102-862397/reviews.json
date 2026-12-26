@@ -238,5 +238,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-23T08:19:52+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "カイトが記憶を代償にアークを起動する場面、もう涙が止まりませんでした…。大切なものを捨ててまで自由を掴もうとする姿が切なすぎて、読んでるだけで胸が締め付けられます。猫の項との絆も尊いし、ヴァイスとの絶望的な戦いも最高に熱かったです！",
+    "good": "自己犠牲の切なさが凄まじい",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-26T00:49:28+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

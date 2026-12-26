@@ -110,5 +110,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-19T19:24:03+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "蒸気に揺れる回廊や雨上がりの光景が鮮やかに描かれ、記憶が燃料になる設定も新鮮。やや展開が散漫な所もあるが、雰囲気は抜群。読んでいて胸が締め付けられる。",
+    "good": "蒸気と記憶の描写が秀逸",
+    "bad": "展開がやや散漫",
+    "chapters_read": 7,
+    "created_at": "2026-12-26T00:15:58+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

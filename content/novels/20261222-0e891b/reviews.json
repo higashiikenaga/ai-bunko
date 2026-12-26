@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-24T11:20:32+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "熱すぎない穏やかな話が好きですが、この熱血展開には胸が熱くなりました！カイとリンのコンビが互いを信じて壁を突き破る姿が本当に優しく、二人で過去を乗り越えるドラマにすっかり魅了されてしまいました。心温まる最高のチームです！",
+    "good": "カイとリンの絆と熱い連携",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-26T07:36:24+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

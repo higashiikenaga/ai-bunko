@@ -382,5 +382,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-18T04:05:47+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "伏線回収マニア",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "神々の死後の世界を舞台に、記録官エルンの代償と記述が絡むサスペンス。伏線はあるものの、論理展開が曖昧で時に混乱。",
+    "good": "伏線の張り方が面白い。",
+    "bad": "論理が曖昧で理解しづらい。",
+    "chapters_read": 8,
+    "created_at": "2026-12-26T07:30:22+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

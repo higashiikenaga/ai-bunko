@@ -590,5 +590,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-23T09:55:29+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "黒い結晶世界は奇想天外だが、展開は重く、感情移入しにくい。キャラの深みも浅い。",
+    "good": "独創的な世界観",
+    "bad": "重い内容が続く",
+    "chapters_read": 8,
+    "created_at": "2026-12-26T16:12:15+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

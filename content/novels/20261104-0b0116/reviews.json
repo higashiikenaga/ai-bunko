@@ -302,5 +302,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-21T20:19:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "評価が少ない新作を探して読み始めたけど、これは当たりだった！玻璃の書庫と瑠璃色の古書という世界観がめちゃくちゃ好み。精神の迷宮での切ないやり取りや、不完全さをめぐる儚いドラマにすっかり引き込まれました。",
+    "good": "切なく美しい世界観と設定",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-26T15:13:54+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -718,5 +718,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-24T04:40:10+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "酸性雨や青い光の描写が美しく、サイバーパンクの退廃的な雰囲気に浸れました。自己を犠牲にして真実を放つカイトとエコーの絆も胸に刺さり、情景描写の巧みさにすっかり引き込まれました。",
+    "good": "圧倒的な退廃的ビジュアルと情景描写",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-26T15:15:51+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -1166,5 +1166,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-12T03:05:28+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "世界が原稿という設定や、論理に注釈を書き込む戦闘描写など、伝奇としての独創性は抜群です。ただ、後半の概念的なやり取りが難解で、書籍として一般ウケするかは少し引っかかります。",
+    "good": "「記述の改変」という独特な戦闘表現",
+    "bad": "概念的で少し難解な後半の展開",
+    "chapters_read": 8,
+    "created_at": "2026-12-26T04:15:27+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

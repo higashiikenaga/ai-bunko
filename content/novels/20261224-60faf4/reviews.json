@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-24T21:47:49+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "スチームパンクの世界観がめちゃくちゃカッコいい！クララとヴォルフの掛け合いも生き生きしていて、これからの大冒険を全力で応援したくなる最高の第1話でした！",
+    "good": "圧倒的な世界観と魅力的なバディ",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-12-26T14:24:25+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

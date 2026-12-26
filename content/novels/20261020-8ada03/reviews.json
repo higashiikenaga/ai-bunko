@@ -286,5 +286,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-19T23:36:22+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "世界を記憶のライブラリとして捉える設定が面白い。銀色の猫の正体や、世界が分断された真の理由など考察しがいがある。展開が早すぎて消化不良気味だが、水晶の塔の天文学的なギミック描写はワクワクした。",
+    "good": "世界設計図というSF的アプローチ",
+    "bad": "物語の進行速度が速すぎる",
+    "chapters_read": 5,
+    "created_at": "2026-12-26T15:50:25+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

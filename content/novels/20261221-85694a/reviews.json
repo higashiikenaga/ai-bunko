@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-26T02:06:59+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "星図と古本屋の雰囲気は好きだが、展開が遅くて物語が伸び悩む。細やかな心理描写は魅力。",
+    "good": "雰囲気描写が豊か",
+    "bad": "進行が遅すぎる",
+    "chapters_read": 2,
+    "created_at": "2026-12-26T13:32:42+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

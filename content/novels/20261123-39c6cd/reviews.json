@@ -158,5 +158,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-24T10:10:43+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "テンポ良く進むので読んでいて疲れない。氷室と凱の駆け引きが面白く、次の展開が気になるが、やや重いシーンが続く。読後はやや余韻が残るが、眠りにつきやすい。",
+    "good": "駆け引きが魅力的",
+    "bad": "重いシーンが多い",
+    "chapters_read": 10,
+    "created_at": "2026-12-26T13:14:33+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

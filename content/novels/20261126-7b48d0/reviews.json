@@ -142,5 +142,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-17T07:39:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "新作を探していて見つけたけど、めちゃくちゃ面白い！重力圧力をエネルギーに変える整備士カイのハッタリ全開の賭けが最高。ボイラーの安全装置を外すシーンは手に汗握ったし、ルナと一緒にワクワクしちゃった。これからの冒険も絶対追う！",
+    "good": "逆境を逆手に取る熱い展開",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-26T12:45:39+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

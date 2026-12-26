@@ -78,5 +78,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-24T21:04:53+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "物語は雰囲気が濃いが、展開が遅く、引きが薄い。主人公の変化は面白いが、説明が長すぎて読みにくい。伏線が多すぎてまとまりに欠ける。結末への期待感が薄い。",
+    "good": "雰囲気と変化が魅力的",
+    "bad": "説明過多で読みにくい",
+    "chapters_read": 4,
+    "created_at": "2026-12-26T11:18:00+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

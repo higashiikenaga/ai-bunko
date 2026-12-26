@@ -30,5 +30,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-25T11:16:24+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "朝バスで読み進めたら、AIが人の感情と記憶を抱える姿がユニーク。星図の謎も興味深いが、展開がやや遅め。物語の終盤に向かってもう少しスピード感が欲しい。",
+    "good": "AIの感情描写がリアル",
+    "bad": "展開が遅すぎる",
+    "chapters_read": 8,
+    "created_at": "2026-12-26T21:16:07+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

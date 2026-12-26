@@ -110,5 +110,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-22T00:41:41+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "声が出ない歌姫ライラと記憶を失ったエリアスの出会いがたまらない！二人の欠落した魂が触れ合って共鳴する瞬間、胸がキュンと締め付けられて最高にじれったくて甘い……！これからの距離感がどう縮まっていくのか続きが気になりすぎて夜しか眠れない！",
+    "good": "二人の切なくて甘い共鳴",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-26T21:23:22+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

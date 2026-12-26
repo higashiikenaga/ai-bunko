@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-18T05:46:39+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "氷の城の物理描写が面白いけど、推理がやや単調。キャラは可愛いが深みが足りない。物語全体は心温まるが、盛り上がりに欠ける。読後に少し余韻が残るが、次回を楽しみに。",
+    "good": "氷の城の物理描写",
+    "bad": "推理が単調",
+    "chapters_read": 3,
+    "created_at": "2026-12-26T01:47:47+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

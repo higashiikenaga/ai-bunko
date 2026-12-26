@@ -35,5 +35,17 @@
       "通学バスの読者": 1
     },
     "created_at": "2026-12-26T16:50:40+00:00"
+  },
+  "cover": "images/20261226-22c3c1/cover.webp",
+  "i18n": {
+    "key": "4748f9e7d0",
+    "en": {
+      "title": "4:00 AM at Komorebi Cafe",
+      "premise": "Tucked away in a corner of Mizuki Town, \"Komorebi Cafe\" is an eccentric establishment that only opens its doors during the quiet hours before dawn. This heartwarming story weaves together the gentle interactions between an amiable elderly shopkeeper and the townsfolk who spend their sleepless nights there. Burdened with small sorrows in their hearts, these individuals find the strength to look forward once more, guided by delicious coffee and kind words."
+    },
+    "zh": {
+      "title": "木漏日咖啡馆的凌晨四点",
+      "premise": "坐落于瑞木町角落的“木漏日咖啡馆”是一家有些奇特的店，只在黎明前的寂静时段敞开大门。这里描绘了温情脉脉的交流：店主是一位温和的老人，而客人则是那些度过失眠之夜的镇民。怀揣着心中微小沉淀的人们，借由一杯香醇的咖啡和温柔的话语，重新找回了向前看的勇气。"
+    }
   }
 }

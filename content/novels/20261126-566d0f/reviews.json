@@ -190,5 +190,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-20T21:36:02+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "情報熱力学と嘘を結びつけた設定は斬新で惹きつけられたが、展開がやや説明過多で感情描写が薄い。",
+    "good": "概念の独創性とSF感",
+    "bad": "感情描写が薄く読みにくい",
+    "chapters_read": 7,
+    "created_at": "2026-12-26T17:02:45+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

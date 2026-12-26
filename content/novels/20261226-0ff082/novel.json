@@ -51,5 +51,16 @@
     },
     "created_at": "2026-12-26T15:40:24+00:00"
   },
-  "cover": "images/20261226-0ff082/cover.webp"
+  "cover": "images/20261226-0ff082/cover.webp",
+  "i18n": {
+    "key": "02e6c1aa4c",
+    "en": {
+      "title": "Nocturne of the Rusted Second Hand",
+      "premise": "\"The case brought to my agency involved the name of a village erased from the map and a bizarre will.\" A private detective who sells off pieces of her past unravels a locked-room murder committed on a torrential rainy night and the contradictions hidden within three wills. As she pursues the closed-off village's traditions and the whereabouts of the inheritance, the dark shadows of a past disappearance begin to emerge."
+    },
+    "zh": {
+      "title": "生锈秒针的夜想曲",
+      "premise": "“委托送到我事务所的，是一个从地图上消失的村庄的名字，以及一份奇怪的遗嘱。”靠变卖过去度日的私家侦探，解开了暴雨之夜发生的密室杀人案以及三份遗嘱中隐藏的矛盾。在追寻封闭村庄的陈规陋习与遗产去向的过程中，昔日失踪案的重重阴影逐渐浮出水面。"
+    }
+  }
 }

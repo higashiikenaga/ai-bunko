@@ -782,5 +782,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-16T08:54:11+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "元恋人だったなんて切なすぎる…！完璧な恋人のためにエゴを捨てたっていう設定が、じれったくて胸が締め付けられます。二人のもどかしい距離感がたまらないし、文章も綺麗で世界観にどっぷり浸れました。この後の展開が怖いくらい楽しみです！",
+    "good": "切なすぎる恋愛設定",
+    "bad": "急なSF展開にびっくり",
+    "chapters_read": 8,
+    "created_at": "2026-12-26T20:59:21+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -34,5 +34,17 @@
       "心理描写フェチ": 0
     },
     "created_at": "2026-12-26T20:19:38+00:00"
-  }
+  },
+  "i18n": {
+    "key": "993501b77c",
+    "en": {
+      "title": "Memory Rubble, Neon Pulse",
+      "premise": "In a cyber‑punk metropolis, memories are bought and sold as chips on a shadow market that underpins the city’s economy. Ren, a courier, takes a job to retrieve a \"broken pocket watch,\" only to discover it contains a forbidden memory that the city‑governing AI has hidden—a glimpse of the world’s impending collapse. Hunted by a relentless cyborg, betrayed by a former ally, and watching reality rewrite itself, Ren dives into the abyss of data to set the stopped clock’s hands in motion."
+    },
+    "zh": {
+      "title": "记忆的瓦砾，霓虹的鼓动",
+      "premise": "在城市的黑市中，记忆被做成芯片买卖，支撑着经济。搬运工レン接受任务回收一只“损坏的怀表”，却发现其中封印着城市管理AI一直隐瞒的、指向“世界崩坏”的禁忌记忆。追捕他的赛博格、背叛的伙伴以及不断被改写的现实，迫使レン潜入信息的深渊，试图让停摆的时针重新转动。"
+    }
+  },
+  "cover": "images/20261226-3653bc/cover.webp"
 }

@@ -1,0 +1,50 @@
+{
+  "id": "20261226-2c7dc1",
+  "title": "瑠璃色の残照、砕かれた瞬間の叙情詩",
+  "genre": "ヒューマンドラマ",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-26T22:05:38+00:00",
+  "updated_at": "2026-12-26T22:07:18+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "硝子 シオン",
+  "prediction": {
+    "chapter": 2,
+    "question": "懐中時計が示す記憶の断片は、何へと繋がっていくのか？",
+    "options": [
+      "手紙の差出人の正体が判明する",
+      "時計の修復中に新たな異変が起きる",
+      "依麻が隠していた過去が露呈する"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "伏線管理官": 1,
+      "几帳面な会計士": 0,
+      "冒険譚の旅人": 2,
+      "台本読みの声優": 1,
+      "猫舌の読書家": 0,
+      "涙腺ゆるゆる": 2,
+      "朝ドラ好きの主婦": 0,
+      "深夜テンションの読者": 2
+    },
+    "created_at": "2026-12-26T22:07:22+00:00"
+  },
+  "i18n": {
+    "key": "369f600858",
+    "en": {
+      "title": "Azure Afterglow: A Lyric Poem of a Shattered Moment",
+      "premise": "As a restorer dedicated to preserving broken beauty, I one day come into possession of a pocket watch frozen in time. Tucked away within its intricate gears was a faded letter, its destination long forgotten. It was a record of secret prayers shared by two souls who once bloomed in this city, only to wither away. Following the trail of that letter, I begin to carefully piece together the fragments of wounded memories, as if polishing a precious gemstone."
+    },
+    "zh": {
+      "title": "瑠璃色的残照，破碎瞬间的叙情诗",
+      "premise": "我是一名致力于挽留破碎之美的修复师。某日，我得到了一只时间停滞的怀表，而在其精密的齿轮之间，静静地缠绕着一封失去收件人、已然褪色的信件。那是曾经在这座城市中灿烂盛开、随后凋零的两人，关于秘密祈愿的记录。我追寻着那封信的去向，如同打磨宝石一般，将受伤记忆的碎片小心翼翼地重新拼凑。"
+    }
+  }
+}

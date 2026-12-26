@@ -382,5 +382,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-22T13:17:38+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "荒涼とした砂漠と機械脚の組み合わせが魅力的だが、電磁風と光の制御は完全に非現実。物語は感情重視で、科学的説得力が欠如。",
+    "good": "描写が鮮明",
+    "bad": "科学的根拠なし",
+    "chapters_read": 8,
+    "created_at": "2026-12-26T21:55:20+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

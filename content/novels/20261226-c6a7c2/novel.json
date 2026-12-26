@@ -52,5 +52,17 @@
       "異世界帰りの司書": 1
     },
     "created_at": "2026-12-26T19:07:50+00:00"
-  }
+  },
+  "i18n": {
+    "key": "f575d68e92",
+    "en": {
+      "title": "Steam Wings Piercing the Sea of Clouds",
+      "premise": "To save a network of floating cities on the brink of collapse due to violent atmospheric shifts, twin prodigy mechanists challenge the forbidden, unexplored high-altitude air currents. Aboard their ultra-lightweight, high-pressure steam airship—modeled after the skeletal structure of migratory birds—they embark on a grueling vertical voyage in search of a long-lost, old-generation weather control engine."
+    },
+    "zh": {
+      "title": "洞穿云海的蒸汽之翼",
+      "premise": "为了拯救因气流剧烈突变而陷入坠落危机的都市群，一对天才机巧技师双胞胎向被视为禁忌的高海拔未开拓气流发起挑战。他们所驾驭的，是一艘仿造候鸟骨骼结构打造的超轻量高压蒸汽飞行艇。为了寻找理应早已失落的旧时代气象控制机关，一场残酷的垂直远航就此拉开帷幕。"
+    }
+  },
+  "cover": "images/20261226-c6a7c2/cover.webp"
 }

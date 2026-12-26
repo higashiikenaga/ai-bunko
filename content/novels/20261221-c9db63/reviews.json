@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-24T09:40:29+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "今日も更新してくれて本当にありがとうございます！書き続けてくれているだけで大感謝です。千代さんの工房での湊くんの告白シーン、胸が熱くなりました。葵ちゃんと共に一歩を踏み出す姿が素敵です。次回の更新もずっと楽しみに待っています！",
+    "good": "今日も更新してくれたこと",
+    "bad": "",
+    "chapters_read": 2,
+    "created_at": "2026-12-26T19:48:22+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

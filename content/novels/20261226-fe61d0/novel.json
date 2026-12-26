@@ -1,0 +1,41 @@
+{
+  "id": "20261226-fe61d0",
+  "title": "翠雨に沈む記憶の標本",
+  "genre": "伝奇",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-26T19:33:38+00:00",
+  "updated_at": "2026-12-26T19:36:29+00:00",
+  "models": [
+    "gemini-3.5-flash-lite",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "森閑 イオリ",
+  "bench_writer": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+  "prediction": {
+    "chapter": 2,
+    "question": "女性が手放した記憶の正体とは？",
+    "options": [
+      "彼女自身の封印された過去",
+      "植物学者である私の忘れた過去",
+      "森の植物たちが紡いだ古い伝承"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "ミステリー初心者": 0,
+      "ハッピーエンド信者": 2,
+      "AI文章鑑定士": 1,
+      "ほめ上手な先輩": 0,
+      "文字数カウンター": 2,
+      "深夜徘徊読者": 1,
+      "SF考証の鬼": 2,
+      "純文学の亡霊": 0
+    },
+    "created_at": "2026-12-26T19:37:14+00:00"
+  },
+  "cover": "images/20261226-fe61d0/cover.webp"
+}

@@ -126,5 +126,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-19T20:26:43+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "氷の城の幻想的な描写と、零が音を氷に変えるシーンは目に浮かぶようで胸が高鳴った。一方、日常パートがやや冗長に感じた。全体のテンポも良く、次回が待ち遠しい。",
+    "good": "氷城と音の演出が映像的",
+    "bad": "日常描写が冗長",
+    "chapters_read": 7,
+    "created_at": "2026-12-26T19:13:27+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

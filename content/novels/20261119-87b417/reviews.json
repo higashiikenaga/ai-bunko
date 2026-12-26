@@ -142,5 +142,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-10T01:38:38+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "脳を焼きながら電脳空間へダイブするレオンの無茶っぷりが熱い！未熟でボロボロになりながらも仲間と共に前を向く姿は、まさに王道の成長物語ですね。聖域への突入という絶望的な展開から、どう這い上がるのか次が楽しみです。",
+    "good": "主人公の泥臭い必死さと成長",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-26T10:42:02+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

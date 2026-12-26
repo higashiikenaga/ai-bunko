@@ -702,5 +702,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-15T19:28:57+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "雰囲気は濃いが、登場人物に深みが欠ける。物語の進行は遅く、先の展開に期待できない。",
+    "good": "独創的な設定と雰囲気",
+    "bad": "キャラ描写が薄い",
+    "chapters_read": 5,
+    "created_at": "2026-12-26T10:30:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

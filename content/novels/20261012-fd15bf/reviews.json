@@ -414,5 +414,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-26T04:13:38+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "静かに漂う恐怖と心理描写が好きな私には合致。ただ、展開がやや遅く、繰り返しの印象が残る。最後の伏線ももう少し鮮明にして欲しかった。",
+    "good": "心理描写と雰囲気",
+    "bad": "展開の遅さ",
+    "chapters_read": 6,
+    "created_at": "2026-12-27T12:08:32+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

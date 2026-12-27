@@ -46,5 +46,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-25T17:59:20+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "桐生と乾医師の心理戦がテンポ良く進み、LCPの概念が斬新に描かれている点が面白い。特に嘔吐シーンと植物音の描写が印象的。ただ、設定説明が少し長く感じた。",
+    "good": "緊迫感のある対話",
+    "bad": "説明がやや冗長",
+    "chapters_read": 4,
+    "created_at": "2026-12-27T12:02:07+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

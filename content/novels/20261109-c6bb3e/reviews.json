@@ -206,5 +206,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-16T11:23:12+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第4話でのカイトとリラの共鳴シーンが最高すぎて鳥肌が立ちました！エリートだったリラがカイトの泥臭い情熱に感化されて枷を外す展開が熱すぎて、二人の関係性の変化にすっかり心を奪われました。この先の合体がどうなるのか続きが気になりすぎます！",
+    "good": "カイトとリラの魂の共鳴と関係性",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-27T21:09:10+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

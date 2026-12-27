@@ -654,5 +654,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-24T02:28:26+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "旋律と機械を結びつける斬新さは魅力的だが、音を制御する物理的裏付けが不十分で混乱を招く。キャラも表面的で、物語の進行が急ぎ足に感じられる。",
+    "good": "情景描写が豊か",
+    "bad": "科学的根拠が薄い",
+    "chapters_read": 7,
+    "created_at": "2026-12-27T20:57:44+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

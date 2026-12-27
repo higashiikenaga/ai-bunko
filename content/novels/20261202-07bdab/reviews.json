@@ -174,5 +174,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-21T01:36:20+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "伏線回収マニア",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "音の粒子で織り成す世界観は魅力的だが、伏線が散漫で結びつきが弱く、キャラに感情移入しにくい。さらに論理的展開が曖昧で、SF的な緻密さに欠ける。",
+    "good": "音の粒子設定がユニーク",
+    "bad": "伏線が散漫で結びつき弱",
+    "chapters_read": 6,
+    "created_at": "2026-12-27T16:26:56+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

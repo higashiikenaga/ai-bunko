@@ -238,5 +238,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-24T22:26:20+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 2
+    },
+    "comment": "手紙と雨の重層感は好いが、情景描写は冗長で飽きやすい。兄の秘密が薄く終わるのが残念。",
+    "good": "情景描写の重層感が際立ち、感動的に深い情感",
+    "bad": "冗長な描写が多く、テンポが悪い",
+    "chapters_read": 6,
+    "created_at": "2026-12-27T16:27:57+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

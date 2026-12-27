@@ -670,5 +670,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-12T21:40:26+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "氷と熱の対比が鮮やかで、結晶が鳴く音まで描かれる雰囲気が好きでした。アイゼンの調律シーンは音楽的で惹き込まれますが、理論的な説明がやや長く感じました。",
+    "good": "緻密な情景描写と音の表現",
+    "bad": "理論説明が多い",
+    "chapters_read": 7,
+    "created_at": "2026-12-27T11:29:58+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -222,5 +222,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-20T20:17:26+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "文字数カウンター",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "第8話まで読んだけど、毎話のように絶望的なピンチと戦闘が続いて展開が少し単調に感じる。更新は早そうだけど、もう少し日常や謎解きの緩急がほしいな。第5話の都市の覚醒シーンの熱量は悪くないんだけどね。",
+    "good": "スチームパンクな世界観と熱い展開",
+    "bad": "似たようなピンチの連続で飽きる",
+    "chapters_read": 8,
+    "created_at": "2026-12-27T16:14:19+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

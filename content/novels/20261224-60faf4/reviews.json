@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-26T14:24:25+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "世界観の描写は丁寧で惹かれるけど、台詞が不自然。特に設定を説明するための台詞が多すぎて、キャラが作者の代弁者になってる感じがして没入できない。知り合い同士の会話なのに状況説明しすぎじゃないかな。",
+    "good": "情景描写の密度と空気感",
+    "bad": "説明台詞が多すぎる",
+    "chapters_read": 1,
+    "created_at": "2026-12-27T16:02:07+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

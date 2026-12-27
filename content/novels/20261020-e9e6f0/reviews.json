@@ -318,5 +318,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-12T16:48:33+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "フクロウが資格を問うシーンは哲学的で面白いし、鈴が鳴く瞬間の描写は光景が浮かびやすい。だけど、全体のペースが緩く、キャラの裏設定が薄いので読者が共感しづらい。",
+    "good": "フクロウの試練が印象的",
+    "bad": "キャラの動機が曖昧",
+    "chapters_read": 5,
+    "created_at": "2026-12-26T23:38:29+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

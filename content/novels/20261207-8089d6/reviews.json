@@ -126,5 +126,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-18T04:16:31+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "深夜の読書灯",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "氷の回廊で故郷の記憶が凍りつく描写や、お清の温かな手が救うシーンが胸に残ります。江戸の喧騒と対比した静寂感が好みです。主人公の不安と仲間の温もりが丁寧に描かれ、余韻が長く残ります。",
+    "good": "氷の回廊の描写が秀逸",
+    "bad": "展開がやや急ぎ過ぎ",
+    "chapters_read": 8,
+    "created_at": "2026-12-27T10:52:57+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

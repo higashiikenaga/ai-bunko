@@ -30,5 +30,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-24T15:25:30+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "音を失った砂漠でラジオの電波と楽器を武器に戦う世界観が最高に好み！第1話の出会いからラストの共鳴まで一気に読ませてくれた。こういう埋もれた名作に出会えるからROMはやめられない。",
+    "good": "音楽と物理現象が融合した世界観",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-27T11:10:59+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

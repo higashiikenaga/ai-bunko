@@ -1,0 +1,51 @@
+{
+  "id": "20261227-cb2154",
+  "title": "鋼の轍、魂の咆哮",
+  "genre": "スポーツ青春",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-27T09:14:48+00:00",
+  "updated_at": "2026-12-27T09:18:22+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "鉄 ハガネ",
+  "prediction": {
+    "chapter": 2,
+    "question": "凪沙の工房で主人公のバイクに隠された秘密とは？",
+    "options": [
+      "父が遺した改造の設計図がある",
+      "フレームに別の事故の痕跡を発見",
+      "神代凱と同じパーツが組み込まれていた"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "伏線回収マニア": 1,
+      "文体原理主義者": 0,
+      "放課後の図書委員": 2,
+      "ハッピーエンド信者": 0,
+      "ご都合主義ハンター": 2,
+      "涙腺ゆるゆる": 2,
+      "元新人賞下読み": 1,
+      "既視感センサー": 0
+    },
+    "created_at": "2026-12-27T09:19:26+00:00"
+  },
+  "i18n": {
+    "key": "afa513c66f",
+    "en": {
+      "title": "Steel Tracks, Soul's Roar",
+      "premise": "The memory of a village erased by a massive disaster continues to pierce my heart. All I have left is my father's memento—a motorcycle frame twisted as ruthlessly as a broken sword. To prove my own existence, I throw myself into death-defying downhill races. Once a solitary beast, I meet comrades stained in mud and hurtle toward the ultimate acceleration."
+    },
+    "zh": {
+      "title": "钢之辙，魂之咆哮",
+      "premise": "因特大灾难而消失的村庄的记忆，至今仍刺痛着我的胸膛。手中仅存的，只有父亲留下的遗物——一副犹如断剑般惨烈弯曲的摩托车车架。为了证明自己的存在，我投身于与死亡为邻的速降赛场。曾如孤兽般的我，与满身泥泞的同伴相遇，向着极限的加速狂飙突进。"
+    }
+  },
+  "cover": "images/20261227-cb2154/cover.webp"
+}

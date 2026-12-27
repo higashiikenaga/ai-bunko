@@ -1,0 +1,54 @@
+- name: 葛城 蓮
+  role: 主人公
+  age: 19
+  gender: 男性
+  appearance: 鋭い眼光と無造作な黒髪。全身に走り傷と泥の汚れがある。
+  personality: 孤独を好む無口な青年。内面に激しい情熱を秘めている。一人称は「俺」。
+  speech_style: 短く、ぶっきらぼうで要件のみを伝える。
+  background: 災害で村を失い、父の形見である折れたバイクフレームをMTB用に改造して生き延びてきた。
+  motivation: 自身の存在を証明し、過去の喪失を乗り越えること。
+  relationships:
+  - name: 凪沙 結衣
+    relation: 技術的な協力者であり、唯一心を許す仲間
+  - name: 神代 凱
+    relation: 超えるべき壁
+  arc: 孤独な獣から、仲間と高め合い、未来へ向かう意志を持つ男へ。
+- name: 凪沙 結衣
+  role: 相棒
+  age: 20
+  gender: 女性
+  appearance: 作業着に眼鏡。小柄だが、油汚れを厭わない手入れの行き届いた手。
+  personality: 冷静沈着で理性的。技術に対しては一切の妥協を許さない。一人称は「私」。
+  speech_style: 論理的で丁寧だが、整備のミスには非常に厳しい。
+  background: 山の麓で小さな自転車修理屋を営む元プロメカニック。
+  motivation: 壊れた機材を完璧に蘇らせ、最高の走りを支えること。
+  relationships:
+  - name: 葛城 蓮
+    relation: 整備担当兼、技術の理解者
+  arc: 効率のみを求める整備士から、走りに魂を込めるパートナーへ。
+- name: 神代 凱
+  role: 敵役
+  age: 21
+  gender: 男性
+  appearance: 洗練されたプロ仕様のウェアと完璧に整えられた容姿。冷徹な美形。
+  personality: 傲慢で完璧主義。勝利のためには手段を選ばない。一人称は「僕」。
+  speech_style: 優雅で丁寧だが、相手を見下したような冷ややかな響きがある。
+  background: 大手スポンサーに支援されるエリートレーサー。
+  motivation: 圧倒的な実力差を見せつけ、レースを「管理」すること。
+  relationships:
+  - name: 葛城 蓮
+    relation: 理解不能なノイズ
+  arc: 完璧な計算による勝利から、予測不能な熱量に打ちのめされ、真の競技者へと変貌する。
+- name: 宗像 鉄造
+  role: 脇役
+  age: 62
+  gender: 男性
+  appearance: 深い皺と日焼けした肌。使い込まれた道具を携える頑固な老人。
+  personality: 豪放磊落で、山の掟を何よりも重んじる。一人称は「ワシ」。
+  speech_style: 山岳地帯特有の荒々しい訛りがある。
+  background: かつて伝説と呼ばれたダウンヒルレーサー。
+  motivation: 次世代に山の厳しさと走る喜びを継承すること。
+  relationships:
+  - name: 葛城 蓮
+    relation: 導き手であり、師のような存在
+  arc: 過去の失敗を背負い続けた隠者から、次世代へ道を繋ぐ先駆者へ。

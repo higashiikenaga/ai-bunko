@@ -50,5 +50,17 @@
       "深夜徘徊読者": 0
     },
     "created_at": "2026-12-27T18:28:38+00:00"
-  }
+  },
+  "i18n": {
+    "key": "b37002a1c0",
+    "en": {
+      "title": "Yellow Earth Spike",
+      "premise": "A brother once hailed as a prodigy who lost a leg in an accident, and his twin younger brother who has spent his life chasing his shadow. Bound by their late father's parting words, “Run until the end,” they face each other as bench players for rival teams in the final qualifying match for the national rugby tournament. Covered in blood and sweat, the brothers' spirits collide in a decisive final play."
+    },
+    "zh": {
+      "title": "黄土之刺",
+      "premise": "曾被称为天才，却在一次意外中失去一条腿的哥哥，和一直追随其身影的双胞胎弟弟。两人铭记已故父亲留下的遗言——“跑到最后”，各自作为不同球队的替补，在全国橄榄球大赛预选决赛的赛场上相遇。沾满血汗的兄弟灵魂在最后的关键进攻中交织碰撞。"
+    }
+  },
+  "cover": "images/20261227-f2ca65/cover.webp"
 }

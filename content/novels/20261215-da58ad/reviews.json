@@ -78,5 +78,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-23T07:41:04+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 5
+    },
+    "comment": "地下図書館の設定は斬新で引き込まれるが、久瀬の心理描写がやや薄く、霧島の冷淡さが逆に不自然に感じた。第2話の記述侵食シーンは緊張感が秀逸。",
+    "good": "設定と世界観が斬新",
+    "bad": "久瀬の内面描写が浅い",
+    "chapters_read": 4,
+    "created_at": "2026-12-27T18:54:26+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

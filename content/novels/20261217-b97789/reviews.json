@@ -62,5 +62,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-27T14:36:32+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "世界観や文章は綺麗で引き込まれるけど、私が求めてる甘酸っぱさが全然ない！アリスターと猫の関係もどこかドライで、リラとも戦うばかりで心の距離が縮まる予感がしないし……。もっとこう、戦いの合間にドキドキするような、もどかしいやり取りが見たいです！",
+    "good": "幻想的で美しい文体",
+    "bad": "恋愛要素が皆無",
+    "chapters_read": 6,
+    "created_at": "2026-12-27T20:05:11+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

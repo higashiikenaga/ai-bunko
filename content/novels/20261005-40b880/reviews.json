@@ -686,5 +686,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-22T16:11:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "新作は光と記憶の絡みで感動的。リクの淡い不器用さとアリスの冷徹さが対照的で魅力的。設定はSFらしく、息を呑む展開もあるが、物語全体のスピードはやや遅め。",
+    "good": "光と記憶の独創的組み合わせ",
+    "bad": "スピード遅め",
+    "chapters_read": 9,
+    "created_at": "2026-12-27T22:56:53+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

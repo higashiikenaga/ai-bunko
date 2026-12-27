@@ -46,5 +46,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-23T08:44:20+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "効率化された管理社会から、物理的な星図をきっかけに「ノイズ」である自己を取り戻していく過程の心理描写が丁寧。特に第4話で不規則な生命の奔流に触れ、脳がオーバーロードを起こす感覚に説得力がありました。ゼノの真意も気になり、先が読めません。",
+    "good": "環境の変化に対する心の動揺の描写",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-27T18:31:01+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

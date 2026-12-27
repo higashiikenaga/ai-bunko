@@ -62,5 +62,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-27T14:05:48+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "地下図書館で戦術を学び、仲間の空と共に鍛錬する姿が熱い。特に『鋼の鍛錬と完璧なる敵』の対決は緊張感がすごく、拳だけでなく心の成長も感じられた。ただ、旅や冒険感はほぼなく、スポーツに特化した展開が中心だった。",
+    "good": "仲間との絆が熱く描かれた",
+    "bad": "旅要素が少ない",
+    "chapters_read": 7,
+    "created_at": "2026-12-27T20:24:51+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

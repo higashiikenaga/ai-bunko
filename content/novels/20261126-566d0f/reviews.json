@@ -206,5 +206,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-26T17:02:45+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "SF設定がすごく凝っていて、情報の熱量とか物理法則の使い方が面白いです！カイトとリアのやり取りも熱くて引き込まれますが、全体的に用語が難しくて少し疲れちゃうかも…。もう少し肩の力を抜いて読める展開だと、もっと没入して楽しめた気がします。",
+    "good": "硬派で美しいSF設定",
+    "bad": "専門用語が多くて重い",
+    "chapters_read": 7,
+    "created_at": "2026-12-27T14:10:22+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

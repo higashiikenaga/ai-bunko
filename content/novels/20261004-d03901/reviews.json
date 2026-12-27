@@ -430,5 +430,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-20T21:56:20+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "朝のバスで第4話まで読んだけど、最高に熱い！データ分析の健二が「正解を壊す」ために不整合な戦術を選ぶ展開がたまらない。怪我の貴島と山崎、麻耶の信頼関係も胸アツで、続きが気になりすぎて学校に着いちゃうよ！",
+    "good": "計算を捨てて不整合に挑む熱さ",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-27T05:37:42+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

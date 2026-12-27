@@ -34,5 +34,17 @@
       "台本読みの声優": 0
     },
     "created_at": "2026-12-27T04:55:39+00:00"
-  }
+  },
+  "i18n": {
+    "key": "0a98f0666b",
+    "en": {
+      "title": "Brass Wings and the Taste Map Lost Between the Clouds",
+      "premise": "While sailing across the sky islands on a steamship, I encounter a tiny, memory‑losing mechanical bird. The bird, a lost AI, claims it is searching for the village that should have vanished from the map—‘the village above the clouds.’ Together, we set off on a quest to trace forgotten customs and the scent of long‑lost dishes, following the trail of a vanished land. It’s a tale of a machine’s heart and the warmth of lost memories."
+    },
+    "zh": {
+      "title": "真鍮之翼与云间消失的味觉地图",
+      "premise": "我在蒸汽船上巡游空中岛屿时，遇到了一只失忆的小型机械鸟。它自称是迷失的人工智能，正寻找从地图上消失的“云上村庄”。我与这位奇妙的伙伴一起踏上寻找失落土地风俗与被遗忘料理香气的旅程，追寻那被遗忘的记忆与机器之心的温暖。"
+    }
+  },
+  "cover": "images/20261227-ce05d0/cover.webp"
 }

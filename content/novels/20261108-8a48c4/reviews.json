@@ -318,5 +318,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-17T07:38:34+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "物語は静かに進み、共鳴と鏡像の世界を優しく描く。カイとレンの対話は温かく、心に残る。語り口は落ち着きがあり、読後も余韻が残る。",
+    "good": "落ち着きある語り",
+    "bad": "やや重いテーマ",
+    "chapters_read": 8,
+    "created_at": "2026-12-27T05:02:11+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

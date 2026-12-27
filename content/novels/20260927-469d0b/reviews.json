@@ -846,5 +846,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-12T08:43:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "朝のバスで第8話まで読了。嘘をつけない巫女・千代と、罪を背負った武士・景久の雨音庵での静かな対話が最高でした。第2話の、見えない境界線に阻まれながらも心を通わせていくシーンが特に印象的で、重厚な世界観に引き込まれました。",
+    "good": "切なくも温かい世界観",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-27T05:16:58+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

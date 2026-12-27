@@ -542,5 +542,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-27T14:01:05+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第7話のクライマックス、アラリックの義手が黄金の熱切断剣へと変貌するシーンの圧倒的な描写力に惹き込まれました！氷の城を内側から破る蒸気の奔流が目に浮かぶようで、最高潮の盛り上がりに大満足です。次話以降も熱い展開を期待します。",
+    "good": "映像が脳裏に浮かぶ迫力の場面描写",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-27T15:30:23+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

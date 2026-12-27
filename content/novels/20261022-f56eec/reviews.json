@@ -238,5 +238,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-20T16:53:36+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "つらい対立もあるけれど、陽葵の明るさと海斗との絆にすっごく希望が持てる展開で大好き！ 幼馴染の蓮くんも本当は優しい子だって伝わってくるし、みんな幸せになってほしいから次も絶対ハッピーエンドを信じて応援するよ！",
+    "good": "ピンチの中でも前向きなヒロイン",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-27T08:48:33+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

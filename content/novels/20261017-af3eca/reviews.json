@@ -222,5 +222,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-20T04:25:30+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "嘘をつけなくなる胞子という設定が最高！一ノ瀬と美緒が極限状態で手を取り合う姿にめちゃくちゃ萌えました。左近の狂気も含めて関係性が歪んでいて、今後の展開から目が離せません！",
+    "good": "極限状態での二人の関係性",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-27T08:31:39+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

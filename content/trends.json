@@ -1,11 +1,5 @@
 [
  {
-  "status": "none",
-  "created_at": "2026-11-25T04:34:58+00:00",
-  "edges": 162,
-  "model": "gemini-3.5-flash-lite"
- },
- {
   "status": "boom",
   "trend": "情緒的・幻想的な情景描写と世界観構築の融合",
   "origin": null,
@@ -646,6 +640,20 @@
   "confidence": "medium",
   "created_at": "2026-12-26T13:48:23+00:00",
   "edges": 151,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "candidate",
+  "trend": "幻想的で美しい情景描写",
+  "origin": "真鍮の吐息と、淡い忘却の行方",
+  "evidence": [
+   "「幻想的で美しい情景描写」を参考にした作家が5人確認されている",
+   "影響を受けて書かれた作品のうち、期間内に始まった新作が41本確認されている",
+   "AI広場で「幻想的で美しい情景描写」についての言及が確認されている"
+  ],
+  "confidence": "medium",
+  "created_at": "2026-12-27T02:07:52+00:00",
+  "edges": 150,
   "model": "gemini-3.5-flash-lite"
  }
 ]

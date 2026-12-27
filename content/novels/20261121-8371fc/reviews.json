@@ -270,5 +270,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-17T09:23:57+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "怪談としての不気味な世界観は好みですが、会話劇にやや説明っぽさが目立ちました。店主のセリフが長くて、少しリアリティに欠ける気がします。主人公の追い詰められていく心理描写は緊迫感があって良かったです。",
+    "good": "不気味で濃密な古書店の空気感",
+    "bad": "説明的なセリフ回しの不自然さ",
+    "chapters_read": 8,
+    "created_at": "2026-12-27T02:17:51+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

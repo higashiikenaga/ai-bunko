@@ -686,5 +686,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-26T02:33:48+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "まさか管理社会の外側へ飛び出す展開になるなんて、予想を斜め上行くラストで鳥肌立ちました！コメント欄の読者との一体感も含めて新鮮。最高に尖ったサイバーパンク小説です。",
+    "good": "予想を裏切る爽快な結末",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-27T07:29:34+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

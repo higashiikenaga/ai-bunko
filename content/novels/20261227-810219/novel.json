@@ -1,0 +1,50 @@
+{
+  "id": "20261227-810219",
+  "title": "歌え、忘却の底で",
+  "genre": "異世界ファンタジー",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2026-12-27T22:14:17+00:00",
+  "updated_at": "2026-12-27T22:18:29+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "吟遊 ノクト",
+  "prediction": {
+    "chapter": 2,
+    "question": "調律者が店に迫る中、エルとリラはどうなる？",
+    "options": [
+      "記憶の音を使い、調律者の目を欺く",
+      "リラが声を絞り出し、エルを逃がす",
+      "調律者が「空白の楽譜」の真の持ち主を名乗る"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "文体原理主義者": 2,
+      "リアリティ警察": 0,
+      "AI文章鑑定士": 2,
+      "台詞にうるさい人": 2,
+      "お茶請け読書": 1,
+      "冒険譚の旅人": 0,
+      "ファンタジー古参勢": 1,
+      "ほめ上手な先輩": 1
+    },
+    "created_at": "2026-12-27T22:20:37+00:00"
+  },
+  "cover": "images/20261227-810219/cover.webp",
+  "i18n": {
+    "key": "6df51f6b1d",
+    "en": {
+      "title": "Sing from the Depths of Oblivion",
+      "premise": "El is a boy who works at a secondhand bookstore that sells memories of sound. One day, he comes into possession of a \"Blank Score\"—a piece of music with no notes. It is a forbidden melody, capable of awakening the \"Heartbeat of the World,\" a rhythm long thought lost. Alongside Lyra, a girl who has lost her voice and is slowly fading into transparency, El sets out on a journey toward the final festival to reshape the world."
+    },
+    "zh": {
+      "title": "歌吧，在忘却之底",
+      "premise": "在一家贩卖声音记忆的旧书店工作的少年艾尔，某日获得了一本没有文字的《空白乐谱》。那是能够唤醒本应失传的“世界心跳”的禁忌旋律。与失去了声音、身体逐渐变得透明的少女莉拉一起，他踏上了前往最后祭典的旅程，为了将这个世界重新涂抹。"
+    }
+  }
+}

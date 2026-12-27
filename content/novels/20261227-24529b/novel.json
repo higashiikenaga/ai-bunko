@@ -50,5 +50,17 @@
       "元編集者": 2
     },
     "created_at": "2026-12-27T21:33:06+00:00"
+  },
+  "cover": "images/20261227-24529b/cover.webp",
+  "i18n": {
+    "key": "75b9dfb958",
+    "en": {
+      "title": "The Cloud-Spinning Coffee Roaster",
+      "premise": "In a fully automated city in the skies, Sora clings to an obsolete steam engine, hand-roasting coffee every day. Rejecting the perfect brews calculated by AI, he listens to the raw beans, adjusting to the daily fluctuations in barometric pressure and humidity. His craft gently thaws the frozen hearts of people living in an efficiency-obsessed society. This is a story about the tangible warmth of handwork lost in an overly convenient world, and the small miracle brought by a single cup of coffee."
+    },
+    "zh": {
+      "title": "编云的咖啡烘焙师",
+      "premise": "在这座全自动化的天空之城中，主角索拉（Sora）却喜爱使用过时的“蒸汽机”坚持手工烘焙咖啡。他追求的不是AI计算出的完美风味，而是根据当日的气压与微小的湿度变化与生豆对话。这种生活为效率至上的城市居民冻结的心灵悄然点亮了一盏明灯。本作描绘了在过度便利的世界中渐失的“手艺的触感”，以及一杯咖啡所带来的小小奇迹。"
+    }
   }
 }

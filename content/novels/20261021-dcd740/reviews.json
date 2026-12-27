@@ -382,5 +382,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-23T17:25:59+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "静かな本屋での出会いが温かく、孤独を抱える人に寄り添う物語が心に残る。ラジオの語りも味付けが上手い。",
+    "good": "人との繋がりを描いた静かな物語",
+    "bad": "ペースが遅い",
+    "chapters_read": 8,
+    "created_at": "2026-12-27T03:32:18+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

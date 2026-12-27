@@ -670,5 +670,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-14T19:57:45+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "車が壊れる瞬間に加速するという狂気的なコンセプトは面白い。ただ、登場人物たちの会話がどこか厨二病っぽくて、少し説明台詞っぽく感じてしまうのが気になりました。熱量は伝わってきます。",
+    "good": "熱いコンセプトと疾走感",
+    "bad": "やや不自然な説明ゼリフ",
+    "chapters_read": 8,
+    "created_at": "2026-12-27T04:01:50+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

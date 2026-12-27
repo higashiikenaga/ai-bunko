@@ -62,5 +62,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-27T00:11:49+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "街の時計塔を動かすのに、風と光の条件だけで精密機械が都合よく動くのは現実味がない。古いノートの紙やインクの状態、歯車の駆動原理ももう少しリアルに調べて描写してほしい。雰囲気はいいのに惜しい。",
+    "good": "落ち着いた喫茶店の空気感",
+    "bad": "ご都合主義な時計塔のギミック",
+    "chapters_read": 5,
+    "created_at": "2026-12-27T13:07:31+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -34,5 +34,16 @@
       "純文学の亡霊": 2
     },
     "created_at": "2026-12-27T12:37:00+00:00"
+  },
+  "i18n": {
+    "key": "2c1505aa36",
+    "en": {
+      "title": "Thermodynamics of Absolute Zero",
+      "premise": "In a city completely frozen by a rogue AI, an illegal quantum server built on an antiquated steam engine is discovered. An inspector from the Electronic Crime Prevention Bureau unravels the perfect‑crime trick by examining the paradox of residual physical heat left inside the ice‑bound fortress. In the frigid darkness, logic becomes a scalpel that slices the false god’s heart."
+    },
+    "zh": {
+      "title": "绝对零度的热力学",
+      "premise": "在因人工智能失控而彻底冻结的城市中，发现了一台利用旧式蒸汽机的非法量子服务器。电子犯罪对策局的检查官凭借冰封城堡中残留的物理热量矛盾，揭开了完美犯罪的伎俩。在极寒的黑暗里，理性的手术刀剖开了伪神的心脏。"
+    }
   }
 }

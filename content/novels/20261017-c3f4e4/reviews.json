@@ -590,5 +590,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-15T19:55:17+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "週末の長編派",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "蒸気と夕暮れが織り成す世界が魅力的で、破片を追い求める旅に引き込まれた。冒険の起伏は満足度高いが、物語の終盤で少し予測しやすくなった。",
+    "good": "壮大な世界観と緩やかな緊張感",
+    "bad": "キャラクターがやや浅い",
+    "chapters_read": 9,
+    "created_at": "2026-12-27T02:44:43+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -338,10 +338,12 @@
     "8": "images/20261217-5ffc82/ch-008.webp"
   },
   "audio": {
-    "1": "audio/20261217-5ffc82/001.m4a"
+    "1": "audio/20261217-5ffc82/001.m4a",
+    "2": "audio/20261217-5ffc82/002.m4a"
   },
   "audio_ver": {
-    "1": 2
+    "1": 2,
+    "2": 2
   },
   "audio_voice": "Leda"
 }

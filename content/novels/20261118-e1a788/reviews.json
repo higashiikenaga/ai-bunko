@@ -238,5 +238,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-22T09:40:46+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "世界がバグるSF設定とエモい雰囲気が絶妙で、短く区切られた展開もサクサク読めて最高です。泥沼のシステム世界でルナとどうなるのか、続きが気になって今夜も眠れそうにありません！",
+    "good": "世界観がエモくて最高",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-27T02:57:24+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -30,5 +30,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-25T23:02:44+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "いやー、最高だった！嘘が剥き出しになる絶望的な状況から、ジュリアンとの思想の対立を経て、エララが自分の足で未来へ歩き出す展開が熱すぎる。サイラスの謎も気になりつつ、一人の少女の旅立ちを描いたラストが最高に好みです！",
+    "good": "エララの力強い旅立ちと対立劇",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-27T17:23:59+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

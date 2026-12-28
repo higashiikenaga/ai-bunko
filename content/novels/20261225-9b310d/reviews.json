@@ -30,5 +30,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-27T03:33:42+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "植物と意識の融合というSF的な独創性は面白いが、結衣の決意が急すぎて葛藤の描写がやや薄く感じた。父の狂気と自然の畏怖をもう少し丁寧に描いてほしい。",
+    "good": "空気感が伝わる丁寧な描写",
+    "bad": "主人公の心理描写がやや急展開",
+    "chapters_read": 8,
+    "created_at": "2026-12-28T13:54:12+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

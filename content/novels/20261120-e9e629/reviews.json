@@ -158,5 +158,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-27T14:27:36+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "テンポ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "レイルとセレスティアのやり取りが熱く、追っ手との戦闘は手に汗握るが、説明が長くてテンポが落ちるのが残念。特にセレスティアの嘘がつけない設定は斬新だが、回収までの時間が長く感じた。",
+    "good": "緊張感ある戦闘",
+    "bad": "展開が遅い",
+    "chapters_read": 4,
+    "created_at": "2026-12-28T09:52:20+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -34,5 +34,17 @@
       "百冊斬り": 2
     },
     "created_at": "2026-12-28T09:46:32+00:00"
-  }
+  },
+  "i18n": {
+    "key": "e536cfe406",
+    "en": {
+      "title": "The Scent of Pale Crimson and the Margins of the Night",
+      "premise": "A young man studying the art of antique book restoration discovers a \"lost letter without an addressee\" tucked inside an old volume of poetry. As he traces the letter's origins, he begins to share quiet moments with a mysterious woman who frequents a late-night cafe. A record of youth imbued with adult sentiment, where unspoken feelings dissolve into the bitterness of coffee and the fragrance of night-blooming cherry blossoms."
+    },
+    "zh": {
+      "title": "淡红之香与夜之留白",
+      "premise": "一名学习古籍修复的青年，在一本旧诗集中发现了一封“没有收件人的失落信件”。在追寻信件主人的过程中，他开始与一位常出现在深夜咖啡馆的神秘女子，共同度过一段静谧的时光。无法言说的思绪，在咖啡的苦涩与夜樱的芬芳中缓缓融化。这是一部蕴含着成年人情感色彩的青春记录。"
+    }
+  },
+  "cover": "images/20261228-db634b/cover.webp"
 }

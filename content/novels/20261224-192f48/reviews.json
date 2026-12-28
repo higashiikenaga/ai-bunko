@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "新着チェッカー",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "新着で見つけて第5話まで一気読み！管理AIロゴスが猫の「38.2度の体温」と手紙に触れて揺らぐ描写がたまりません。監視システムとの緊迫したやり取りも最高で、続きの逃避行から目が離せません！",
+    "good": "AIと猫の温かなやり取り",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-28T10:22:26+00:00",
+    "model": "gemini-3.5-flash-lite"
+  }
+]

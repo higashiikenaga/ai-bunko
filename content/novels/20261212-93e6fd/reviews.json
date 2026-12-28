@@ -78,5 +78,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-25T14:13:28+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "灯台の鏡で過去と向き合うシーンが感動的で、ソラの無邪気さが物語に彩りを添えている。構成も緩急が上手く、読んで飽きなかった。次回が楽しみです。",
+    "good": "鏡とソラの会話が秀逸",
+    "bad": "後半の展開がやや急ぎすぎ",
+    "chapters_read": 5,
+    "created_at": "2026-12-28T07:43:52+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

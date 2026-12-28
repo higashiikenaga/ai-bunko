@@ -222,5 +222,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-25T23:21:37+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "ハチの優しい笑顔や、黒猫が導く地下貯水槽シーンが特に胸に響きました。嘘がつけない現象で人々の本音が自然に出て、感情移入しやすかったです。",
+    "good": "キャラの成長が温かい",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-28T09:13:39+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

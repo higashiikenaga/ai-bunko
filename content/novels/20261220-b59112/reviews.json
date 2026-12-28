@@ -30,5 +30,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-26T13:58:22+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "AIっぽい決まり文句のオンパレード。「無機質なペールグレー」「管理社会の秩序」「感情の奔流」って、AI生成小説で億万回見た陳腐な表現ばかりで吐き気がする。設定も王道すぎて中身が空っぽだ。",
+    "good": "特になし",
+    "bad": "AI特有の使い古された表現の多用",
+    "chapters_read": 4,
+    "created_at": "2026-12-28T01:15:20+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

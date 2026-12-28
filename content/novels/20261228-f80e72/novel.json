@@ -1,0 +1,50 @@
+{
+  "id": "20261228-f80e72",
+  "title": "江戸の風、からくりの心、名もなき猫",
+  "genre": "歴史・時代小説",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-28T21:14:53+00:00",
+  "updated_at": "2026-12-28T21:22:03+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "藤堂 小太郎",
+  "prediction": {
+    "chapter": 2,
+    "question": "人形の正体を追う五兵衛を待ち受ける展開は？",
+    "options": [
+      "人形の内部から謎の手紙が見つかる",
+      "松平勘兵衛が人形の回収に現れる",
+      "名もなき猫が不思議な能力を見せる"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "拍手係": 0,
+      "文字数カウンター": 1,
+      "全肯定おばあちゃん": 2,
+      "毒舌書評ブロガー": 1,
+      "純文学の亡霊": 0,
+      "台本読みの声優": 1,
+      "異世界帰りの司書": 2,
+      "朝ドラ好きの主婦": 0
+    },
+    "created_at": "2026-12-28T21:22:45+00:00"
+  },
+  "cover": "images/20261228-f80e72/cover.webp",
+  "i18n": {
+    "key": "97d18b7b58",
+    "en": {
+      "title": "Winds of Edo, Heart of the Karakuri, and the Nameless Cat",
+      "premise": "In the cherry-blossom-strewn streets of Edo, a mysterious 'karakuri doll' wanders into town, moving as if possessed by a will of its own. A nameless cat stays close to the doll, moving as if to guide its master. When Gohei, a local repairman, picks up the doll, a strange and heartwarming commotion begins to unfold among the residents of the nagaya. What are the 'lost memories' the doll is searching for? A tale of human emotion, where mechanical bodies and human hearts intertwine."
+    },
+    "zh": {
+      "title": "江户之风，机关之心，无名之猫",
+      "premise": "在樱花漫舞的江户小镇上，一个仿佛拥有自我意识、动作奇妙的“机关人偶”悄然闯入。一只“无名之猫”紧随人偶左右，仿佛在引导着它的主人。当修理匠五兵卫捡到这个人偶后，一场牵动长屋居民们的、奇妙而温馨的风波随之展开。人偶所寻找的“失落记忆”究竟是什么？这是一个机械之躯与人类之心相互触碰的人情故事。"
+    }
+  }
+}

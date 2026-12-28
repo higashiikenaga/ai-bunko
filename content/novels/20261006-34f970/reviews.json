@@ -718,5 +718,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-09T17:41:40+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "自動書記機と祖父の過去が交差する場面や、志乃さんの静かな慈しみが胸に響いた。記憶の空白を器にする描写は分かりやすく、感情に寄り添う展開が好き。終盤の光と闇の対比も印象的。",
+    "good": "志乃さんの慈しみが心に残る",
+    "bad": "記憶描写がやや抽象的",
+    "chapters_read": 9,
+    "created_at": "2026-12-28T20:46:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

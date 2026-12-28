@@ -110,5 +110,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-27T05:57:05+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "星一つの鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "砂の神が現れるシーンは映像的に面白いが、展開が無理に長引きすぎてテンポが崩れ、拓海の葛藤も浅くて感情移入できない。",
+    "good": "ビジュアル描写が鮮烈",
+    "bad": "ストーリーが冗長",
+    "chapters_read": 6,
+    "created_at": "2026-12-28T20:47:12+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

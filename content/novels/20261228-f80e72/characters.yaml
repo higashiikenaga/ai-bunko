@@ -1,0 +1,56 @@
+- name: 五兵衛
+  role: 主人公
+  age: 28
+  gender: 男性
+  appearance: 手に油汚れのついた作業着、少し乱れた髪、鋭いが優しい目元
+  personality: 職人気質で不器用だが、困っている人を放っておけない。一人称は「俺」。
+  speech_style: ぶっきらぼうだが、どこか温かみのある江戸言葉。
+  background: 下町の長屋で、壊れた道具を直して暮らす小さな修理屋。
+  motivation: からくり人形の「心」を守り、その謎を解き明かすこと。
+  relationships:
+  - name: お琴
+    relation: 幼馴染で信頼する友人
+  - name: 松平 勘兵衛
+    relation: 対立する宿敵
+  arc: 単なる「物の修理屋」から、物に宿る「心」を理解し、守るべきものを見出す者へと成長する。
+- name: お琴
+  role: 相棒
+  age: 19
+  gender: 女性
+  appearance: 艶やかな黒髪をまとめた、清潔感のある着物姿
+  personality: 明るく快活で、観察眼が鋭い。一人称は「私」。
+  speech_style: はきはきとした、威勢の良い江戸娘の口調。
+  background: 長屋の近くにある茶屋の看板娘。
+  motivation: 長屋の平穏を守ることと、五兵衛の力になること。
+  relationships:
+  - name: 五兵衛
+    relation: 親しい友人
+  arc: 騒動を通じて、ただの明るい娘から、困難な状況でも人々を支える芯の強さを持つ女性へ。
+- name: 松平 勘兵衛
+  role: 敵役
+  age: 45
+  gender: 男性
+  appearance: 隙のない着こなし、冷徹な眼光、威圧的な佇まい
+  personality: 合理主義者で、美や価値を支配下に置こうとする。一人称は「私」。
+  speech_style: 威厳があり、冷たくて隙のない言葉遣い。
+  background: 幕府の珍品収集や管理を任務とする、高位の役人。
+  motivation: からくり人形の技術と価値を独占し、権威の象徴にすること。
+  relationships:
+  - name: 五兵衛
+    relation: 人形を巡って対立する人物
+  arc: 人形が持つ「心」という非合理な美しさに直面し、自らの価値観が揺らぐ。
+- name: お雛
+  role: 物語の鍵となる存在
+  age: 50
+  gender: 不明
+  appearance: 精巧な木細工の体、美しい着物、時折人間のように見える瞳
+  personality: 言葉は発しないが、仕草に深い感情が宿っている。
+  speech_style: 無言（身振り手振りと、微かな歯車の音）。
+  background: かつての天才職人が、亡き娘への想いを込めて作り上げた傑作。
+  motivation: 職人の未練と想いを、「最後の舞」によって完結させること。
+  relationships:
+  - name: 五兵衛
+    relation: 拾い主
+  - name: 名もなき猫
+    relation: 導き手
+  arc: 失われた記憶（目的）を遂行し、役割を終えて静かに眠りにつく。

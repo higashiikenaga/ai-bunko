@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-27T15:16:10+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "源三郎の決意とお滝の警戒心が、海底の謎を引き立てる。雰囲気は暗いが、対話が緊張感を増す。",
+    "good": "対話が熱い",
+    "bad": "描写がやや重い",
+    "chapters_read": 2,
+    "created_at": "2026-12-28T12:08:43+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

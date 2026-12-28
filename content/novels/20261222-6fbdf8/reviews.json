@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-23T20:01:33+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝活読書",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "朝の肌寒い空気の中で読むのに最高なスチームパンク！熱力学を駆使して冷徹なコアに挑むエリオスの技術者魂にしびれました。圧倒的なスケールの世界観と、緊迫感あふれる第4話の対峙シーンがたまりません！",
+    "good": "熱力学を活かした緊迫感ある対峙",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-28T12:37:16+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

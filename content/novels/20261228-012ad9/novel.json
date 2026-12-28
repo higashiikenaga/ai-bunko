@@ -1,0 +1,51 @@
+{
+  "id": "20261228-012ad9",
+  "title": "水底のシンクロニシティ：波間を駆ける名もなき歯車たち",
+  "genre": "群像劇",
+  "status": "ongoing",
+  "target_chapters": 5,
+  "created_at": "2026-12-28T02:24:15+00:00",
+  "updated_at": "2026-12-28T02:26:11+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "五十嵐 チーム",
+  "prediction": {
+    "chapter": 2,
+    "question": "凪沙は古遺跡図をチームに提示するか",
+    "options": [
+      "凪沙が図を公開し戦術会議を開く",
+      "図を隠し密かに実験戦術を導入",
+      "図が偽情報と判明しチームが混乱"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "締切の鬼編集": 0,
+      "元編集者": 2,
+      "ラブコメ中毒": 1,
+      "文字数カウンター": 1,
+      "元文芸部部長": 0,
+      "伏線回収マニア": 2,
+      "ハッピーエンド信者": 0,
+      "書店員の目": 2
+    },
+    "created_at": "2026-12-28T02:26:13+00:00"
+  },
+  "i18n": {
+    "key": "fb61d39543",
+    "en": {
+      "title": "Synchrony Beneath the Water: Nameless Gears Racing Through the Waves",
+      "premise": "Talented twin ace players are eclipsed by the hopeful understudies, and a data‑driven manager steps up to rescue the team. They devise a bold scheme: applying the blueprint of an ancient seabed ruin they accidentally uncovered to modern sports tactics. This coming‑of‑age ensemble drama shows how the unheralded “gears” of the squad combine their efforts to forge a monumental victory."
+    },
+    "zh": {
+      "title": "水底的同步性：波间奔跑的无名齿轮们",
+      "premise": "天赋异禀的双子王牌被潜伏在背后的候补选手所掩盖，数据至上主义的经理人挺身而出拯救团队。他们大胆构想，将偶然发现的古代海底遗迹结构图转用于现代体育战术。青春群像剧描绘了这些并非主角的“齿轮”们，如何携手推动团队走向巨大的胜利。"
+    }
+  },
+  "cover": "images/20261228-012ad9/cover.webp"
+}

@@ -62,5 +62,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-25T08:03:17+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第6話まで一気に読んじゃいました！監視社会から逃げるレンくんのサバイバルがスリリングで最高です。トラブルを乗り越えて書き続けてくれている作者様、本当にありがとうございます！次の更新も心から楽しみにしています！",
+    "good": "書き続けてくれていること",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-28T02:57:18+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

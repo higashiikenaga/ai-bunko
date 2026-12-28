@@ -46,5 +46,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-26T02:20:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "夢見る書店員の卵",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "書店員として、こんなワクワクする不気味な本を自分の棚に並べたくてたまりません！瀬良さんの体が透けていくシーンのゾクゾク感や、不穏な猫の存在感が抜群で、続きが気になって夜も眠れなくなっちゃいます。推せる主人公の誕生です！",
+    "good": "じわじわと恐怖が増す演出",
+    "bad": "",
+    "chapters_read": 2,
+    "created_at": "2026-12-28T18:52:21+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

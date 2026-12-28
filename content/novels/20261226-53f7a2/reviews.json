@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-26T12:23:23+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "砂が降る村の恐怖は映えるが、展開はやや遅く、語り口がぎこちない。キャラに共感は薄い。新作感はあるが、次の話が待ち遠しい。あと、ラジオの音が不気味で印象に残る。",
+    "good": "砂が降るイメージ怖い",
+    "bad": "語り口がぎこちない",
+    "chapters_read": 2,
+    "created_at": "2026-12-28T18:04:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

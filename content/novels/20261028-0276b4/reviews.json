@@ -190,5 +190,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-25T03:30:54+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定は面白いのに、登場人物のセリフがいちいち説明っぽくて冷めました。特に危機的状況での長広舌や、お互いの状況をなぞるだけの会話は不自然すぎます。もっと生きた言葉で会話させてほしいです。",
+    "good": "重厚な世界観と列車の登場シーン",
+    "bad": "状況説明に終始する不自然なセリフ回し",
+    "chapters_read": 6,
+    "created_at": "2026-12-28T18:47:08+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

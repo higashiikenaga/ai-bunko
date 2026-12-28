@@ -34,5 +34,16 @@
       "ミステリー初心者": 1
     },
     "created_at": "2026-12-28T14:28:50+00:00"
+  },
+  "i18n": {
+    "key": "b3c9c3f559",
+    "en": {
+      "title": "The Blind Spot in Obsidian's Observation Records",
+      "premise": "In a research facility completely cut off from the outside world, the director dies under mysterious circumstances within a locked room. Around the body lie torn star charts and out-of-season migratory bird feathers. By reconstructing the vast amount of remaining observation data and fragmentary literature, the truth behind this impossible crime begins to close in."
+    },
+    "zh": {
+      "title": "黑曜石观测记录中的盲区",
+      "premise": "在与世隔绝的研究所密室中，所长离奇身亡。尸体周围散落着被撕碎的星图以及不合时节的候鸟羽毛。通过重构海量的残留观测数据与文献碎片，逐渐逼近这起不可能犯罪的真相。"
+    }
   }
 }

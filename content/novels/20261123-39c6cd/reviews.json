@@ -174,5 +174,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-26T13:14:33+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "凱と氷室の理論と感情のぶつかり合いが胸に響くし、凪の静かな支えも印象的。特に第5話の『歪んだ天秤』での高城との駆け引きが緊張感満載だった。ただ、理論説明がやや長くてテンポが落ちる場面がある。",
+    "good": "キャラ掛け合いが熱い",
+    "bad": "説明が長く冗長",
+    "chapters_read": 9,
+    "created_at": "2026-12-28T14:37:30+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

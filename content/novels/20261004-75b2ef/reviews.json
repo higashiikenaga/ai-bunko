@@ -926,5 +926,21 @@
     "chapters_read": 12,
     "created_at": "2026-12-28T13:42:52+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "AIが書いたような薄っぺらい感動の押し売り。「言葉にしなくても、伝わってくるものがある」とか、陳腐な言い回しのオンパレードで鳥肌が立った。難病と猫という安易な組み合わせも涙を誘おうとする魂胆が見え見えで冷める。誰がこんな記号的なドラマに熱狂するんだか。",
+    "good": "特になし",
+    "bad": "AI臭い決まり文句の乱用",
+    "chapters_read": 11,
+    "created_at": "2026-12-28T15:01:06+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

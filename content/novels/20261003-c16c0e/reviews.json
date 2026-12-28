@@ -638,5 +638,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-25T22:15:12+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝活読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "朝の一杯で読んだだけだけど、江戸の長屋が活き活きと描かれ、双子の古本屋と源次の掛け合いが楽しかった。禁書の謎も引き込まれるが、展開がやや急ぎ気味。",
+    "good": "双子と源次の掛け合いが面白い",
+    "bad": "展開がやや急ぎすぎ",
+    "chapters_read": 4,
+    "created_at": "2026-12-28T06:20:15+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

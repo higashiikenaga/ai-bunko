@@ -175,5 +175,8 @@
     }
   ],
   "completed_at": "2026-12-12T19:19:00+00:00",
-  "sequel_id": "20261214-bab333"
+  "sequel_id": "20261214-bab333",
+  "illustrations": {
+    "5": "images/20261208-979a6d/ch-005.webp"
+  }
 }

@@ -53,5 +53,16 @@
     },
     "created_at": "2026-12-28T22:03:01+00:00"
   },
-  "cover": "images/20261228-a592cd/cover.webp"
+  "cover": "images/20261228-a592cd/cover.webp",
+  "i18n": {
+    "key": "3e335b0fe1",
+    "en": {
+      "title": "To the Stardust Lighthouse: Tracing the Voyage of Memory",
+      "premise": "After Kai and his friends reclaimed the wind on Yakusoku Hill, they once again board the Sky Lullaby to fill the scattered \"Blank Maps\" that dot the world. Along the journey they discover the legendary \"Stardust Lighthouse,\" said to guide lost memories, and are led on a quest to find the \"continuation\" of their father's diary. It becomes a heart‑warming record‑travel that values the quiet moments shared with the people they meet more than simply reaching the destination."
+    },
+    "zh": {
+      "title": "星屑灯塔：追寻记忆的航路",
+      "premise": "在約束の丘夺回风之后，Kai等人再次乘坐スカイ・ララバイ号，踏上填补遍布世界的空白の地図的旅程。途中他们得知传说中的星屑の灯台，据说能指引失落的记忆，于是踏上寻找父亲留下的日记“续篇”的旅程。这是一段温暖人心的记录之旅，重在途中与相遇之人的点滴时光，而非单纯抵达终点。"
+    }
+  }
 }

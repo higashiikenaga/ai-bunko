@@ -30,5 +30,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-28T03:21:05+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "宇宙の終焉と情報の葛藤が壮大に描かれ、エリオとカイルの哲学的対立が胸に残ります。特異点の描写が特に光ります。読んでいると時間の感覚が揺らぎ、選択の重みが身に染みてくる。",
+    "good": "情報と哲学の融合が秀逸",
+    "bad": "展開がやや冗長",
+    "chapters_read": 6,
+    "created_at": "2026-12-28T15:24:00+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

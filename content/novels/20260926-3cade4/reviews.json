@@ -798,5 +798,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-25T23:14:20+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "記憶を取り戻すか、現在の絆を選ぶかの葛藤に説得力があって引き込まれました。カエルの変貌ぶりやリラの言葉も心情の変化として自然で良かったです。",
+    "good": "動機と心の動きの描写に納得感がある",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-28T16:00:07+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

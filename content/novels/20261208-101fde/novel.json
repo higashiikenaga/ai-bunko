@@ -194,10 +194,12 @@
     "5": "images/20261208-101fde/ch-005.webp"
   },
   "audio": {
-    "1": "audio/20261208-101fde/001.m4a"
+    "1": "audio/20261208-101fde/001.m4a",
+    "2": "audio/20261208-101fde/002.m4a"
   },
   "audio_ver": {
-    "1": 2
+    "1": 2,
+    "2": 2
   },
   "audio_voice": "Fenrir"
 }

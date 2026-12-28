@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-07T09:36:14+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "歴史散歩の人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "レンの嘘をつけない呪いと、真実に挑む姿が印象的。空の舞台は盛り上がるが、設定がやや抽象的で歴史的な雰囲気は薄い。さらに、キャラクター同士の対話も熱く、緊張感を高めてくれる。",
+    "good": "空中戦術と葛藤が魅力",
+    "bad": "歴史的雰囲気が弱い",
+    "chapters_read": 6,
+    "created_at": "2026-12-28T15:31:25+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

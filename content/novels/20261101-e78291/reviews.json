@@ -270,5 +270,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-25T13:48:39+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "朝のバスで読んだら、異様な儀式とAI融合が不気味に光ってて、緊張感が止まらない。特に第3話の回路描写が胸に残った。全体的に世界観が濃く、読後もしばらく余韻が残ります。",
+    "good": "回路描写が鮮烈",
+    "bad": "結末がやや急ぎすぎ",
+    "chapters_read": 4,
+    "created_at": "2026-12-28T19:56:14+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

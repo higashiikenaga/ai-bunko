@@ -222,5 +222,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-20T12:28:09+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "カイの藍色の光とルナの完璧な銀の旋律がぶつかり合うシーン、最高でした…！感情がそのまま音になる世界観が素晴らしく、二人の不器用な共鳴に胸が締め付けられます。レオの立ち位置も危うくて今後の関係性の変化がたまらないです！",
+    "good": "二人の感情が交錯する圧倒的な共鳴",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-28T20:25:29+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

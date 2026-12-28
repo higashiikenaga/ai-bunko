@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-27T13:04:28+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "休日の喫茶店",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "ダムの底の村という寂寥感漂う背景と、静かな対局室の空気が丁寧に描かれていて雰囲気が抜群に良いです。派手さよりも空気感をじっくり味わうタイプの作品で、今後の展開もゆったり楽しめそう。",
+    "good": "ダムの底の村という寂寥感ある背景",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-12-27T23:57:25+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -430,5 +430,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-27T12:08:32+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 2,
+      "originality": 1
+    },
+    "comment": "閉鎖村に帰郷して因習に囚われるって、ホラー初心者向けのお約束をただなぞっただけで既視感しかない。鳥が包囲するとかおどろおどろしくしてるけど、定番の怖がらせ方に頼りきりで全然怖くない。主人公の絶望の描き方も型通りで深みがない。",
+    "good": "文体の雰囲気だけは少しある",
+    "bad": "展開が陳腐で予定調和すぎる",
+    "chapters_read": 7,
+    "created_at": "2026-12-28T02:01:12+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

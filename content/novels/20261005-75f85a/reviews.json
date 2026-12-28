@@ -462,5 +462,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-16T20:04:29+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "熱を独占する氷の世界という設定が最高に魅力的！真実を追うエリアスと守るカイルのバディ感も熱く、序盤から一気に引き込まれました。次々と明かされる世界の秘密にワクワクが止まりません！",
+    "good": "世界観と魅力的なキャラクターたち",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-28T17:38:20+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

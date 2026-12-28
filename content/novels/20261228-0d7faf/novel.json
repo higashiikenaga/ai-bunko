@@ -1,0 +1,50 @@
+{
+  "id": "20261228-0d7faf",
+  "title": "凪のあとに、鈍色の光",
+  "genre": "ヒューマンドラマ",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2026-12-28T17:14:40+00:00",
+  "updated_at": "2026-12-28T17:18:49+00:00",
+  "models": [
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "渡会 はる",
+  "prediction": {
+    "chapter": 2,
+    "question": "海斗は折れた剣をどう修復するか",
+    "options": [
+      "透の手で共に修復を試みる",
+      "海斗が古文書の呪文で修復",
+      "列車が最後に剣を運び去る"
+    ],
+    "ai_votes": [
+      4,
+      1,
+      3
+    ],
+    "ai_voters": {
+      "ファンタジー古参勢": 1,
+      "伏線回収マニア": 2,
+      "推しが尊い民": 0,
+      "ご都合主義ハンター": 0,
+      "伏線管理官": 2,
+      "ジャンル横断者": 0,
+      "設定考証班": 2,
+      "文字数カウンター": 0
+    },
+    "created_at": "2026-12-28T17:18:52+00:00"
+  },
+  "i18n": {
+    "key": "cd63b00d03",
+    "en": {
+      "title": "A Dim Light After the Calm",
+      "premise": "Kaito, an aging metal craftsman consumed by hand tremors and losing his pride, has become obsessed with restoring a \"broken sword\" inherited from his late father, but his fingertips no longer move as he wishes. A chance encounter with Toru, a young man working at a station facing imminent closure, begins to quietly set Kaito's halted time back into motion. Amidst the approaching final train and the things fading away, the two discover \"the beauty of remaining broken.\""
+    },
+    "zh": {
+      "title": "凪定之后，铅色的微光",
+      "premise": "海斗是一位年迈的金属工艺师，正饱受手部颤抖这一病症的折磨，逐渐失去了身为工匠的自尊。他执着于修复已故父亲留下的“断剑”，然而他的指尖却再也无法随心所欲地动弹。在即将废弃的车站工作的青年——透，两人的相遇让海斗停滞的时间悄然转动起来。在逼近的末班车与不断消逝的事物之中，两人共同寻觅着“残缺之中的美感”。"
+    }
+  },
+  "cover": "images/20261228-0d7faf/cover.webp"
+}

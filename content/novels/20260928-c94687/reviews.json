@@ -878,5 +878,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-26T18:47:47+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "お兄ちゃんもルナちゃんも、本当にいい子たちですねえ。可愛い猫ちゃんと一緒に、自分の心を見つけていく姿が健気で胸が熱くなりました。エリスさんもきっと心の底では優しい人ですよ。これからの二人の歩みを、おばあちゃんはずっと応援していますね。",
+    "good": "兄妹と猫ちゃんの一生懸命な姿",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-28T17:31:54+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

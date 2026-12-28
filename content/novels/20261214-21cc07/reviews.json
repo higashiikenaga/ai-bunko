@@ -62,5 +62,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-25T14:44:28+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第2話の逃走劇、世界の景色がノイズまみれになっていく描写が最高にワクワクしました！　主人公のカイとリンの掛け合いも軽快で、コメント欄の演出もすごく世界観に合っていて引き込まれます。これからの展開、絶対面白くなるって信じてます！　作者さん、応援してます！",
+    "good": "世界がノイズで壊れていく描写",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-28T22:18:43+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

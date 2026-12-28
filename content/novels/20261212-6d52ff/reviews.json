@@ -78,5 +78,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-23T07:20:17+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "古びた村と泥の儀式が重ね合う不気味さは好き。でも展開が遅く、キャラに感情移入しにくい。さらに、語り口が時折散漫で、読めずに苦手だった。",
+    "good": "独創的設定と雰囲気",
+    "bad": "展開遅い、キャラ薄い",
+    "chapters_read": 7,
+    "created_at": "2026-12-28T03:18:28+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

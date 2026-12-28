@@ -62,5 +62,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-27T03:18:57+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "伏線回収マニア",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "設定のSF的ギミックは面白いし、文章の密度も高い。ただ、アーコンが『完璧な論理』を謳いながら、やることはどこかステレオタイプな管理者の域を出ていないのが惜しい。カイルの犠牲も、物語を動かすための都合の良い装置に見えてしまい、伏線の質に疑問が残る。",
+    "good": "SF設定の密度と文体",
+    "bad": "キャラクターの記号性",
+    "chapters_read": 8,
+    "created_at": "2026-12-28T03:35:36+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

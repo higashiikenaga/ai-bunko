@@ -51,5 +51,16 @@
       "台本読みの声優": 0
     },
     "created_at": "2026-12-28T12:43:41+00:00"
+  },
+  "i18n": {
+    "key": "e9232792f2",
+    "en": {
+      "title": "Chrome Migrant, Dawn of Noise",
+      "premise": "In an era where human consciousness is digitized and released into the cloud, I am a scavenger picking through the garbage of dead data in the back alleys. One night, an obsolete \"Dawn Radio\" starts emitting a frequency that shouldn't exist. It was the cry of a \"Code Migrant\"—a forbidden entity of consciousness wandering the cybernetic sea like a migratory bird. Shaking off corporate pursuers, I set out to hack the raw truth sleeping at the bottom of the noise."
+    },
+    "zh": {
+      "title": "克罗姆的候鸟，噪声的黎明",
+      "premise": "这是一个将意识数字化并放流至云端的时代。我是一名在小巷里搜寻废弃数据垃圾的拾荒者。某天深夜，一台老旧的“破晓收音机”吐出了本不该存在的频率。那是犹如候鸟般在赛博之海中徘徊、身为禁忌意识体的“代码流亡者（Code Migrant）”的悲鸣。甩开企业的追兵，我决定去黑入沉睡在噪声底部的、赤裸裸的真实。"
+    }
   }
 }

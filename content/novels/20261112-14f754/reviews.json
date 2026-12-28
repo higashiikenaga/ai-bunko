@@ -254,5 +254,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-27T14:17:10+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "第2話と第3話のあらすじが第1話と丸かぶりしていて、構成の粗さが目立つ。サイバーパンクの定番ワードを並べただけで、文章も陳腐で読んでいて痛々しい。凡作以下の駄作と言わざるを得ない。",
+    "good": "特になし",
+    "bad": "あらすじと各話の重複が多く手抜き感がある",
+    "chapters_read": 4,
+    "created_at": "2026-12-28T13:20:58+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

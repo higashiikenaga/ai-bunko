@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-27T11:44:45+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "線路のない場所から聞こえる列車の音や、主人公の身体が透けていく描写にゾクッとした。怪談だけど、鏡の向こうへ向かう旅の始まりという感じで展開が動いていくのがワクワクして面白い。続きがすごく気になる！",
+    "good": "異界へ踏み出す不気味な旅の始まり",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-12-28T13:28:22+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

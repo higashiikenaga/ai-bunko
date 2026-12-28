@@ -30,5 +30,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-23T20:48:04+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "カイとリンが崩壊した空で手を握り合うシーンは胸が熱くなるけど、恋愛要素がほとんどなくて、甘酸っぱさは期待外れ。世界観は面白いが、感情の揺らぎが薄い。",
+    "good": "崩壊空のシーンが胸熱",
+    "bad": "恋愛要素がほぼなし",
+    "chapters_read": 5,
+    "created_at": "2026-12-28T06:59:02+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

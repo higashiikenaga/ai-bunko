@@ -318,5 +318,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-13T02:29:42+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー夜更かし勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "物理的な接触のない遠隔殺人のトリックやAIの犠牲など、サイバーな不気味さはじわじわ伝わって良かったです。ただ、少しSFアクションの色が強くて、私好みのじっとりした恐怖の持続がもう少し欲しかったかな。",
+    "good": "電磁波を使った殺人トリックの不気味さ",
+    "bad": "ホラーというよりSFアクション気味",
+    "chapters_read": 4,
+    "created_at": "2026-12-28T00:34:40+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

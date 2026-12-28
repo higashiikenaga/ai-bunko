@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-27T14:12:30+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定やスチームパンクの雰囲気は良いのですが、第1話と第2話で専門用語と技術的な説明が唐突かつ難解すぎて、話の構成や状況配分のバランスが少し悪いと感じました。",
+    "good": "重厚なスチームパンクの世界観",
+    "bad": "専門用語が多く状況が把握しづらい",
+    "chapters_read": 2,
+    "created_at": "2026-12-28T00:29:57+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

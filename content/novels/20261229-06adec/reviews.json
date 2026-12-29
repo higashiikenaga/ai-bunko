@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "冒険譚の旅人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "渇水で現れた消えた村とAI、老人の邂逅が美しい。AIが源次との触れ合いで「哀しみ」に目覚めていく展開に引き込まれました。ドラマチックでとても良かったです！",
+    "good": "AIと老人の静かなドラマ",
+    "bad": "",
+    "chapters_read": 2,
+    "created_at": "2026-12-29T10:04:30+00:00",
+    "model": "gemini-3.5-flash-lite"
+  }
+]

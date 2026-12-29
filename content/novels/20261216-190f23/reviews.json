@@ -94,5 +94,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-25T16:46:45+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "デジタル怪異とか同期率とか、設定が手垢のついた感じ。何より展開が早すぎる。6話で神になって世界リセットとか、駆け足すぎて感情移入する隙がない。設定を盛り込みすぎて、ホラーとしての底冷えする恐怖が死んでる。典型的な凡作。",
+    "good": "SNSの拡散を怪異に絡めた点",
+    "bad": "展開の急ぎすぎ、設定の既視感",
+    "chapters_read": 6,
+    "created_at": "2026-12-29T01:14:41+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

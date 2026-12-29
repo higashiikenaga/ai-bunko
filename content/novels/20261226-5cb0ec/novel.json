@@ -245,10 +245,12 @@
   },
   "completed_at": "2026-12-28T16:55:27+00:00",
   "audio": {
-    "1": "audio/20261226-5cb0ec/001.m4a"
+    "1": "audio/20261226-5cb0ec/001.m4a",
+    "2": "audio/20261226-5cb0ec/002.m4a"
   },
   "audio_ver": {
-    "1": 2
+    "1": 2,
+    "2": 2
   },
   "audio_voice": "Orus"
 }

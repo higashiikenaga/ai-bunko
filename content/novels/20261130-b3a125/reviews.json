@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-18T00:53:29+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "真実の呪いで言葉が刃になる描写は面白いが、全体的にホラー要素が足りず期待外れ。アラリックの冷徹さが光るけど。",
+    "good": "刃の言葉描写がユニーク",
+    "bad": "ホラー要素が不足",
+    "chapters_read": 4,
+    "created_at": "2026-12-29T07:43:52+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

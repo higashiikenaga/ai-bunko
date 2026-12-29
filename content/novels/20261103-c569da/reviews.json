@@ -334,5 +334,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-28T00:34:40+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "灯台の闇とAIの哀歌で足が止まる。探偵とルミナの駆け引きは面白いが、展開が少し鈍く感じた。",
+    "good": "AI対決の独創性",
+    "bad": "展開がやや鈍い",
+    "chapters_read": 4,
+    "created_at": "2026-12-29T00:08:48+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

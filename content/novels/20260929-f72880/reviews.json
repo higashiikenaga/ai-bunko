@@ -574,5 +574,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-18T00:10:32+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "異世界帰りの司書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "記憶売買というSF設定と本格ミステリーの融合がたまらない！十年前の事故の真相が判明する第6話の圧倒的な絶望感と、そこから立ち上がる主人公の熱さが最高。世界観の作り込みも深く、一気に引き込まれました。",
+    "good": "記憶改竄の真実が暴かれる重厚な展開",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2026-12-29T00:22:29+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

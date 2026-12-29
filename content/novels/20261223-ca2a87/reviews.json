@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-24T08:54:58+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "雰囲気いいですね！導入から不気味さが全開で、一気に引き込まれました。辰蔵さんのパニック具合とかトメさんの喋り方が目に浮かぶようです。惣吉くんがどうなったのか気になるし、続きを電車の中でサクッと読みたい感じ！",
+    "good": "ゾクゾクする雰囲気作り",
+    "bad": "",
+    "chapters_read": 1,
+    "created_at": "2026-12-29T11:28:23+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

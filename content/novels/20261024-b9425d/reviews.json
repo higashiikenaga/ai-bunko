@@ -478,5 +478,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-24T20:54:07+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "物語は面白いが、会話が説明的で自然さに欠ける。感覚データの整理作業の描写は独創的だが、キャラクターの声が薄い。",
+    "good": "独創的設定",
+    "bad": "会話が不自然",
+    "chapters_read": 8,
+    "created_at": "2026-12-29T09:07:01+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

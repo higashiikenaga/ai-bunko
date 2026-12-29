@@ -46,5 +46,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-28T06:59:02+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "伏線管理官",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "設定は面白いのに展開が急ぎすぎ。4話で核心の「二層目」を出すのは早すぎるし、都合よく「オーバーライド」で解決しすぎじゃない？伏線として提示した「嘘とバグ」の法則が、能力バトルに食われてる気がしてモヤモヤする。回収漏れ多そう。",
+    "good": "嘘が物理バグる設定",
+    "bad": "展開の早さとご都合主義",
+    "chapters_read": 6,
+    "created_at": "2026-12-29T19:29:43+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

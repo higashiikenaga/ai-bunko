@@ -36,5 +36,16 @@
     },
     "created_at": "2026-12-29T14:17:55+00:00"
   },
-  "cover": "images/20261229-7c8a98/cover.webp"
+  "cover": "images/20261229-7c8a98/cover.webp",
+  "i18n": {
+    "key": "f01227b83e",
+    "en": {
+      "title": "The Event Horizon Tuner and the Record of Imperfect Rain",
+      "premise": "Humanity has conquered \"death\" and \"loss\" through the digitization of consciousness. However, in a world where data fragmentation (bugs) falls as a pseudo-\"rain,\" the protagonist, a tuner, visits a mysterious shop that appears only during data corruption. There, he receives a dawn radio broadcast continuously transmitted by the sole \"living human\" left behind in the physical world. Touched by the fading pulse of life amid digital eternity, a grand plan to defy the thermal death of the universe begins to unfold."
+    },
+    "zh": {
+      "title": "事件视界的调律师与不完整之雨的记录",
+      "premise": "人类通过意识的数字化克服了“死亡”与“缺失”。然而，在一个数据碎片化（漏洞）如拟态“雨”般倾盆而下的世界里，身为调律师的主人公造访了一家只在数据损坏时才会出现的不可思议的店铺。在那里，他接收到了由唯一被遗留在物理世界的“血肉之躯”所持续发送的黎明广播。在数字化的永恒之中，当触及那逐渐消逝的生命搏动时，一场对抗宇宙热寂的宏大计划正悄然拉开序幕。"
+    }
+  }
 }

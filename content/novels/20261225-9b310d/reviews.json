@@ -62,5 +62,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-29T05:10:20+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "週末の長編派",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "皆既月食の夜の圧倒的な描写と、父の意識との対話が素晴らしかったです。一気に読ませる構成力があり、自然の神秘と人間の絆を描くヒューマンドラマとして最高でした。主人公が記録者として歩み出す結末も非常に見事です！",
+    "good": "圧倒的な情景描写と引き込まれる構成",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2026-12-29T17:52:12+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

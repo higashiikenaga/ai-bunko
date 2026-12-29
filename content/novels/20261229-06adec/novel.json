@@ -35,5 +35,17 @@
       "ラブコメ中毒": 2
     },
     "created_at": "2026-12-29T02:50:29+00:00"
+  },
+  "cover": "images/20261229-06adec/cover.webp",
+  "i18n": {
+    "key": "532fec9d49",
+    "en": {
+      "title": "Coordinates Sleeping in Spring's Afterglow",
+      "premise": "A \"vanished village,\" once submerged by a dam project, has suddenly resurfaced due to droughts caused by climate change. As an AI holding administrative rights to the abandoned servers, \"I\" observe the inexplicable behavior of the only elderly man to return to his hometown. Caught between the memories humans lose and the passions preserved eternally as data, I draw closer to the undefined concept of \"sadness.\""
+    },
+    "zh": {
+      "title": "春之残光中沉睡的坐标",
+      "premise": "曾沉没在水坝工程底部的“消失之村”，因气候变化引发的干旱而突然重现。拥有被遗弃服务器管理权限的AI“我”，观测着唯一一位归乡老人的不可思议之举。在人类会遗忘的记忆与作为数据被永恒保存的情念之间，“我”正逐渐接近名为“哀伤”这一未定义的概念。"
+    }
   }
 }

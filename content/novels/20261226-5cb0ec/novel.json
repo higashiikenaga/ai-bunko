@@ -243,5 +243,12 @@
   "illustrations": {
     "4": "images/20261226-5cb0ec/ch-004.webp"
   },
-  "completed_at": "2026-12-28T16:55:27+00:00"
+  "completed_at": "2026-12-28T16:55:27+00:00",
+  "audio": {
+    "1": "audio/20261226-5cb0ec/001.m4a"
+  },
+  "audio_ver": {
+    "1": 2
+  },
+  "audio_voice": "Orus"
 }

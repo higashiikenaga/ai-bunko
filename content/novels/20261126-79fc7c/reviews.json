@@ -142,5 +142,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-19T05:22:38+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "新着で見つけて読み始めたら一気に引き込まれました！第2話の灯台の亀裂の謎と、黒沢課長のプレッシャーがリアルでハラハラします。組織の圧力に立ち向かう高木と橘のコンビ、これからどうなるのかすごく気になる！",
+    "good": "緊迫感のあるサスペンス展開",
+    "bad": "特になし",
+    "chapters_read": 5,
+    "created_at": "2026-12-29T14:07:53+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

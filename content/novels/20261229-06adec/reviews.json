@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-29T10:04:30+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "水底から現れた村とAIの物語に惹かれました。源次さんの枯れた声と、SAKURAの淡々とした反応の対比が切なくて……。特に桜の描写が美しく、AIが「哀しみ」を知る過程に胸が締め付けられます。朝のバスで読み始めたけど、続きが気になって降りるのが惜しいくらいでした。",
+    "good": "抒情的な文章とAIの心情変化",
+    "bad": "",
+    "chapters_read": 2,
+    "created_at": "2026-12-29T14:29:24+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-27T21:54:40+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "朝の薄明かりに揺れるコーヒーと、完璧を追い求める時計職人の葛藤が、店主の温かい一杯で少しずつ癒される。",
+    "good": "静かな雰囲気と温かい対話",
+    "bad": "もう少し深みが欲しい",
+    "chapters_read": 1,
+    "created_at": "2026-12-29T06:51:45+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

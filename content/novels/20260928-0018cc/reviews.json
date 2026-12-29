@@ -878,5 +878,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-25T18:17:53+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "「生きた死体」や「抵抗の火」といった使い古された表現が多すぎて白ける。キャラが状況を口で説明しすぎだし、「僕でありたい」なんて台詞に心は動かされない。設定の方向性は悪くないのに、文章が紋切り型で没入感が完全に削がれる。",
+    "good": "音響管理という設定",
+    "bad": "陳腐な比喩と説明的な台詞",
+    "chapters_read": 9,
+    "created_at": "2026-12-29T12:46:56+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

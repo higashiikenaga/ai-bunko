@@ -494,5 +494,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-27T14:54:08+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "雲の上でパンと冒険が絡み合う可愛い空飛ぶ古本屋。情熱の光と甘いスイーツが魅力的だが、説明が多くて少し引き伸ばし感。ハルの情熱は心に残る。",
+    "good": "楽しい空飛ぶ冒険",
+    "bad": "説明が多い",
+    "chapters_read": 9,
+    "created_at": "2026-12-29T15:33:09+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

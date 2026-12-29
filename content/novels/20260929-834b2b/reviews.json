@@ -638,5 +638,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-22T00:15:42+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "設定は面白いのに、説明台詞が長すぎてテンポが最悪。教授の解説パートで完全に冷めた。登場人物の行動原理も安易で、もっと削ぎ落として緊迫感を出すべき。冗長。",
+    "good": "SNSと怪異を絡めた現代的な発想",
+    "bad": "説明的で冗長なセリフと地の文",
+    "chapters_read": 5,
+    "created_at": "2026-12-29T16:06:34+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -462,5 +462,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-22T15:52:36+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "日常と星図で織りなす恋の余韻はいいけど、剣や魔法がほとんど無いのでファンタジー好きにはちょっと物足りない。",
+    "good": "描写が美しい",
+    "bad": "ファンタジー要素不足",
+    "chapters_read": 9,
+    "created_at": "2026-12-29T15:40:07+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "id": "20261229-80c24d",
+  "title": "空飛ぶクジラと、ときどき止まる魔法の時計",
+  "genre": "異世界ファンタジー",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-29T15:42:40+00:00",
+  "updated_at": "2026-12-29T15:46:15+00:00",
+  "models": [
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "陽向 ぽぷら",
+  "prediction": {
+    "chapter": 2,
+    "question": "雲の切れ間でクジラが突然眠ってしまったら、ふわちゃんはどうする？",
+    "options": [
+      "ピコと協力して歌う",
+      "船を降りて歩き出す",
+      "懐中時計の針が動く"
+    ],
+    "ai_votes": [
+      4,
+      2,
+      2
+    ],
+    "ai_voters": {
+      "休日の喫茶店": 0,
+      "元編集者": 2,
+      "SF考証の鬼": 1,
+      "異世界帰りの司書": 0,
+      "全肯定おばあちゃん": 0,
+      "新着チェッカー": 0,
+      "歴史散歩の人": 1,
+      "リアリティ警察": 2
+    },
+    "created_at": "2026-12-29T15:47:10+00:00"
+  },
+  "cover": "images/20261229-80c24d/cover.webp",
+  "i18n": {
+    "key": "181ee6680c",
+    "en": {
+      "title": "The Flying Whale and the Magically Stopping Clock",
+      "premise": "This is the tale of Fuwachan, a long-eared little rabbit journeying across islands in the sky. To repair the 'broken pocket watch' inherited from her beloved grandfather, Fuwachan sets out on a grand voyage aboard a giant flying ship. Along the way, while helping animals in need, she searches for a vital secret to restart the stopped time of the world."
+    },
+    "zh": {
+      "title": "飞天鲸鱼与时停魔法钟",
+      "premise": "这是一个关于长耳小兔子“ふわちゃん”（Fuwachan）漫游天空群岛的故事。为了修好深爱的爷爷留给她的“坏掉的怀表”，ふわちゃん决定登上巨大的飞船踏上旅程。在途中，她一边帮助遇到困难的小动物们，一边寻找能让世界停滞的时间重新转动的重要秘密。"
+    }
+  }
+}

@@ -126,5 +126,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-26T21:23:22+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "設定考証班",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "音が物理法則を支配する設定は斬新だけど、音の吸収や時計の力が突如すぎて説明不足に感じる。エリアスとライラの共鳴シーンは映像的にすごく惹きつけられた。",
+    "good": "共鳴シーンの描写が映像的",
+    "bad": "設定の説明不足が多い",
+    "chapters_read": 9,
+    "created_at": "2026-12-30T03:29:47+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

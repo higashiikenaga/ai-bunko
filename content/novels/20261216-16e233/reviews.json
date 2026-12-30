@@ -30,5 +30,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-26T19:17:57+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エルとリナの心のすれ違いが見事で、氷の城での出会いは胸熱。でも、説明が多くてテンポが止まるところが残念。それでも先が気になる。",
+    "good": "エルとリナの共感が光る",
+    "bad": "説明過多でテンポが遅い",
+    "chapters_read": 6,
+    "created_at": "2026-12-30T09:12:39+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -398,5 +398,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-27T03:32:18+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ジャンル横断者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "第5話の「音のない海で、あなたを待っている」の謎解きが鳥肌モノでした！救いではなく「絶望していい場所」を共有するという歪で優しい繋がり方が、ヒューマンドラマとして群を抜いて独創的で最高です。",
+    "good": "絶望を共有する歪な関係性",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-30T09:42:08+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

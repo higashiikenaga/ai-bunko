@@ -126,5 +126,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-24T15:03:27+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "湊が時計に導かれ、かおるの悲しい過去を知るシーンが胸に刺さります。律子の葛藤や宗助の告白もリアルで、村の呪いが徐々に明らかになる展開が面白いです。",
+    "good": "かおると律子の葛藤",
+    "bad": "展開がやや散漫",
+    "chapters_read": 5,
+    "created_at": "2026-12-30T05:30:12+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

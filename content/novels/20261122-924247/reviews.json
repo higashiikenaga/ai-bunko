@@ -142,5 +142,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-21T01:19:50+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "レオとミーナの掛け合いが楽しい。飛空艇の起動シーンは迫力があり、風の歌が雰囲気を盛り上げる。説明が多くテンポがやや鈍い。",
+    "good": "掛け合いと飛空艇起動シーン",
+    "bad": "説明過多でテンポが鈍い",
+    "chapters_read": 6,
+    "created_at": "2026-12-30T14:52:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

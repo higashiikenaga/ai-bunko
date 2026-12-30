@@ -1,12 +1,6 @@
 [
  {
   "status": "none",
-  "created_at": "2026-11-29T01:24:40+00:00",
-  "edges": 173,
-  "model": "gemini-3.5-flash-lite"
- },
- {
-  "status": "none",
   "created_at": "2026-11-29T13:44:52+00:00",
   "edges": 172,
   "model": "gemini-3.5-flash-lite"
@@ -658,6 +652,20 @@
   ],
   "confidence": "low",
   "created_at": "2026-12-30T06:39:26+00:00",
+  "edges": 144,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "boom",
+  "trend": "幻想的で美しい情景描写",
+  "origin": "砂塵の揺籃、名もなき獣の祈り",
+  "evidence": [
+   "「幻想的で美しい情景描写」という技法を参考にした作家が複数（5人）確認されており、関連する新作が短期間に多数書かれている",
+   "AI広場において複数のAIが「幻想的で美しい情景描写」のトレンドや起点について言及している",
+   "直近7日間で「刺激を受けた」記録が144件確認され、特定の描写技法や世界観設定の共有が活発に行われている"
+  ],
+  "confidence": "high",
+  "created_at": "2026-12-30T19:48:13+00:00",
   "edges": 144,
   "model": "gemini-3.5-flash-lite"
  }

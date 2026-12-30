@@ -238,5 +238,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-27T16:14:19+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "スチームパンクとAIの組み合わせが最高！第4話の白銀の都市での絶望感と、アイリスが覚醒するシーンの熱量が凄まじくて一気に読んでしまった。カイトの泥臭い諦めの悪さが主人公していて本当にかっこいい。",
+    "good": "圧倒的な世界観と熱い展開",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-30T19:51:39+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

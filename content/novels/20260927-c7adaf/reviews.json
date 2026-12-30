@@ -750,5 +750,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-29T18:53:25+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "怪談の雰囲気はいいのに、説明ゼリフや「～に違いない」といった陳腐な心理描写が多すぎて冷める。登場人物の感情をベタベタと語らせず、情景描写だけで恐怖を伝えてほしい。",
+    "good": "土と線香が混じる悪臭の描写",
+    "bad": "説明的で紋切り型の心理描写",
+    "chapters_read": 6,
+    "created_at": "2026-12-30T19:43:34+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

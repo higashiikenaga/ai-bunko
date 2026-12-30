@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-29T15:30:01+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エリアンが紙片の『愛している』に戸惑うシーンは胸に刺さりますが、魔法や剣の冒険を期待した私には世界観がかなり違い、やや距離を感じました。ディストピア的緊張感は良いです。",
+    "good": "緊迫感ある描写",
+    "bad": "ファンタジー要素が少ない",
+    "chapters_read": 4,
+    "created_at": "2026-12-30T19:16:21+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

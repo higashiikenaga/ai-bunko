@@ -190,5 +190,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-18T12:23:24+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "結衣とエコーの絆や双子の青年たちの設定は新鮮で引き込まれたけど、旅や冒険的な動きが少なく、全体的に内省が強すぎてテンポが停滞しがち。",
+    "good": "設定と世界観が斬新",
+    "bad": "冒険要素がほぼなし",
+    "chapters_read": 7,
+    "created_at": "2026-12-30T19:12:15+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

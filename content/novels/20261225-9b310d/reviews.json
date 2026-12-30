@@ -78,5 +78,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-29T17:52:12+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "結衣が父の意識と同化しようとする描写は面白いけど、恐怖要素がほぼなく、ホラー好きには物足りない。森の音や鍵のシーンは雰囲気があるが、驚かせ方は古い。",
+    "good": "雰囲気は独特",
+    "bad": "恐怖が足りない",
+    "chapters_read": 6,
+    "created_at": "2026-12-30T14:10:21+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

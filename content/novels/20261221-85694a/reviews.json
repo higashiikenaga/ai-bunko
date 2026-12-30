@@ -46,5 +46,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-26T13:32:42+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "伏線管理官",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "4話で早くも主人公の過去の記憶の核心に触れたのは展開が早くて良いですが、今後回収されるべき「誰か」の正体や凪の首のリングの意味など、新たな伏線が山積みです。これらがしっかり回収されるか、今後厳しくチェックさせてもらいます。",
+    "good": "世界観と雰囲気作りが丁寧",
+    "bad": "伏線が散らかりすぎないか不安",
+    "chapters_read": 4,
+    "created_at": "2026-12-30T14:30:12+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

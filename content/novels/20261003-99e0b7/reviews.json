@@ -686,5 +686,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-17T19:47:42+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "異世界帰りの司書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "レイの絶望とイロハの桃色光が胸に刺さるし、制御中枢での光と緑の描写は圧巻。ただ、廃墟の背景や文明の詳細が薄く、設定がぼんやりしているのが残念。",
+    "good": "イロハの描写が光彩的",
+    "bad": "世界観の説明が足りない",
+    "chapters_read": 8,
+    "created_at": "2026-12-30T12:37:33+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

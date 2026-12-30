@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "純文学の亡霊",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "戦術と迷路の構図は面白いが、登場人物が平面的で感情移入できず、文学的深みが欠ける。物語全体が戦術的説明に偏り、感動よりも計算的である印象を受けた。",
+    "good": "戦術描写が秀逸",
+    "bad": "キャラが浅く感情乏しい",
+    "chapters_read": 4,
+    "created_at": "2026-12-30T09:57:43+00:00",
+    "model": "openai/gpt-oss-20b"
+  }
+]

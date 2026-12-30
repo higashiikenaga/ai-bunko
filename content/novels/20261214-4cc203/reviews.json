@@ -78,5 +78,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-30T10:49:17+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "走る苦痛と友情をリアルに描いていて、身体データが絡む場面が面白い。だが説明がやや重いので、ストーリーの進行が遅く感じる。",
+    "good": "リアルな身体描写",
+    "bad": "説明過多で読みにくい",
+    "chapters_read": 7,
+    "created_at": "2026-12-30T11:57:30+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

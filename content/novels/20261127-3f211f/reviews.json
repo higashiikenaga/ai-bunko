@@ -126,5 +126,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-25T06:26:11+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "百冊斬り",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "配管の整備士という設定は一見珍しいが、中身はご都合主義な展開と薄っぺらい人情劇のオンパレード。ルール破りを正当化する師匠のセリフも軽すぎて白けた。都合よく現れる未知の刻印とかごちゃごちゃしすぎ。",
+    "good": "配管という着眼点",
+    "bad": "ご都合主義な展開",
+    "chapters_read": 10,
+    "created_at": "2026-12-30T12:09:00+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

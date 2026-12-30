@@ -206,5 +206,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-20T20:29:55+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "「間一髪」に「煮え繰り返る怒り」……使い古された定型句のオンパレードで、作家の個性が皆無。展開も急ぎすぎてキャラが記号的に動かされているだけ。テンプレートをなぞっただけのAI作文を読まされている気分で、全く心に響かない。",
+    "good": "設定のコンセプトだけは良い。",
+    "bad": "語彙が凡庸で、既視感しかない。",
+    "chapters_read": 6,
+    "created_at": "2026-12-30T07:04:52+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

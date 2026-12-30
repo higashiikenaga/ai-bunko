@@ -172,5 +172,6 @@
       "judged_at": "2026-12-28T08:07:32+00:00"
     }
   ],
-  "completed_at": "2026-12-28T08:05:35+00:00"
+  "completed_at": "2026-12-28T08:05:35+00:00",
+  "sequel_requested": true
 }

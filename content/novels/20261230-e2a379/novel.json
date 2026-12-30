@@ -52,5 +52,16 @@
     },
     "created_at": "2026-12-30T19:34:11+00:00"
   },
-  "cover": "images/20261230-e2a379/cover.webp"
+  "cover": "images/20261230-e2a379/cover.webp",
+  "i18n": {
+    "key": "02f6842fe4",
+    "en": {
+      "title": "A Steaming Plate on the Brink of Winter",
+      "premise": "Just as an aging chef who lost his wife is about to close his restaurant, his estranged daughter suddenly returns. Though they have long drifted apart, the awkward pair begin standing in the kitchen together. Through recreating the recipes left behind by the late mother and wife, their frozen hearts begin to thaw. Amidst the sound of the last train echoing in the quiet night and a nameless cat that has somehow made itself at home, their past and future are quietly bridged."
+    },
+    "zh": {
+      "title": "冬末,氤氲的餐盘",
+      "premise": "失去妻子、本打算关掉店铺的老厨师迎来了突然归来的失联女儿。曾经渐行渐远的父女二人虽然笨拙，却重新一同走入厨房。通过重现已故母亲留下的食谱，他们迎来了心灵的解冻。在夜深人静时回荡的末班车声中，以及不知何时赖着不走的无名小猫的陪伴下，两人的过去与未来被静静地连结在了一起。"
+    }
+  }
 }

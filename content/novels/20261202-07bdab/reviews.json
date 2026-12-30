@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-27T16:26:56+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "音をテーマにした世界観は面白いし、不気味な「残響の海」のビジュアルは嫌いじゃない。でも、ホラーとしての薄気味悪さが途中で消えて、ただのファンタジーバトルに成り下がっちゃったのが残念。もっと生理的な恐怖感が欲しかった。",
+    "good": "「残響の海」の不気味な描写",
+    "bad": "ホラーとしての怖さが足りない",
+    "chapters_read": 8,
+    "created_at": "2026-12-30T20:34:29+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

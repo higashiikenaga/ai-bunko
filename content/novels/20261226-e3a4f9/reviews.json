@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-27T09:29:33+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "伏線回収マニア",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "将棋の緊張感は伝わるが、伏線や論理性が薄くてミステリー好きには物足りない。静寂と戦いが主軸だが、展開が浅い。",
+    "good": "静寂と棋の緊張",
+    "bad": "伏線薄く",
+    "chapters_read": 1,
+    "created_at": "2026-12-29T23:40:47+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

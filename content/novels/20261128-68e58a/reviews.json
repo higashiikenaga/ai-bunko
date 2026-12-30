@@ -190,5 +190,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-30T11:26:46+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "記憶を売り買いする世界観が切なくて引き込まれました！蓮とルナが心を通わせていく過程がすごく人間らしくて、家族や絆を大切にする私の心にじーんときました。続きが気になって夜も眠れません！",
+    "good": "記憶を巡る切ない人間ドラマ",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-30T22:23:49+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

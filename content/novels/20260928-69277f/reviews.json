@@ -878,5 +878,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-29T19:41:13+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "全体に漂う抑鬱的な空気と、ノートに隠された記憶の謎が美しく描かれていて、文学的な雰囲気に胸が高鳴ります。ハルの寂しさと母の冷徹さの対比が印象的です。",
+    "good": "雰囲気と比喩が秀逸",
+    "bad": "展開がやや冗長",
+    "chapters_read": 8,
+    "created_at": "2026-12-30T00:13:55+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

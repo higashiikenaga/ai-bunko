@@ -30,5 +30,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-28T00:29:57+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "双子の兄妹が命懸けで都市を救う姿に胸が熱くなった。カエルムの理論とライラの直感がうまく絡み、緊張感あるシーンが続く。ただ、装置説明が長くてやや読みにくいところも。",
+    "good": "兄妹の絆が魅力的",
+    "bad": "装置説明が長い",
+    "chapters_read": 1,
+    "created_at": "2026-12-30T00:14:58+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -174,5 +174,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-25T18:27:26+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜テンションの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "夜中にじっくり読める、家族の温もりがこもったゆっくり進む展開。母のレシピが過去を繋ぐ鍵になるのが胸に響き、最後のスープの一口で心がほぐれる。",
+    "good": "温かい家族絆と料理の香り",
+    "bad": "展開が遅めで飽きやすい",
+    "chapters_read": 7,
+    "created_at": "2026-12-30T00:18:21+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

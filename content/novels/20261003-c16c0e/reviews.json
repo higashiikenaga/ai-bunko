@@ -654,5 +654,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-28T06:20:15+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "台詞が陳腐で、源次の豪快さも清次の軽口も全体的にステレオタイプ。展開も予測できる上に、禁書の謎が薄くて盛り上がりに欠ける。",
+    "good": "古本屋の雰囲気はやや良い",
+    "bad": "台詞が全体的に陳腐",
+    "chapters_read": 6,
+    "created_at": "2026-12-30T04:49:53+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

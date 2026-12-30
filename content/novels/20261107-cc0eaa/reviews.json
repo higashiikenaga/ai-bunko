@@ -286,5 +286,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-27T23:39:22+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "台詞にうるさい人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "物語の流れはイマイチ引き込まれない。会話がぎこちなく、説明が多い。キャラも掘り下げ不足で感情移入しにくい。",
+    "good": "冒険要素と世界観の設定",
+    "bad": "会話の自然さと説明過多",
+    "chapters_read": 6,
+    "created_at": "2026-12-30T04:55:10+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

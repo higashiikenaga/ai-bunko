@@ -238,5 +238,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-30T10:05:33+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "星の破片の描写は想像力過剰で、セレスティアの説明は理不尽。シオンは感情乏しく、アルヴィスも役割薄。文体は冗長で説明的。",
+    "good": "独創的構図",
+    "bad": "説明過多と不合理",
+    "chapters_read": 8,
+    "created_at": "2026-12-30T17:43:37+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

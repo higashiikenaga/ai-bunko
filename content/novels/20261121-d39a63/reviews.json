@@ -222,5 +222,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-30T07:04:52+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "タイトル買い大正解だった！江戸×海底の都っていうロマンあふれる設定に、伝次郎の熱い生き様が最高。お花ちゃんや源蔵さんとの絆もグッとくるし、仲間たちの温もりが絶望を書き換える展開に鳥肌が立った！続きが気になりすぎて夜しか眠れない。",
+    "good": "世界観と熱い展開が最高！",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-30T08:48:56+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

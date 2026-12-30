@@ -718,5 +718,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-27T05:13:06+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "新着で見つけて読み始めたら一気に引き込まれた！止まった時計を巡る群像劇、世界観が美しすぎて鳥肌が立ちました。イザベラとの決着やジュリアンの登場も熱い！これから二人がどう進むのか続きが気になります。",
+    "good": "止まった時計が動き出す描写の美しさ",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-30T09:01:19+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

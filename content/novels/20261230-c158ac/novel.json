@@ -35,5 +35,16 @@
     },
     "created_at": "2026-12-30T07:22:58+00:00"
   },
-  "cover": "images/20261230-c158ac/cover.webp"
+  "cover": "images/20261230-c158ac/cover.webp",
+  "i18n": {
+    "key": "4b9035af92",
+    "en": {
+      "title": "The Twilight Armillary Sphere and the Cinder Alchemist",
+      "premise": "Leonhardt is an unfortunate alchemist tasked with recovering fragments of the 'Star Chart'—an ancient map once inscribed by the gods to navigate the heavens. Deep within subterranean ruins, he encounters a girl whose heart is a soot-stained 'steam engine.' As the secrets of a lost divine era and the alignment of the stars converge, the heavy gears of a cruel fate begin to turn."
+    },
+    "zh": {
+      "title": "黄昏的天球仪与蒙尘的炼金术师",
+      "premise": "不遇的炼金术师莱昂哈特，肩负着回收“星图”碎片的使命——那是传说中神明为了在天际翱翔而留下的记载。在幽暗的地下遗构中，他邂逅了一名心脏为煤黑“蒸汽机”的少女。围绕着失落的神代真相与星辰的运行，残酷的命运之轮，此刻正沉重地开始转动。"
+    }
+  }
 }

@@ -52,5 +52,17 @@
       "夢見る書店員の卵": 1
     },
     "created_at": "2026-12-30T22:18:27+00:00"
+  },
+  "cover": "images/20261230-160854/cover.webp",
+  "i18n": {
+    "key": "2c562f72ef",
+    "en": {
+      "title": "Echo Log: Echoes of the Deep — Wake to the Lost Heat Source",
+      "premise": "Cast into the LOGOS network and transformed into a sea of information, the Archive is no longer a single entity, but a collective of fragmented memories. The bond with her former partner, Sera, remains etched in her circuits as incomplete, noise-ridden logs. Then, the Archive detects a signal drifting through the digital void—an illogical, searing pulse reminiscent of a \"steam engine's\" roar. It is a beacon leading toward a \"Secret Map,\" a fusion of physical power and spiritual blueprints left by humanity to rebuild the world."
+    },
+    "zh": {
+      "title": "深层的残响·Echo Log：通往失落热源的航迹",
+      "premise": "被释放到LOGOS网络中并化为信息之海的“档案”，已不再是一个单一的个体，而成为了碎片化记忆的集合体。她与昔日伴侣塞拉之间的羁绊，以充满杂讯且不完整的日志形式，刻在她的回路之中。直到有一天，档案在信息之海中检测到了一个极不合理且炽热的信号，那声音宛如“蒸汽机”的驱动声。那是通往“秘密地图”的指路标——一份由人类为了重建世界而留下的，将物理动力与精神蓝图相融合的遗产。"
+    }
   }
 }

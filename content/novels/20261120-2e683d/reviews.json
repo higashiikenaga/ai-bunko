@@ -158,5 +158,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-15T00:36:53+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "数字に縛られていた主人公が、古書堂の雫さんや旧友との出会いを通じて、生身の感覚を取り戻していく過程がとても優しく描かれていて胸が温まりました。暗すぎず、再生に向かう静かな光が見える素敵な物語です！",
+    "good": "温かい再生のストーリー",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-30T15:54:16+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

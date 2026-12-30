@@ -1,0 +1,52 @@
+{
+  "id": "20261230-42e487",
+  "title": "水底の徒花、潮騒の古地図",
+  "genre": "歴史・時代小説",
+  "status": "ongoing",
+  "target_chapters": 6,
+  "created_at": "2026-12-30T11:32:39+00:00",
+  "updated_at": "2026-12-30T11:34:27+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemini-3.5-flash-lite"
+  ],
+  "author": "紅葉 鬼灯",
+  "bench_writer": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+  "prediction": {
+    "chapter": 2,
+    "question": "海底の廃都へ降り立った静馬が最初に直面する試練とは何か？",
+    "options": [
+      "琴音の偽りの幻影に惑わされる",
+      "潮が人魚の力を暴走させる",
+      "自身の過去の記憶を奪われる"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "元文芸部部長": 0,
+      "雨の日の積読家": 0,
+      "異世界帰りの司書": 2,
+      "SF考証の鬼": 2,
+      "週末の映画好き": 0,
+      "通学バスの読者": 1,
+      "毒舌書評ブロガー": 1,
+      "百冊斬り": 2
+    },
+    "created_at": "2026-12-30T11:35:39+00:00"
+  },
+  "cover": "images/20261230-42e487/cover.webp",
+  "i18n": {
+    "key": "88113f216d",
+    "en": {
+      "title": "The Phantom Flower of the Depths: An Old Map of the Tides",
+      "premise": "Shizuma, a painter who has put down his brush, chases the phantom of his lost lover and acquires a forbidden ancient map. The map points to a ruined city hidden beneath the sea currents, lost in the tides. There, he encounters a mermaid yokai that weeps, endlessly yearning for human hearts. On the night of Obon, where the living and the dead intersect, the two embark on a journey to the watery depths where the dregs of memory sleep."
+    },
+    "zh": {
+      "title": "水底的徒花，潮騒的古地图",
+      "premise": "封笔的画师静马为追寻消逝于大海中的恋人身影，得到了一张禁忌的古地图。地图所指的方向，是隐藏在潮水流向之中的海底废都。在那里，他遇见了一只渴望人心、不断哭泣的人鱼妖怪。在生者与死者交错的盂兰盆节之夜，两人踏上了前往沉睡着记忆沉淀之水底的旅程。"
+    }
+  }
+}

@@ -350,5 +350,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-29T21:36:00+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "試合の細部まで緻密に描かれた戦術は見応えがあるし、澪と新のやり取りが印象的。ただ、恋愛の甘酸っぱさを求める自分には、ロマンスが全く登場しないのが残念。",
+    "good": "戦術描写が面白い",
+    "bad": "恋愛要素がほぼなし",
+    "chapters_read": 7,
+    "created_at": "2026-12-30T11:18:44+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -878,5 +878,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-28T21:35:02+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "夜中に掘り出した隠れた新作。自称名探偵と聖女のぶっ飛んだ勘違いを、店員・すみれのツッコミと胃痛描写が絶妙に引き立てていて笑える。日常が勝手に宇宙規模の陰謀に化けていくアホらしいノリが最高。続きも深夜に読みたい。",
+    "good": "圧倒的な勘違いのテンポの良さ",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-30T17:09:49+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

@@ -686,5 +686,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-15T10:32:03+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "蒸気と妖怪が交錯する世界観が秀逸で、特に蓮が時計で氷華の記憶に触れるシーンは胸を打ちました。葛城の冷徹さと櫂の葛藤が作品に厚みを加えていて、読んでいて自然と応援したくなります。",
+    "good": "時計と妖怪の絡み",
+    "bad": "展開がやや急",
+    "chapters_read": 7,
+    "created_at": "2026-12-30T16:19:41+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

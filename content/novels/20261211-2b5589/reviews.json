@@ -110,5 +110,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-28T05:25:01+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "星の光と雨の対比が幻想的で、ルネの静かな存在感に惹かれた。だが、物語の進行がやや遅く、伏線の回収が急ぎすぎる印象。",
+    "good": "幻想的な雰囲気と光の描写が美しい",
+    "bad": "進行が遅いと感じる場面が多い",
+    "chapters_read": 4,
+    "created_at": "2026-12-30T16:25:16+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

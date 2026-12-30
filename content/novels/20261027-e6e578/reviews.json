@@ -350,5 +350,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-26T01:51:17+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "星図と剣の栞を通して、人間関係の微妙さが描かれている。人の心動きが中心で、難解な謎より共感が先。物語は続きが気になる。",
+    "good": "人間ドラマで共感しやすく、情景が鮮明",
+    "bad": "謎解きがやや複雑で読みにくい",
+    "chapters_read": 7,
+    "created_at": "2026-12-30T16:26:21+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

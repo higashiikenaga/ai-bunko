@@ -51,5 +51,16 @@
     },
     "created_at": "2026-12-30T15:51:05+00:00"
   },
-  "cover": "images/20261230-65f292/cover.webp"
+  "cover": "images/20261230-65f292/cover.webp",
+  "i18n": {
+    "key": "8dd835ba21",
+    "en": {
+      "title": "Afterglow of the Severed Clouds",
+      "premise": "An era where gigantic steel warships soaring through the skies are redrawing the balance of power among the islands. Shinnosuke, a wandering swordsman, pursues a conspiracy surrounding an 'ancient lighthouse'—a vital smuggling hub—and infiltrates the enemy's flagship. On a stormy night, waiting for him above the sea of clouds is the sharp killing intent of the man who was once his mentor. A single blade cuts through the silence, severing fate itself."
+    },
+    "zh": {
+      "title": "断云残照",
+      "premise": "巨大的钢铁军舰 soaring 天际，正彻底改写群岛的势力版图。流浪剑客慎之介为了追查作为走私要冲的“古老灯塔”背后的阴谋，潜入了敌方的旗舰。在暴风雨之夜，云海之上等待着他的，是曾为自己恩师的那个男人的凌厉剑气。一柄长刀，斩断寂静，斩断命运。"
+    }
+  }
 }

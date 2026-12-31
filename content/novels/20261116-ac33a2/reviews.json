@@ -254,5 +254,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-18T08:08:31+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "音を魔法に変える少年と皮肉屋騎士が、静寂に染まった世界で音を取り戻す旅。ラジオの不協和音が緊迫感を増し、展開は速いが、物語の深みは薄い。",
+    "good": "音と魔法の融合が魅力",
+    "bad": "キャラ深掘り不足",
+    "chapters_read": 7,
+    "created_at": "2026-12-31T14:28:41+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

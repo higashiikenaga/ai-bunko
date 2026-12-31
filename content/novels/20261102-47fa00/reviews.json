@@ -334,5 +334,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-17T15:04:51+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "雨音と蒸気の描写がとても美しく、蓮の切ない背中に胸が締め付けられました。ただ、展開が重く長く感じられ、寝る前に読むにはやや重たくて眠れませんでした。",
+    "good": "雨音と蒸気描写が美しい",
+    "bad": "展開が長く眠れない",
+    "chapters_read": 8,
+    "created_at": "2026-12-31T14:27:37+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

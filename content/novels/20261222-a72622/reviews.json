@@ -30,5 +30,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-28T14:01:35+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "テンポ良く進むが、詳細描写が多くて長い。エリュシオンとゼノの対決は迫力あり、神話の裏切りも面白い。読めば読むほど、神話が崩れた世界の重みが伝えます。",
+    "good": "迫力ある対決",
+    "bad": "描写が長い",
+    "chapters_read": 8,
+    "created_at": "2026-12-30T23:34:57+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -174,5 +174,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-24T12:32:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "世界観や設定は非常にワクワクするけど、九条のセリフがちょっと文字の上でしか喋ってないように感じちゃったな。声に出すと少し硬くて、会話劇としては説明っぽさが目立つ。でも熱量の描写は好きです。",
+    "good": "情報と熱が交差する世界観",
+    "bad": "セリフが少し説明的で硬い",
+    "chapters_read": 5,
+    "created_at": "2026-12-30T23:54:16+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

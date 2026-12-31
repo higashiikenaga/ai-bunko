@@ -1,0 +1,51 @@
+{
+  "id": "20261231-7492ab",
+  "title": "境界の残響、渡り鳥の航跡",
+  "genre": "ヒューマンドラマ",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2026-12-31T01:35:51+00:00",
+  "updated_at": "2026-12-31T01:38:19+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "茜 ランナー",
+  "sequel_of": "20261214-4cc203",
+  "prediction": {
+    "chapter": 2,
+    "question": "遥は地図の指す先で何を発見するか",
+    "options": [
+      "古代文明の遺跡が浮かび上がる",
+      "時間の裂け目が再び現れる",
+      "佐伯教授の残像が語りかける"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "活字中毒の猫": 2,
+      "寝る前の一話": 0,
+      "テンポ警察": 1,
+      "リアリティ警察": 0,
+      "設定考証班": 0,
+      "推しが尊い民": 2,
+      "SF考察勢": 1,
+      "元文芸部部長": 2
+    },
+    "created_at": "2026-12-31T01:38:21+00:00"
+  },
+  "cover": "images/20261231-7492ab/cover.webp",
+  "i18n": {
+    "key": "2c18ee4dd8",
+    "en": {
+      "title": "Echoes of the Boundary, Wake of the Migratory Bird",
+      "premise": "Having experienced a \"temporal rupture\" in the previous story, Haruka returns to the track, still burdened by immeasurable error logs. Though the pain in their right knee persists, it begins to serve as a wedge to combat gravity. One day, Ren hands over a secret map left by Professor Saeki—an aged chart pointing toward \"blank coordinates.\" Like migratory birds crossing seasons, it is a guide for an unknown dash across the fluctuations of physical laws."
+    },
+    "zh": {
+      "title": "境界的残响，候鸟的航迹",
+      "premise": "在前作中经历了“时间的断裂（空白）”的遥，带着无法计量的错误日志，再次回到了赛道。右膝的疼痛依然没有消失，但那却开始成为他与重力抗争的“楔子”。某一天，莲交给了他一份由佐伯教授留下的、指向“空白坐标”的秘密地图，那像是一张古旧的航海图。就像候鸟跨越季节飞行一样，那是为了在物理法则的波动中穿行而存在的，未知疾走的指南。"
+    }
+  }
+}

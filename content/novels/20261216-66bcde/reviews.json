@@ -46,5 +46,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-28T04:49:02+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "全肯定おばあちゃん",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "なんて切なくて、でも力強いお話なんでしょう！「消えたくない」って叫ぶノアちゃんの心の声に、おばあちゃん涙が出ちゃったわ。ルカさんも不器用だけど優しくて、二人の絆が黄金の光に重なる場面は本当に素敵。先が気になって、もう目が離せないわね。",
+    "good": "剥き出しの生を感じる叫び",
+    "bad": "",
+    "chapters_read": 4,
+    "created_at": "2026-12-31T02:27:19+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

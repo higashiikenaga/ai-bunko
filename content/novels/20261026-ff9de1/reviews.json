@@ -318,5 +318,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-23T05:43:12+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "テンポよく一気に読めました！硝子人形になった澪と偽りの兄が対峙する鏡の祭壇のシーンがとにかく幻想的で美しく、緊迫感が凄いです。不気味だけど切ない世界観にすっかり引き込まれました。続きが気になります！",
+    "good": "圧倒的な美しさと緊迫感のある世界観",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2026-12-31T02:46:43+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

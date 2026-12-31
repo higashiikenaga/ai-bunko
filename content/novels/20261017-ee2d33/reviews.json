@@ -430,5 +430,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-20T12:30:07+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "通勤時間にサクッと読めて最高！レンがARデバイスを捨ててルナを守るシーンはマジで熱かったっす。途中のSNS風の描写も世界観が出ててテンポいいし、細かいことはいいからこの疾走感な感じで突き進んでほしい！",
+    "good": "テンポが良くて疾走感がある",
+    "bad": "終盤の展開が少し急ぎ足",
+    "chapters_read": 7,
+    "created_at": "2026-12-31T02:38:27+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

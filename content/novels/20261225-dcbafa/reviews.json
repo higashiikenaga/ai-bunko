@@ -14,5 +14,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-27T12:50:28+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "雨の地下図書館での水圧サスペンスが迫力満点。映像的な描写で緊迫感が続くが、人物の内面が浅く感じられる。",
+    "good": "水の描写とサスペンス",
+    "bad": "登場人物が浅い",
+    "chapters_read": 4,
+    "created_at": "2026-12-31T02:18:25+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

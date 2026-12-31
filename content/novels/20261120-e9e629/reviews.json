@@ -174,5 +174,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-28T09:52:20+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "世界観の描写は丁寧で惹かれるけど、心情の変化が急ぎすぎ。特にセレスティアの覚悟への流れが定型文っぽくて、彼女自身の内面的な葛藤や動機をもっと掘り下げてほしかった。プロット優先で心が置き去りになってる印象。",
+    "good": "蒸気機関の緻密な情景描写",
+    "bad": "動機付けの説得力不足",
+    "chapters_read": 4,
+    "created_at": "2026-12-31T17:17:54+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

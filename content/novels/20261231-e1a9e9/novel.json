@@ -35,5 +35,17 @@
       "応援団長": 0
     },
     "created_at": "2026-12-31T16:47:19+00:00"
-  }
+  },
+  "i18n": {
+    "key": "f3632b9385",
+    "en": {
+      "title": "Echoes of the Hourglass, or the Corridor of Dripping Time",
+      "premise": "When the habitat’s life‑support system fails, we are doomed to be swallowed by a deadly sandstorm. At the instant a broken pocket watch stops, I am forcefully pulled back to the last moment when survival was still possible. Death and reboot repeat endlessly. Within the looping oasis of fleeting respite, I begin to notice subtle changes—traces of someone’s will that I had missed in previous cycles."
+    },
+    "zh": {
+      "title": "沙漏的回响，或滴落时光的走廊",
+      "premise": "当居住设施的维持装置失灵时，我们注定会被致命的沙尘暴吞噬。破损的怀表指针停下的那一刻，我被强行拉回到“仍可生存”的最后时刻。死亡与重启不断循环。在这短暂的沙漠绿洲般的循环中，我开始注意到细微的变化——之前未曾察觉的某人意志的痕迹。"
+    }
+  },
+  "cover": "images/20261231-e1a9e9/cover.webp"
 }

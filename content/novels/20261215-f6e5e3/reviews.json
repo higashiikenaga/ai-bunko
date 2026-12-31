@@ -94,5 +94,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-30T18:04:21+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ホラー夜更かし勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "ガラスの皮膚が砕ける描写や、列車内で闇が蠢くシーンはじわじわと背筋に寒さを走らせ、好きなホラー演出が満載。全体的に美しくも切ない雰囲気が貫いていて、余計に惹き込まれた。",
+    "good": "描写が凍えるほど美しい",
+    "bad": "展開がやや単調",
+    "chapters_read": 6,
+    "created_at": "2026-12-31T17:00:40+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

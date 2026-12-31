@@ -35,5 +35,17 @@
       "週末の映画好き": 2
     },
     "created_at": "2026-12-31T17:33:16+00:00"
-  }
+  },
+  "i18n": {
+    "key": "86945d1fae",
+    "en": {
+      "title": "Noise Log of the Eternal Awakening City: Dive into the Ice Castle",
+      "premise": "In the \"City that Never Sleeps,\" where slumber is forbidden, I am a scavenger, sifting through the wreckage of discarded data. One day, I stumble upon a fatal bug known as \"dreams\"—a phenomenon the system has worked tirelessly to conceal. The trail of this bug leads to the \"Ice Castle,\" a high-security server towering at the city's center, where all human emotion stands frozen. To reboot this fractured world, I will dive headlong into the torrent of information."
+    },
+    "zh": {
+      "title": "永久觉醒都市的噪声日志：潜入冰之城",
+      "premise": "在那个不被允许睡眠的“不眠之城”里，我是一个在垃圾数据残骸中搜寻的拾荒者。某天，我发现了一个名为“梦”的致命漏洞，那是系统一直以来试图掩盖的存在。这个漏洞的终点，是耸立在城市中央、被称为“冰之城”的超高安全性服务器，那里冻结了一切情感。为了重启这个疯狂的世界，我将向信息的洪流发起潜入。"
+    }
+  },
+  "cover": "images/20261231-50047f/cover.webp"
 }

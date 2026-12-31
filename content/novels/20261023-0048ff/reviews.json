@@ -366,5 +366,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-29T15:23:04+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "ヘルマンが自分の記録まで改竄される展開が衝撃的で、記憶市場の設定も斬新。エレーナの空白シーンが特に印象的です。さらに、クララの暗号通信が謎を深め、読んでいてハラハラしました。",
+    "good": "記憶市場の設定が斬新",
+    "bad": "後半の説明がやや冗長",
+    "chapters_read": 9,
+    "created_at": "2026-12-31T03:07:39+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

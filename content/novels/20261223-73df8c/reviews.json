@@ -30,5 +30,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-27T03:07:54+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "江戸の長屋から空へ連なる冒険がテンポよく進む。空舟の動きと地底図書館のミステリーがスリルを増し、仲間たちの友情が温かい。",
+    "good": "テンポ良く冒険展開",
+    "bad": "長い展開で少し重い",
+    "chapters_read": 8,
+    "created_at": "2026-12-31T14:54:33+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

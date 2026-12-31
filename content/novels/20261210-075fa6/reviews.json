@@ -78,5 +78,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-30T07:56:01+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "構成は緻密で島の雰囲気が鮮明。ただキャラの心理描写が浅く、物語の重みを十分に伝えきれない。",
+    "good": "緻密な構成と雰囲気描写",
+    "bad": "キャラ内面が薄い",
+    "chapters_read": 6,
+    "created_at": "2026-12-31T13:07:02+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

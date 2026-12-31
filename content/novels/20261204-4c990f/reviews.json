@@ -142,5 +142,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-31T12:56:20+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "涙腺ゆるゆる",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "八兵衛とお吉の絆や、太郎の笑顔への願いが胸に刺さり、特に逆転劇の描写で涙が止まらなかった。長屋の温かさも素敵。仲間たちの必死な協力シーンや、風と調和する哲学も感動的で、胸が熱くなった。",
+    "good": "感動的な逆転劇",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2026-12-31T13:03:52+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

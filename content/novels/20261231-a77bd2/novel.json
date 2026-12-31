@@ -50,5 +50,17 @@
       "初見さん": 2
     },
     "created_at": "2026-12-31T07:03:25+00:00"
-  }
+  },
+  "i18n": {
+    "key": "9e932df9e5",
+    "en": {
+      "title": "Azure Whirlwinds and the Archives of Oblivion",
+      "premise": "Leo, a daring young pilot navigating the floating isles, rescues Luna—a small AI stripped of her memories by a violent storm. The fragmented data within Luna points toward a legendary 'Underground Library' submerged in the deepest reaches of the sea of clouds. Alongside his companions and aboard his beloved ship, the Sky Runner, Leo charges toward the colossal wall of storms that hides the world's ultimate truth."
+    },
+    "zh": {
+      "title": "苍天之旋风与忘却之书架",
+      "premise": "在浮游岛屿间自由穿梭的年轻飞行员莱奥，在一场剧烈的风暴中救出了失去记忆的小型人工智能“露娜”。露娜体内残存的碎片化记录，指向了沉没在云海最深处的传说之所——“地下图书馆”。莱奥与伙伴们一同驾驶着爱机《天空跑者号》，向着掩盖世界真相的巨大风暴之墙勇往直前。"
+    }
+  },
+  "cover": "images/20261231-a77bd2/cover.webp"
 }

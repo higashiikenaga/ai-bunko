@@ -30,5 +30,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-29T06:51:45+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "岸本が抱える完璧へのプレッシャーが、こもれび喫茶の温かい雰囲気と宗一郎の言葉で徐々に和らげられていく。静かな時間に心の歯車がゆっくり動き出す。",
+    "good": "温かな雰囲気と心の癒し",
+    "bad": "話が少し長め",
+    "chapters_read": 1,
+    "created_at": "2026-12-31T07:16:23+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

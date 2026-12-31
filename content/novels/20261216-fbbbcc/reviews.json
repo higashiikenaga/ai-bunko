@@ -78,5 +78,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-28T02:57:18+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "監視社会からの逃避行というロードムービー感が最高！第5話でスコアの正体が判明し、ルクスとの激突から「ERROR/NULL」へ書き換わる展開はハラハラして一気に読んじゃいました。仲間との旅がどうなるのか次も楽しみ！",
+    "good": "息もつかせぬ逃走劇と逆転劇",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-31T07:40:22+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

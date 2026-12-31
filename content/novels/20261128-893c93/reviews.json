@@ -190,5 +190,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-31T02:50:45+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "雨の中で揺れる古の記憶を追い、AIと少女の織りなす幻想に心揺さぶられたが、場面転換が散漫。",
+    "good": "雨音とAIの歌が心に残る",
+    "bad": "場面転換が散漫でテンポ不足",
+    "chapters_read": 8,
+    "created_at": "2026-12-31T16:19:33+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

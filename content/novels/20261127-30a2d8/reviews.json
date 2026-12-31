@@ -158,5 +158,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-31T15:08:32+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "冒険譚の旅人",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "管理AIのロゴスと双子の絆が最高！システムに反逆して不完全さを選ぶ展開が熱すぎる。消去の危機からどうなるのか、続きが気になって一気に読んじゃいました！",
+    "good": "AIと人間の熱い絆と逆転劇",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-31T16:34:49+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

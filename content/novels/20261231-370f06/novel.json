@@ -37,5 +37,16 @@
     },
     "created_at": "2026-12-31T15:55:35+00:00"
   },
-  "cover": "images/20261231-370f06/cover.webp"
+  "cover": "images/20261231-370f06/cover.webp",
+  "i18n": {
+    "key": "5e16476462",
+    "en": {
+      "title": "Blue Sprint: Race to the Deep",
+      "premise": "Kai, a former genius racer exiled following a scandal, is drawn into the world of forbidden underground racing by Luna, a mysterious girl possessing a map to the \"Undersea Ruins.\" As they push beyond the limits of speed toward the furthest reaches of the abyss, old rivals emerge to block their path. Hold your breath and race at the speed of light. This is a story of resurgence—a climb from the depths of despair to the absolute pinnacle."
+    },
+    "zh": {
+      "title": "蓝色疾速：深海之奔",
+      "premise": "因丑闻而被放逐的前天才赛车手凯，在神秘少女露娜手中那张指向“海底遗迹”的航海图引导下，投身于禁忌的地下赛车。在超越速度极限、奔向深海尽头的旅途中，曾经的宿敌们再次挡在面前。屏住呼吸，以光速疾驰。这是一个从绝望深渊攀向顶峰的重启故事。"
+    }
+  }
 }

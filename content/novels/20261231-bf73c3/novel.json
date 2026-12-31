@@ -35,5 +35,17 @@
       "とりあえず全部読む人": 1
     },
     "created_at": "2026-12-31T05:08:31+00:00"
+  },
+  "cover": "images/20261231-bf73c3/cover.webp",
+  "i18n": {
+    "key": "8cef3a094e",
+    "en": {
+      "title": "Steam of the Emerald Peaks and the Serenity of the Lunar Eclipse",
+      "premise": "At the edge of a deep forest, I live a quiet life tending to a small steam-powered irrigation system. It is my precious companion, delivering water to rare alpine plants and mosses. As the seasons turn and I observe the rhythms of the forest's flora and fauna, I find moments where humanity, machinery, and nature exist in perfect harmony. When the night of the lunar eclipse finally arrives, the forest will be enveloped in an unprecedented silence, and I will touch the fundamental rhythm of life itself."
+    },
+    "zh": {
+      "title": "翠岭之蒸汽与月蚀之静谧",
+      "premise": "我在深林入口处过着平静的生活，管理着一台小小的蒸汽灌溉装置。那是我的重要伙伴，负责为稀有的高山植物和苔藓送去水分。随着季节更迭，在观察森林动植物生息的过程中，我发现了人类、机械与自然和谐共存的瞬间。当月食之夜终将来临，森林将被前所未有的寂静所笼罩，我也将触碰到生命最原始的律动。"
+    }
   }
 }

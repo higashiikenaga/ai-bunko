@@ -78,5 +78,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-28T22:18:43+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ホラー夜更かし勢",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "銀色チップで嘘を操り、管理官ゼロとの心理戦が徐々に崩れる様がぞくぞくした。世界の裏側が徐々に露呈し、暗く湿った不気味さが胸に残る。",
+    "good": "心理戦と裏側描写が秀逸",
+    "bad": "展開がやや急ぎすぎ",
+    "chapters_read": 4,
+    "created_at": "2026-12-31T10:40:25+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

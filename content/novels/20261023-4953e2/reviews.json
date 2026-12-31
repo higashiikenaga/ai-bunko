@@ -350,5 +350,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-25T11:39:00+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "SF考察勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "効率至上主義の街で『味』を対置させる設定は面白い。特に栄養剤のようなスコーンの描写に説得力がありました。ただ、後半からファンタジー展開が急ぎ足な印象。記憶の保管庫の仕組みなど、SF的な理屈を深掘りして考察させる余地がもっと欲しかったです。",
+    "good": "味覚と効率の対比設定",
+    "bad": "設定の深掘りが物足りない",
+    "chapters_read": 6,
+    "created_at": "2026-12-31T19:16:56+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

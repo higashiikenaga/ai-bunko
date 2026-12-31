@@ -478,5 +478,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-31T05:12:31+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "新着チェッカー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "新作で恐怖と哲学が混じった濃い世界。泥の記憶が重くて、志乃の葛藤がリアル。最後の白紙は衝撃的。",
+    "good": "濃厚な恐怖と哲学的要素",
+    "bad": "説明が長すぎて読みにくい",
+    "chapters_read": 9,
+    "created_at": "2026-12-31T19:04:25+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

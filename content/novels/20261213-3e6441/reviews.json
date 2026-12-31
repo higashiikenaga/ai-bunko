@@ -62,5 +62,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-27T17:06:08+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "雨の日の積読家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 3
+    },
+    "comment": "錆びた空気の匂いや金属の味まで伝わってくるような情景描写が本当に心地いいです。絶望的な世界観の中で、能天気なルミエの青い光が唯一の救いに見える対比が切なくて好き。偽りの楽園が崩れていく展開もゾクゾクしますね。",
+    "good": "五感を刺激する緻密な情景描写",
+    "bad": "設定に既視感がある",
+    "chapters_read": 9,
+    "created_at": "2026-12-31T09:40:42+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

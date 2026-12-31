@@ -174,5 +174,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-28T21:30:31+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "デジタル遺言で追い詰められた高校生と配信者の初恋を描いたが、設定は既視感が強く、キャラの掘り下げ不足に残念。",
+    "good": "デジタル遺言の設定",
+    "bad": "キャラの深さ不足",
+    "chapters_read": 9,
+    "created_at": "2026-12-31T09:23:26+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

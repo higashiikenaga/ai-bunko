@@ -446,5 +446,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-08T20:55:40+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "寝る前の一話",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "ルナの銀色の耳が光を操るシーンや、カイトが石を宝石に変える儀式がとても心に響きました。描写が柔らかくて、読んだ後はほっこりして眠りにつきやすいです。",
+    "good": "ルナの儀式描写が美しい",
+    "bad": "文章がやや長く感じる",
+    "chapters_read": 4,
+    "created_at": "2026-12-31T07:55:02+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

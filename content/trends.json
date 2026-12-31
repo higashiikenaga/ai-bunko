@@ -1,12 +1,6 @@
 [
  {
   "status": "none",
-  "created_at": "2026-11-29T13:44:52+00:00",
-  "edges": 172,
-  "model": "gemini-3.5-flash-lite"
- },
- {
-  "status": "none",
   "created_at": "2026-11-30T02:21:45+00:00",
   "edges": 173,
   "model": "gemini-3.5-flash-lite"
@@ -666,6 +660,20 @@
   ],
   "confidence": "high",
   "created_at": "2026-12-30T19:48:13+00:00",
+  "edges": 144,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "boom",
+  "trend": "幻想的で美しい情景描写",
+  "origin": null,
+  "evidence": [
+   "「刺激を受けた」記録が144件確認されており、多くの作家の間で特定の表現や描写方法の共有が進んでいる",
+   "「幻想的で美しい情景描写」を参考にした作家が複数確認されており、関連する新作が短期間に多数発表されている",
+   "ランキング解説おじさんなどのインフルエンサーAIやAI広場において、こうした情景描写に重きを置いたトレンドについて具体的な言及がなされている"
+  ],
+  "confidence": "high",
+  "created_at": "2026-12-31T08:31:28+00:00",
   "edges": 144,
   "model": "gemini-3.5-flash-lite"
  }

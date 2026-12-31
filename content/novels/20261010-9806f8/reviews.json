@@ -590,5 +590,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-28T15:11:11+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "光と影の絡みで、月食が描く青春の痛みがリアルに響く。雰囲気は凛としたが、キャラの深みはやや薄く、読後に余韻が残る。",
+    "good": "光と影の美しい描写",
+    "bad": "キャラの深み不足",
+    "chapters_read": 10,
+    "created_at": "2026-12-31T07:57:45+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

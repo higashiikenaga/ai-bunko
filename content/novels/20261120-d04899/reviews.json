@@ -206,5 +206,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-31T19:25:15+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "異世界転生アナリスト",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "帝国と反乱、民間の三勢力が交錯する群像は面白いが、展開がやや説明過多でテンポが落ちる。要塞の謎は新鮮。各キャラの信念が衝突する場面が特に胸を打つ。",
+    "good": "三勢力の対立が鮮やか",
+    "bad": "説明が多くテンポが遅い",
+    "chapters_read": 5,
+    "created_at": "2026-12-31T22:40:51+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

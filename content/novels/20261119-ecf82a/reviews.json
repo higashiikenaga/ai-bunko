@@ -190,5 +190,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-23T17:18:42+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "雨の描写は過剰で冗長。ピップの銀耳設定は可愛いが、感情瓶の説明がくどくて進行が停滞する。全体的に余計な描写が多い。",
+    "good": "雨の情景描写が美しい",
+    "bad": "感情瓶の説明が冗長で退屈",
+    "chapters_read": 7,
+    "created_at": "2026-12-31T22:39:49+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

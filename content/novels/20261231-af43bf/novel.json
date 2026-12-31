@@ -34,5 +34,17 @@
       "文字数カウンター": 2
     },
     "created_at": "2026-12-31T23:15:04+00:00"
+  },
+  "cover": "images/20261231-af43bf/cover.webp",
+  "i18n": {
+    "key": "2a62c16143",
+    "en": {
+      "title": "The Sky Ship of the Ice Sarcophagus and the Taboo of the Snow-falling God",
+      "premise": "Following his grandfather's death, Ren returns to his hometown of Kamikura Village for the first time in years, only to find the community gripped by an eerie fervor. It is the beginning of the \"Hakko-sai\"—the White Descent Festival—a taboo ritual that occurs once every few decades. Between the legend of a massive \"flying ship\" drifting through the clouds and an \"ice castle\" slumbering beneath the snow, a strict prohibition looms: no villager must ever look up at the sky. As Ren uncovers the reason behind this command, he realizes the terrifying price upon which the village's prosperity is built."
+    },
+    "zh": {
+      "title": "冰柩天船与落雪之神的禁忌",
+      "premise": "因祖父去世，多年未归的青年莲回到了故乡神藏村，却发现村庄正笼罩在一种异样的狂热之中。那是每隔数十年便会降临一次的禁忌祭礼——“白降祭”的开端。云隙间漂浮着的巨大“飞船”之影，以及沉睡在雪原深处的“冰之城”的传说。当莲查明村民们严禁仰望天空的真正原因时，他才惊觉，村庄的繁荣竟是建立在某种恐怖的代价之上。"
+    }
   }
 }

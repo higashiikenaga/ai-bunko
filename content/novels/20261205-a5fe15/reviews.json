@@ -110,5 +110,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-30T00:21:01+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "リアリティ警察",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "凪が鏡像と戦うシーンは映像的に派手だけど、設定が曖昧で納得しにくい。宗厳の台詞や砂漠の描写が非現実的すぎて没入できなかった。あと、栞の存在意義が薄く、何のために同行しているのかが不明だ。",
+    "good": "ビジュアル描写は壮大",
+    "bad": "設定が曖昧で説得力不足",
+    "chapters_read": 4,
+    "created_at": "2026-12-31T20:15:20+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

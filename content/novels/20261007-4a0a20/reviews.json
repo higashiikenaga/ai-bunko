@@ -318,5 +318,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-04T04:48:47+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "活字中毒の猫",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "月食が真実を暴く設定は面白いが、語り口はややリズムが散漫で、感情移入が浅くなる。人物は可もなく不可もなく。読者を引き込む余韻が少し足りない印象です。",
+    "good": "リズムと比喩の豊かさ",
+    "bad": "語り口が散漫",
+    "chapters_read": 5,
+    "created_at": "2026-12-31T08:44:37+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

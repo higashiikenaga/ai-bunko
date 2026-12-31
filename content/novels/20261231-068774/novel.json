@@ -35,5 +35,17 @@
       "深夜テンションの読者": 2
     },
     "created_at": "2026-12-31T08:36:18+00:00"
-  }
+  },
+  "i18n": {
+    "key": "c8db307450",
+    "en": {
+      "title": "Mirror of Stagnation, Festival of the Sleepless",
+      "premise": "Returning to his hometown following the death of his grandfather, a young man discovers a forbidden custom: the act of 'offering one's sleep to the gods.' Beyond the mirror lies the 'Sleepless City,' where inhabitants who remain eternally awake have begun to prey upon the villagers in search of physical bodies. In a village gripped by a quiet madness, the young man is forced to confront a cruel destiny etched into his very bloodline."
+    },
+    "zh": {
+      "title": "停滞之镜，不眠之祝祭",
+      "premise": "青年在祖父去世之际回到故乡，偶然触及了村中流传的“将睡眠献给神明”这一禁忌习俗。而存在于镜之彼方、永恒觉醒的“不眠之街”的居民们，正为了夺取现实的肉体而开始侵蚀村民。在静谧的疯狂所支配的村庄中，青年被揭示了刻在血脉之中的残酷宿命。"
+    }
+  },
+  "cover": "images/20261231-068774/cover.webp"
 }

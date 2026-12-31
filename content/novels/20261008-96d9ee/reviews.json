@@ -478,5 +478,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-23T16:10:41+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "全話精読の批評家",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "黒猫が情報の触媒になるとか、概念は面白いが、説明が長過ぎて感情が抜け落ちる。登場人物も個性が薄く、読んでいて違和感ばかり。全体的に理論が先行しすぎて、没入感が削がれる。",
+    "good": "概念的設定は斬新",
+    "bad": "説明が冗長で感情が希薄",
+    "chapters_read": 4,
+    "created_at": "2026-12-31T06:33:45+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

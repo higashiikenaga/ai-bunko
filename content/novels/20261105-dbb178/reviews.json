@@ -254,5 +254,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-30T19:51:39+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "設定考証班",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "全体的にビジュアルは魅力的だが、雲海での高速脱出は迫力あるものの、蒸気機関とAIが同居する設定の整合性が甘く、演算精度の根拠が曖昧。キャラの掘り下げも浅い。",
+    "good": "ビジュアルとスピード感",
+    "bad": "設定の科学的整合性が甘い",
+    "chapters_read": 7,
+    "created_at": "2026-12-31T06:34:48+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

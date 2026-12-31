@@ -46,5 +46,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-29T16:21:32+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "電脳怪獣が街を蹂躙、合体ロボで対決。熱い同期は魅力だが、展開は予測可能。新鮮さは足りない。もっと深みが欲しいだが、キャラは薄い。",
+    "good": "熱い同期と合体シーン",
+    "bad": "展開が古臭い",
+    "chapters_read": 6,
+    "created_at": "2026-12-31T06:36:48+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

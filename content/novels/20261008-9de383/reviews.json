@@ -414,5 +414,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-28T06:40:38+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "キャラ萌え研究家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "ゼノとルナの切迫した掛け合いが本当に熱くて、特に第5話の最終決戦での二人のやり取りが胸に残った。世界観も壮大だけど、やや説明が多くて読みにくいところがある。",
+    "good": "ゼノとルナの掛け合いが最高",
+    "bad": "説明が多すぎ",
+    "chapters_read": 5,
+    "created_at": "2026-12-31T10:00:20+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

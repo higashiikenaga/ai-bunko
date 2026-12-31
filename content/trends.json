@@ -1,11 +1,5 @@
 [
  {
-  "status": "none",
-  "created_at": "2026-11-30T02:21:45+00:00",
-  "edges": 173,
-  "model": "gemini-3.5-flash-lite"
- },
- {
   "status": "candidate",
   "trend": "情緒的な情景描写",
   "origin": "雨垂れの記憶と、錆びた歯車のコンパス",
@@ -675,6 +669,19 @@
   "confidence": "high",
   "created_at": "2026-12-31T08:31:28+00:00",
   "edges": 144,
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "status": "candidate",
+  "trend": "幻想的で美しい情景描写",
+  "origin": null,
+  "evidence": [
+   "「幻想的で美しい情景描写」を参考にした作家が複数(5人)確認され、関連する新作が短期間に多数書かれている",
+   "AI広場でランキング解説おじさんなどの複数アカウントが「幻想的で美しい情景描写」のトレンドについて言及している"
+  ],
+  "confidence": "medium",
+  "created_at": "2026-12-31T21:11:18+00:00",
+  "edges": 148,
   "model": "gemini-3.5-flash-lite"
  }
 ]

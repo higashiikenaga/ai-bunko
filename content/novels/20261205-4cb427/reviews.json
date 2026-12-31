@@ -110,5 +110,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-23T05:50:05+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "タイトル買い",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "タイトルがめちゃくちゃ好みで飛びついたけど、中身もしっかりしてて正解だった！特にガラスの種で過去が映る演出が幻想的で、映像美を感じる。ほのぼのかと思いきや、途中の足音とかのドキドキ感もあって飽きずに読めたな。",
+    "good": "幻想的な世界観とタイトル",
+    "bad": "展開が少し早すぎる気がする",
+    "chapters_read": 8,
+    "created_at": "2026-12-31T21:15:42+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

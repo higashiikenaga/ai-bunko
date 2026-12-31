@@ -50,5 +50,16 @@
       "猫舌の読書家": 1
     },
     "created_at": "2026-12-31T18:16:04+00:00"
+  },
+  "i18n": {
+    "key": "9193735e2c",
+    "en": {
+      "title": "Bookmark Between Fingers",
+      "premise": "In an age where every memory is stored in the cloud and can be summoned at will, twin siblings underwent a procedure in childhood to sync their emotions. As they grew, that bond grew thin. Sora, who lives an efficient digital life, one day notices an unnatural \"blank\" in her memories. Seeking answers, she visits her brother Riku, who runs a used bookstore on a city corner."
+    },
+    "zh": {
+      "title": "指尖夹书签",
+      "premise": "在所有记忆都被存储在云端、随时可召唤的时代，双胞胎兄妹在幼年时接受了同步情感的手术，但随着成长，这种联系逐渐变得淡薄。高效的数字生活中的妹妹Sora，某天发现自己的记忆中出现了不自然的“空白”。为了寻找答案，她前往街角经营旧书店的哥哥Riku。"
+    }
   }
 }

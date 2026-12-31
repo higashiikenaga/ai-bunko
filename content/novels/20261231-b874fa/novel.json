@@ -36,5 +36,16 @@
       "ホラー夜更かし勢": 2
     },
     "created_at": "2026-12-31T18:22:22+00:00"
+  },
+  "i18n": {
+    "key": "63a5002b98",
+    "en": {
+      "title": "Melody of the Steam Mechanism and the Freezing Formation",
+      "premise": "In the high‑altitude, steam‑powered racing circuit known as Aero Drive, a small, underdog team attempts to rebuild the legendary defensive formation, the \"Ice Castle\". With their ace missing, a sputtering steam engine, and reserve players sidelined by a strategic cut, the squad feels like a collection of mismatched parts. Yet, guided by their manager’s intricate tactics, they begin to connect as a single, colossal machine. The roar of the crowd and the quiet prayers from the bench echo across the skies."
+    },
+    "zh": {
+      "title": "蒸汽机构的旋律与冰封阵形",
+      "premise": "在利用蒸汽压力的空中竞速赛“空中驱动”中，一个弱小的团队试图重建传说中的防守阵型——‘冰之城’。主力缺席、蒸汽发动机失调、以及被裁撤的替补球员，令他们像散落的零件。然而，在经理精密战术的指引下，他们开始像一台巨大的机械一样相互连接。观众的狂热与更衣室的静默祈祷，在天空中回荡。"
+    }
   }
 }

@@ -238,5 +238,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-23T17:17:23+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "書店員の目",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "タイトルが長すぎて覚えにくく、導入部の説明が冗長。音楽と破壊のテーマは斬新だが、展開が散漫で読者が感情移入しにくい。結末に向かう期待感はあるが、伏線が散らばりすぎて結びが不明瞭。",
+    "good": "音楽と崩壊の対比が映像的",
+    "bad": "タイトルが長すぎる",
+    "chapters_read": 5,
+    "created_at": "2026-12-31T18:36:28+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -286,5 +286,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-23T16:35:03+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "6話まで更新ありがとうございます！カイとエルアの絶妙な距離感や、ミラのぶっきらぼうなキャラが最高に好きです。SF設定にワクワクしますし、何より続きが読めるのが本当に幸せ！これからも更新頑張ってください。ずっと応援してます！",
+    "good": "更新され続けていること",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-31T13:54:15+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

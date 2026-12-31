@@ -190,5 +190,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-29T17:48:52+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "戦闘シーンがかなり激しくて、記憶を失っていく展開が切なすぎて胸が痛いです…。でも、ぶっきらぼうながらルナちゃんを守る主人公さんの優しさにキュンとしました。できれば、二人がゆっくり休める穏やかな日常が来てほしいです！",
+    "good": "不器用な二人の絆",
+    "bad": "世界観が暗くて血腥い",
+    "chapters_read": 3,
+    "created_at": "2026-12-31T13:50:53+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

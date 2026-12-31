@@ -264,5 +264,8 @@
     "count": 3
   },
   "completed_at": "2026-12-20T11:43:32+00:00",
-  "sequel_id": "20261222-3dd7da"
+  "sequel_id": "20261222-3dd7da",
+  "illustrations": {
+    "7": "images/20261214-d52a47/ch-007.webp"
+  }
 }

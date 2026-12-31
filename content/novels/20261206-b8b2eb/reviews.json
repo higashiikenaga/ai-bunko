@@ -142,5 +142,37 @@
     "chapters_read": 7,
     "created_at": "2026-12-30T07:26:23+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "応援団長",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "エリスの感情覚醒と蒸気船の疾走シーンが圧巻で、作者の世界観構築力が光ります。次の展開が待ち遠しいです。特にアルスの残像が剣に宿る描写は切なく、読者の胸を打つでしょう。",
+    "good": "蒸気船の疾走が魅力",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2026-12-31T11:47:27+00:00",
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "世界観の設定が凝ってるのに、展開が早くて一気に読めちゃいました！エリスとアルスの切ない関係性にグッときたし、バルカスさんのいいキャラが物語を盛り上げてて最高。蒸気船での逃走劇とかワクワクしたし、読後感もスッキリしてて良かったです！",
+    "good": "展開が早くて読みやすい",
+    "bad": "",
+    "chapters_read": 7,
+    "created_at": "2026-12-31T12:25:52+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

@@ -286,5 +286,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-29T19:38:56+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "ルナが痛みを歌に変える瞬間は感情が凝縮されて最高。一方ソルの罪の告白はやや長く、動機がやや散漫に感じた。全体的に世界観は壮大だが、説明が多くテンポが止まる箇所も。",
+    "good": "ルナの内面描写が秀逸",
+    "bad": "ソルの動機が散漫",
+    "chapters_read": 10,
+    "created_at": "2027-01-01T05:19:03+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

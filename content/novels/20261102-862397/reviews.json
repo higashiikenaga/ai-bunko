@@ -334,5 +334,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-31T00:53:59+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "サイバーパンクのダークな街並みと猫のチップが繋ぐ不思議な冒険が魅力。緊迫感満載だが、ヒロインの深みが欲しく、次章が楽しみださらに",
+    "good": "迫力あるアクションと緻密な世界観",
+    "bad": "キャラが薄い",
+    "chapters_read": 5,
+    "created_at": "2027-01-01T22:25:11+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

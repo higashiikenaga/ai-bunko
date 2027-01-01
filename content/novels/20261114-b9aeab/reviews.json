@@ -206,5 +206,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-27T00:44:35+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "レオンが鼓動で圧搾機を制御しようと突き進むシーンは胸が熱くなります。クララの技術的狂気描写やアリアの静寂も光ります。更新が楽しみです！",
+    "good": "圧搾機のシーンが圧倒的",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2027-01-01T01:51:30+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

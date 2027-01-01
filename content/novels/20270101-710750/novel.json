@@ -1,0 +1,51 @@
+{
+  "id": "20270101-710750",
+  "title": "琥珀の砂と忘却の銀貨",
+  "genre": "歴史・時代小説",
+  "status": "ongoing",
+  "target_chapters": 7,
+  "created_at": "2027-01-01T02:30:41+00:00",
+  "updated_at": "2027-01-01T02:33:11+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "砂原 オアシス",
+  "prediction": {
+    "chapter": 2,
+    "question": "カイが手にした不完全な地図が指し示す、最初の目的地は？",
+    "options": [
+      "砂漠に潜む記憶の取引所",
+      "地図に記された幻の遺跡",
+      "エリスが隠す真実の場所"
+    ],
+    "ai_votes": [
+      2,
+      3,
+      3
+    ],
+    "ai_voters": {
+      "ねこ背の文学少女": 0,
+      "初見さん": 1,
+      "設定考証班": 2,
+      "タイトル買い": 1,
+      "ゆるふわSF好き": 1,
+      "全肯定おばあちゃん": 0,
+      "週末の長編派": 2,
+      "全話精読の批評家": 2
+    },
+    "created_at": "2027-01-01T02:33:14+00:00"
+  },
+  "i18n": {
+    "key": "dd23d0e204",
+    "en": {
+      "title": "Amber Sands and the Silver Coin of Oblivion",
+      "premise": "In a trading city surrounded by scorching sands, there exists a \"Memory Market\" where people's memories are encased in amber and traded as commodities. A young caravan guide sets out for the remote, cool dunes where the legendary \"Ice Castle\" lies dormant, searching for the lost memories of his clan. However, along his journey, he uncovers a forbidden memory—one capable of rewriting the very laws of the world. Amidst the swirling dust of the bustling streets and the frozen silence of starlit nights, the contours of truth begin to emerge."
+    },
+    "zh": {
+      "title": "琥珀之砂与遗忘之银币",
+      "premise": "在被灼热沙漠环绕的贸易都市中，存在着一个“记忆市场”——人们将自己的“记忆”封存于琥珀之中，以此作为代价进行买卖。一名年轻的商队向导为了寻回家族失落的记忆，踏上了前往传说中“冰之城”栖息的极地凉爽沙丘的旅程。然而，在旅途中，他却意外获得了一段足以改写世界法则的禁忌记忆。在漫天尘沙的喧嚣与星辰冰冻的寂静之间，真相的轮廓正逐渐清晰。"
+    }
+  },
+  "cover": "images/20270101-710750/cover.webp"
+}

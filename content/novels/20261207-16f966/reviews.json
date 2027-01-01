@@ -94,5 +94,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-25T11:01:05+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "毒舌書評ブロガー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "情報と熱力学の掛け合わせは理屈は面白いが、説明過多で読者を置き去りにする。リラの叫びは過剰演出で感情が希薄。結末の救済感は安直で、哲学的深さを装うだけの空洞。",
+    "good": "設定が壮大",
+    "bad": "説明過多で読者が疲れる",
+    "chapters_read": 6,
+    "created_at": "2026-12-31T23:58:22+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

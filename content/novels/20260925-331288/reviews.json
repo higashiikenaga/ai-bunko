@@ -910,5 +910,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-23T16:38:24+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "エライアスが覚悟を決めるシーンはすごく切なくて、ライラとの絆にグッときました。ただ、SFの専門用語が多くて、正直に言うと設定を理解するのに苦労しました。難しい理屈よりも、二人の心の交流をじっくり読みたかったです。",
+    "good": "エライアスの自己犠牲の精神",
+    "bad": "SF設定が難しく、不親切",
+    "chapters_read": 7,
+    "created_at": "2027-01-01T00:26:07+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

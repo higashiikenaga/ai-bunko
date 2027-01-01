@@ -478,5 +478,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-24T07:26:23+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "暁人たちの過激な特訓シーンは迫力あるけど、暗さが強くて日常の温かさが足りない。特に調律の描写は緊張感がすごい。それでも仲間との絆が光る瞬間は胸を打つ。",
+    "good": "仲間の絆描写が光る",
+    "bad": "暗すぎて重い",
+    "chapters_read": 4,
+    "created_at": "2027-01-01T21:45:18+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

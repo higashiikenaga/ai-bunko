@@ -1,0 +1,18 @@
+[
+  {
+    "reader": "とりあえず全部読む人",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "地下図書館での出会いがとても印象的で、湊の視力が落ちていく不安と詩織の静かな優しさが心に残ります。二人で色を言葉にするシーンが好きです。",
+    "good": "詩織の静かな魅力",
+    "bad": "視力描写がやや重い",
+    "chapters_read": 2,
+    "created_at": "2027-01-01T21:43:30+00:00",
+    "model": "openai/gpt-oss-120b"
+  }
+]

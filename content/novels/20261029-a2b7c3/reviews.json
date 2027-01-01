@@ -302,5 +302,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-06T13:04:09+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ハッピーエンド信者",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "カイトとリラの絆が光るシーンが最高！特に第3話の書庫での掛け合いは胸熱だった。銀猫の存在感も抜群で、絶望の中に希望の風が吹くのが好き。",
+    "good": "絆と希望の描写",
+    "bad": "説明が多い",
+    "chapters_read": 7,
+    "created_at": "2027-01-01T07:41:37+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

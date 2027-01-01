@@ -478,5 +478,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-23T10:39:04+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "文体原理主義者",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "「計算通りにいかないのが、生きてるってことだ！」など、紋切り型のセリフと陳腐な比喩のオンパレードで読んでいられない。説明的な台詞も多く、文体原理主義の私には耐え難い苦痛でした。",
+    "good": "特になし",
+    "bad": "陳腐な比喩と説明的な台詞の多さ",
+    "chapters_read": 7,
+    "created_at": "2027-01-01T18:40:38+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

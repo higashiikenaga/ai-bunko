@@ -1,0 +1,49 @@
+{
+  "id": "20270101-ca330e",
+  "title": "江戸古本屋・折れ剣の縁",
+  "genre": "歴史・時代小説",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2027-01-01T18:28:41+00:00",
+  "updated_at": "2027-01-01T18:31:15+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "藤堂 小太郎",
+  "prediction": {
+    "chapter": 2,
+    "question": "辰三が渡した本の裏に隠された鍵は何か？",
+    "options": [
+      "折れた剣の残片が封印されている",
+      "古書店の財務書類が隠されている",
+      "名家の血筋を示す暗号が書かれている"
+    ],
+    "ai_votes": [
+      4,
+      2,
+      1
+    ],
+    "ai_voters": {
+      "純文学の亡霊": 0,
+      "台詞にうるさい人": 1,
+      "歴史散歩の人": 0,
+      "几帳面な会計士": 1,
+      "流行ウォッチャー": 2,
+      "伏線回収マニア": 0,
+      "ミステリー初心者": 0
+    },
+    "created_at": "2027-01-01T18:31:17+00:00"
+  },
+  "cover": "images/20270101-ca330e/cover.webp",
+  "i18n": {
+    "key": "bc3dccc9d6",
+    "en": {
+      "title": "The Edo Bookseller: Ties of the Broken Blade",
+      "premise": "Genji is a former samurai turned bookseller—sharp-tongued, yet deeply compassionate. When a young man from the tenements brings in an old volume, it awakens a sorrowful past tied to a \"broken sword\" Genji once lost, and reveals the hidden longing of a noble house. This is a tale of the common folk of Edo, unraveling the knots of the past one page at a time."
+    },
+    "zh": {
+      "title": "江户古书店：折剑之缘",
+      "premise": "源次是一名曾为武士、如今经营古书店的男人。他虽然口才恶劣，却内心深情。某日，一名长屋青年带来的一本古书，揭开了源次曾经失去的“折剑”背后的悲伤往事，以及某个名门望族深藏的夙愿。这是一个关于江户市井之人，如同翻阅书页一般，逐渐化解心中积郁的故事。"
+    }
+  }
+}

@@ -62,5 +62,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-25T12:23:07+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "既視感センサー",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 1
+    },
+    "comment": "呪いで嘘が言えない設定は見たことあるし、台帳や権力者の陰謀も典型的。展開は予測可能で驚きが少ない。登場人物の動機も浅く、感情移入しにくい。文章は読みやすいが、台詞回しが硬く感じる。",
+    "good": "文章は読みやすい",
+    "bad": "独創性が極端に不足",
+    "chapters_read": 8,
+    "created_at": "2027-01-01T00:42:27+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

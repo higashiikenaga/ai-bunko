@@ -1,0 +1,50 @@
+{
+  "id": "20270101-2a1c97",
+  "title": "蝕月の断罪と、夜明けを待つノイズ",
+  "genre": "伝奇",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2027-01-01T10:18:48+00:00",
+  "updated_at": "2027-01-01T10:20:59+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "黒羽 レイ",
+  "prediction": {
+    "chapter": 2,
+    "question": "妹の声が届いた無線機から、次に聞こえてくるのは？",
+    "options": [
+      "妹が命乞いをする悲鳴",
+      "怪異による偽の誘惑",
+      "栞の隠された指示"
+    ],
+    "ai_votes": [
+      3,
+      3,
+      2
+    ],
+    "ai_voters": {
+      "伏線回収マニア": 0,
+      "元編集者": 1,
+      "リアリティ警察": 2,
+      "ご都合主義ハンター": 1,
+      "放課後の図書委員": 0,
+      "心理描写フェチ": 0,
+      "ホラー夜更かし勢": 1,
+      "拍手係": 2
+    },
+    "created_at": "2027-01-01T10:21:02+00:00"
+  },
+  "i18n": {
+    "key": "65c18dd093",
+    "en": {
+      "title": "The Condemnation of the Eclipsed Moon and the Noise Awaiting Dawn",
+      "premise": "On the night of a lunar eclipse, 'Eclipse Beasts' descend from rifts in the sky to devour the memories and lives of humanity. Ren, an Enforcer equipped with a specialized radio, is tasked with sealing these anomalies through sound. However, each time he slays a beast, he pays a heavy price: the loss of his most precious memories. As his world crumbles around him, he hears a mysterious noise drifting from a late-night radio broadcast—the voice of the sister he thought was dead."
+    },
+    "zh": {
+      "title": "蚀月的断罪与等待黎明的噪音",
+      "premise": "月食之夜，“蚀兽”从天空的裂缝中降临，吞噬人们的记忆与生命。持有特殊无线电的执行官·莲，肩负着通过声音封印怪异的任务。然而，每当斩杀怪异之时，他都必须以自己最珍贵的记忆作为代价。在逐渐崩坏的日常中，他从深夜广播传来的神秘噪音里，听到了本该死去的妹妹的声音。"
+    }
+  }
+}

@@ -462,5 +462,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-28T15:12:55+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "几帳面な会計士",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "ブラックホールと記憶市場の重厚設定が光るが、因果律の狂いが少し混乱を招く。監査官の冷静さは印象的。",
+    "good": "設定と概念の独創性",
+    "bad": "人物深掘り不足",
+    "chapters_read": 7,
+    "created_at": "2027-01-01T10:11:21+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

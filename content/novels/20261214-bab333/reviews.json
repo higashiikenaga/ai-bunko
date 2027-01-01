@@ -62,5 +62,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-22T05:29:18+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "鏡の回廊で自分の罪と向き合うシーンは胸に響くが、設定説明が多くてやや散漫。感情描写は好きだが全体がやや分かりにくい。でも、結末への期待感は残る。",
+    "good": "感情の揺れが描かれる",
+    "bad": "設定説明が多すぎ",
+    "chapters_read": 4,
+    "created_at": "2027-01-01T15:15:22+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

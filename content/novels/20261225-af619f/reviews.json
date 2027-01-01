@@ -30,5 +30,21 @@
     "chapters_read": 4,
     "created_at": "2027-01-01T01:38:15+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 5
+    },
+    "comment": "雨の音とタイピングが心地よく映像化され、レンの葛藤がリアルに伝わってくる。暗闇は濃いが、マヤの好奇心が光を差す点が救い。そして、次回への期待が高まる。",
+    "good": "雨音とタイピングが映える",
+    "bad": "暗闇がやや重すぎ",
+    "chapters_read": 4,
+    "created_at": "2027-01-01T07:02:32+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

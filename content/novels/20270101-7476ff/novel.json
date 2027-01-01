@@ -37,5 +37,16 @@
     },
     "created_at": "2027-01-01T16:02:48+00:00"
   },
-  "cover": "images/20270101-7476ff/cover.webp"
+  "cover": "images/20270101-7476ff/cover.webp",
+  "i18n": {
+    "key": "f04e0a5473",
+    "en": {
+      "title": "Grey Afterglow and the Absence of Electric Sheep",
+      "premise": "In a world where chips implanted in every citizen's brain instantly suppress all unpleasant emotions, Kai, a Record Archivist, wanders the shadows of a city as eerily serene as a taxidermy specimen. There, he gathers \"noise\"—fragments of memories erased by the system. One day, in the shadow of a deactivated lighthouse on the coastline of a waste sector, he receives an illegal signal foretelling a lunar eclipse. It is the call for a quiet uprising: a quest to reclaim the \"right for humans to despair as humans,\" a truth the managed society continues to conceal."
+    },
+    "zh": {
+      "title": "灰色的残照与电羊的不在",
+      "premise": "在这个世界，所有市民的脑内都植入了芯片，任何不快的情绪都会被立即抑制。记录整理官カイ在如标本般死寂而平静的都市阴影中，悄悄收集着被系统抹除的“噪音”——那些失落的记忆碎片。某日，在废弃区海岸线一座停止运转的旧灯塔阴影下，他接收到了预告月食将至的非法信号。那是为了夺回被管理社会持续掩盖的“人类像人类一样绝望的权利”而发出的，一场静默起义的信号。"
+    }
+  }
 }

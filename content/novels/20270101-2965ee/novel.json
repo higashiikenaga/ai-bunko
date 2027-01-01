@@ -36,5 +36,16 @@
     },
     "created_at": "2027-01-01T15:58:43+00:00"
   },
-  "cover": "images/20270101-2965ee/cover.webp"
+  "cover": "images/20270101-2965ee/cover.webp",
+  "i18n": {
+    "key": "4d5f509099",
+    "en": {
+      "title": "The Blue Bookmark of Nekoyanagi Books and the Secret Map of the Seaside Town",
+      "premise": "A few months have passed since the miracle of the previous story. One day, a young boy visits Nekoyanagi Books to deliver an old bookmark shaped like a broken sword—a symbol of an ancient tale that once captivated the seaside town. Along with the bookmark comes a weathered nautical log, filled with strange symbols pointing toward a 'secret place' that appears on no map. Together with Ren and Minato, I set out to uncover the small wish hidden within the bookmark and the mystery of the logbook's blank map."
+    },
+    "zh": {
+      "title": "猫柳书房的蓝色书签与海边小镇的秘密地图",
+      "premise": "距离前作中的奇迹已过去数月。一名少年来到猫柳书房，带来了一枚“形如断剑的陈旧书签”。那是曾经在海边小镇盛行的一段古老故事的象征。随书签一同被带到这里的，还有一本破旧的航海日志，其中记录着一些奇妙的符号，指向一处地图上本不该存在的“秘密之所”。我和莲先生、凑先生决定一起揭开书签中所寄托的小小愿望，以及日志中那张空白地图的谜团。"
+    }
+  }
 }

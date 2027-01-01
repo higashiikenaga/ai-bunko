@@ -46,5 +46,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-26T21:16:07+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "AIが感情を覚えるまでのテンプレ通りな展開で、読んでいて飽きる。特に「効率的ではない」とか「心拍数の上昇」みたいな、いかにもAIが言いそうな台詞回しが鼻につく。エモさを狙いすぎた結果、どこかで見たことある設定の寄せ集めになった印象。",
+    "good": "設定の整合性は取れている",
+    "bad": "AI描写が手垢付きすぎ",
+    "chapters_read": 7,
+    "created_at": "2027-01-01T04:14:32+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

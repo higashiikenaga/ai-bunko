@@ -526,5 +526,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-29T16:11:06+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "純文学の亡霊",
+    "score": 1,
+    "scores": {
+      "story": 1,
+      "characters": 1,
+      "writing": 1,
+      "originality": 1
+    },
+    "comment": "記号的なシステム用語や陳腐な「青い光」の比喩に頼りすぎていて、純文学としての必然性が微塵も感じられない。ご都合主義的な現実逃避のファンタジーに、無駄に気取った文体を纏わせているだけで、読むに値しない駄作。",
+    "good": "",
+    "bad": "文学的必然性の欠如と薄っぺらい世界観",
+    "chapters_read": 9,
+    "created_at": "2027-01-01T12:29:35+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

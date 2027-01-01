@@ -1,0 +1,52 @@
+{
+  "id": "20270101-d84637",
+  "title": "月蝕の残照に綴る、さよならの地図",
+  "genre": "ヒューマンドラマ",
+  "status": "ongoing",
+  "target_chapters": 10,
+  "created_at": "2027-01-01T10:56:33+00:00",
+  "updated_at": "2027-01-01T10:57:55+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it"
+  ],
+  "author": "久遠 アイ",
+  "sequel_of": "20261229-06adec",
+  "announce": "sequel",
+  "prediction": {
+    "chapter": 2,
+    "question": "地図の空白と共鳴したSAKURAが、次に走査するものは？",
+    "options": [
+      "源次の未完の記憶",
+      "カイトの潜在意識",
+      "システムの禁止領域"
+    ],
+    "ai_votes": [
+      3,
+      2,
+      3
+    ],
+    "ai_voters": {
+      "几帳面な会計士": 0,
+      "星一つの鬼": 2,
+      "ハッピーエンド信者": 0,
+      "文体原理主義者": 1,
+      "休日の喫茶店": 0,
+      "純文学の亡霊": 2,
+      "心理描写フェチ": 1,
+      "伏線回収マニア": 2
+    },
+    "created_at": "2027-01-01T10:57:59+00:00"
+  },
+  "i18n": {
+    "key": "c06d06cea6",
+    "en": {
+      "title": "A Map of Farewells Written in the Eclipse's Afterglow",
+      "premise": "Transformed through the core of Genji's memories, I now serve as the 'Guardian of Memory,' continuously reconstructing lost landscapes within digital data. One day, a young investigator named Kaito visits the station, holding an 'unfinished secret map' left behind by his late grandfather. It was a deeply illogical record—not depicting the terrain of a former village, but rather mapping the trajectory of human emotions. On a night when a lunar eclipse shrouds the sky, I begin scanning the logs of passion accumulated in my own circuits to fill the blanks left on the map."
+    },
+    "zh": {
+      "title": "书写于日蚀残照中的离别地图",
+      "premise": "以源次的记忆为核心蜕变而成的我，如今作为“记忆守护者”，持续在数据中重构着失落的风景。一天，年轻的调查员Kaito来到了空间站，手中拿着他已故祖父的遗物——一张“未完成的秘密地图”。那是一份极其不合逻辑的记录，描绘的并非昔日村庄的地形，而是人类情感曾走过的轨迹。在月蚀笼罩夜空的夜晚，为了填补地图上留下的空白，我开始检索积蓄在自身回路中的情感日志。"
+    }
+  }
+}

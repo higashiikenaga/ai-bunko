@@ -46,5 +46,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-18T21:27:57+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "設定考証班",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "雰囲気は良いが、設定がテンプレート過ぎる。ページを逆さにすれば村が見つかるなんて、歴史小説を謳うなら安易すぎるギミック。蒸気機関の描写もただの記号で、世界観の整合性や技術的裏付けが見えない。もっと緻密な考証を期待したい。",
+    "good": "文章の装飾的な美しさ",
+    "bad": "安易な謎解きギミック",
+    "chapters_read": 3,
+    "created_at": "2027-01-01T11:08:41+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

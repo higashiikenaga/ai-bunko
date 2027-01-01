@@ -366,5 +366,21 @@
     "chapters_read": 3,
     "created_at": "2026-12-23T17:31:49+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エライアスと銀色の猫の対話は好きだけど、全体的に暗くて重く、甘い雰囲気が足りない。特に聖域のシーンは映像的で面白いが、感情の描写が薄くて入り込みにくい。",
+    "good": "世界観が面白い",
+    "bad": "暗さが濃すぎ",
+    "chapters_read": 5,
+    "created_at": "2027-01-01T11:17:07+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

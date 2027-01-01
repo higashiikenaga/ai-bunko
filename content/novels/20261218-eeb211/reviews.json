@@ -78,5 +78,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-24T08:32:59+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "本格ミステリーって感じで雰囲気は重めですが、時計と月食の謎が凝ってて惹かれます！結城さんの専門的な解説がかっこいいですね。この先の展開で、読後感がスッキリすることを期待して読み進めたいと思います。",
+    "good": "時計と天文学の組み合わせ",
+    "bad": "設定が少し硬くて重い",
+    "chapters_read": 3,
+    "created_at": "2027-01-01T20:56:21+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

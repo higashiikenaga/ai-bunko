@@ -366,5 +366,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-31T20:26:22+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "朝バスで読んだら、甘いパンと記憶の風が心に染みた。ルカの葛藤と花江の熱意が絡むほのぼのストーリーだが、展開がややゆっくり。好きな風味で癒される",
+    "good": "甘い描写と温かさ",
+    "bad": "場面が長く重い",
+    "chapters_read": 7,
+    "created_at": "2027-01-01T06:05:23+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

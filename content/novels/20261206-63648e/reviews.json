@@ -110,5 +110,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-29T00:20:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "凪沙がずっと観てくれるし、彼女の不思議な存在感が物語を引き締める。時の儀式が怖いのに、心に温かさが残る。",
+    "good": "凪沙の魅力が光る",
+    "bad": "展開が少し遅い",
+    "chapters_read": 7,
+    "created_at": "2027-01-01T17:15:21+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -750,5 +750,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-25T17:41:42+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "深夜徘徊読者",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "雲海や記憶の描写は魅力的だが、説明過多でテンポが落ちる。カエルの料理シーンは光と味が交錯して印象的。",
+    "good": "味覚描写が秀逸",
+    "bad": "文章が冗長で読みにくい",
+    "chapters_read": 10,
+    "created_at": "2027-01-01T04:43:10+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -94,5 +94,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-27T05:59:15+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "ジュリアンとセレフィナの切ない絆や、冷徹な彼が魅せる不器用な優しさがすごく素敵でした！ただ、全体的に血なまぐさい陰謀や残酷な過去の描写が多くて、優しい話が好きな私には少しハラハラしすぎてしまいましたね。",
+    "good": "ジュリアンの深い愛情",
+    "bad": "暗く血なまぐさい展開",
+    "chapters_read": 6,
+    "created_at": "2027-01-01T20:19:08+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

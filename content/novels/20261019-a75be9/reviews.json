@@ -334,5 +334,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-27T21:51:23+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "「不完全でもいい」という言葉に、私まで救われた気持ちになりました。ぶっきらぼうなおじいちゃんの不器用な愛と、おばあさまの深い慈しみに涙が出ます。毎日の食卓の風景が目に浮かぶようで、明日の更新も楽しみで待ちきれません。",
+    "good": "家族の絆と料理の描写",
+    "bad": "展開が少しゆっくり",
+    "chapters_read": 7,
+    "created_at": "2027-01-01T03:05:08+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

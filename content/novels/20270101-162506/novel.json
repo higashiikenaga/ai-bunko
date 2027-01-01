@@ -70,5 +70,16 @@
       "歴史散歩の人": 1
     },
     "created_at": "2027-01-01T12:45:17+00:00"
+  },
+  "i18n": {
+    "key": "9986c50b15",
+    "en": {
+      "title": "Treats and the Secret Map: In Search of the Vanished Village's Exquisite Recipes",
+      "premise": "While working part-time at a cafe, I stumble upon a \"secret map\" hidden behind an old menu. It depicts the path to a \"vanished village\" that has supposedly disappeared from all maps! Legend has it that the village holds a mythical sweet that brings happiness with just a single bite. Alongside my middle-aged manager and a group of colorful companions, I'm setting off on a gentle adventure in search of delicious treats and nostalgic scenery!"
+    },
+    "zh": {
+      "title": "点心与秘密地图 ——寻找消失村庄的绝品食谱",
+      "premise": "在咖啡店打工时，我竟然在旧菜单的背面发现了一张“秘密地图”。上面画着通往那座本该从地图上消失的“消失村庄”的道路！据说村子里有着传说中的甜点，只要吃上一口就能获得幸福。我将与大叔店长以及性格各异的伙伴们一起，为了美食与怀旧的风景，踏上一段悠闲的冒险之旅！"
+    }
   }
 }

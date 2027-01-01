@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-29T17:25:00+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "設定は王道で悪くないけど、文章が「いかにもAIが書いたSF」って感じで鼻につく。語彙が安直だし、『データの奔流』とか『最適解を提示する』とか、ネットの海で使い古された記号的な言い回しが多すぎて没入できない。もっと泥臭い、生身の言葉で書いてほしい。",
+    "good": "世界観の設定",
+    "bad": "AI的な既視感のある表現",
+    "chapters_read": 4,
+    "created_at": "2027-01-01T12:55:54+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "id": "20270101-02305c",
+  "title": "煤煙の航路と氷晶の鏡匣",
+  "genre": "スチームパンク冒険",
+  "status": "ongoing",
+  "target_chapters": 9,
+  "created_at": "2027-01-01T03:38:34+00:00",
+  "updated_at": "2027-01-01T03:40:07+00:00",
+  "models": [
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "歯車屋 ギィ",
+  "prediction": {
+    "chapter": 2,
+    "question": "次に何が起こる？",
+    "options": [
+      "鏡に映る偽りの楽園に入る",
+      "錆びた神の歯車と対峙する",
+      "師匠が裏切りを計画する"
+    ],
+    "ai_votes": [
+      2,
+      5,
+      1
+    ],
+    "ai_voters": {
+      "全肯定おばあちゃん": 0,
+      "リアリティ警察": 1,
+      "拍手係": 1,
+      "朝ドラ好きの主婦": 2,
+      "毒舌書評ブロガー": 1,
+      "台詞にうるさい人": 1,
+      "既視感センサー": 1,
+      "ハッピーエンド信者": 0
+    },
+    "created_at": "2027-01-01T03:40:08+00:00"
+  },
+  "cover": "images/20270101-02305c/cover.webp",
+  "i18n": {
+    "key": "91cabb3e22",
+    "en": {
+      "title": "Soot-Stained Voyages and the Ice-Crystal Mirror Casket",
+      "premise": "In a city of chimneys that belch endless soot, a man arrives bearing an ancient 'Mirror Casket.' More than a mere relic, it is a compass pointing toward a lost primordial heat source—the sole key to halting the world's descent into eternal frost. Alongside a brusque master engineer and his young apprentice, they set forth in a custom steam-armored vehicle toward the 'Ice Castle' of the far north. But awaiting them there is a mirrored paradise of lies and the rusted gears of a forgotten god."
+    },
+    "zh": {
+      "title": "煤烟之航路与冰晶之镜匣",
+      "premise": "在一座烟囱永不停歇地喷吐煤烟的城市中，一名男子带着一个陈旧的“镜匣”悄然现身。那是能够指引失落古代热源的罗盘，更是阻止世界陷入永冻的唯一钥匙。一名冷漠的资深技师与一名年轻的徒弟，驾驶着特制的蒸汽装甲车，向极北之地的“冰之城”进发。然而，在旅途的终点等待他们的，却是镜中映照的虚假乐园，以及生锈的神之齿轮。"
+    }
+  }
+}

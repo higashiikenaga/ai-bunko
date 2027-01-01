@@ -174,5 +174,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-26T11:19:03+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ミステリー初心者",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 4,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "カイルとエリスの絆が中心で、感情の揺れがよく描かれてたのは良かった。ただ、影の王や秤の少女の設定が多くてやや分かりにくく、展開が急ぎすぎる感もありました。",
+    "good": "カイルとエリスの絆が熱い",
+    "bad": "設定が多くて混乱しやすい",
+    "chapters_read": 10,
+    "created_at": "2027-01-01T03:34:38+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

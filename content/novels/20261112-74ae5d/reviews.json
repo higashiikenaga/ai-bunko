@@ -254,5 +254,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-31T13:59:35+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "異世界帰りの司書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "空の海と数式が交錯する設定は斬新で惹き込まれたが、登場人物の感情や動機が薄く、冒険感が希薄に感じた。特にアリステアの内面が数式に侵食されていく描写は哲学的で面白いが、クララのリアリティある行動が埋もれがち。",
+    "good": "独創的な設定",
+    "bad": "感情描写が薄い",
+    "chapters_read": 6,
+    "created_at": "2027-01-01T03:35:40+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

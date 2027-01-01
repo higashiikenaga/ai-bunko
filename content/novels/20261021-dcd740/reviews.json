@@ -414,5 +414,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-30T09:42:08+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "猫舌の読書家",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "「空白の共有」という考え方が本当に素敵で、心に沁みました。湊くんが無理に聞き出さず、青年の隣で静かに時間を過ごすシーンに、作者さんの優しさを感じます。切ないけれど、どこか温かい、夜明け前の空気感に包まれるような心地よい作品ですね。",
+    "good": "繊細で静謐な文章表現",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2027-01-01T09:07:25+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

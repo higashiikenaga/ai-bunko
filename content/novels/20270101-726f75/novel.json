@@ -36,5 +36,16 @@
       "ファンタジー古参勢": 0
     },
     "created_at": "2027-01-01T08:30:16+00:00"
+  },
+  "i18n": {
+    "key": "fca916eb95",
+    "en": {
+      "title": "Beyond Forgetting: The Map that Weaves Tomorrow",
+      "premise": "After losing his memories and starting a new life, I find myself once again facing an \"unexplained closed‑room murder\". The case eerily mirrors the incident that occurred in the \"Forgotten Village\" I once wandered into, and a \"secret map\"—something only I could know—lies at the scene. Trapped in fragmented, repeating time loops, I chase the remnants of memories I thought I had abandoned, determined to expose the identity of the copy‑cat killer lurking in this world."
+    },
+    "zh": {
+      "title": "遗忘彼岸：编织明日的地图",
+      "premise": "失去记忆、踏上新生活的我，再次卷入一桩“不可解的密室谋杀”。这起案件与我曾迷失于的“遗忘之村”事件惊人相似，现场留下了一张“秘密地图”——只有我能知晓的线索。在短暂、碎片化的时间循环中，我追寻曾被抛弃的记忆残影，誓要揭露潜伏在此世界的“模仿犯”的真面目。"
+    }
   }
 }

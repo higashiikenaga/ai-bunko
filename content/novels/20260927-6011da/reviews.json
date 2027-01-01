@@ -766,5 +766,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-30T18:06:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 4,
+      "writing": 5,
+      "originality": 5
+    },
+    "comment": "砂漠と鏡という異質な世界観に引き込まれました！第4話でカイが「鍵」へと変貌していく描写の圧倒的なビジュアルと不気味さがたまりません。評価の少ない作品でこんな掘り出し物に出会えるからROM専はやめられませんね。",
+    "good": "圧倒的で不気味な世界観",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2027-01-01T06:38:26+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

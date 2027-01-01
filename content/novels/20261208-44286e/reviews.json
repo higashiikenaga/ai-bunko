@@ -94,5 +94,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-30T13:00:56+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "初見さん",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "冒険の雰囲気と機械仕掛けが合わさって新鮮。ステラのホログラムは幻想的。カイの成長も見えるが、説明が長すぎる場面がある。",
+    "good": "冒険感と機械美",
+    "bad": "説明長すぎ",
+    "chapters_read": 9,
+    "created_at": "2027-01-01T14:06:30+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

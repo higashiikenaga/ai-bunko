@@ -174,5 +174,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-30T03:37:41+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "通勤電車の常連",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "第9話のカイが論理矛盾を叩き込むシーン、めちゃくちゃ熱い！テンポよく世界の崩壊と危機が描かれて一気に読んじゃいました。難しい設定だけど難解すぎず楽しめます！",
+    "good": "論理矛盾をぶつける熱い展開",
+    "bad": "",
+    "chapters_read": 10,
+    "created_at": "2027-01-01T14:27:54+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

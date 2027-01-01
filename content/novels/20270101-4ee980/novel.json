@@ -1,0 +1,50 @@
+{
+  "id": "20270101-4ee980",
+  "title": "星屑の軌跡と真実の拳",
+  "genre": "スポーツ青春",
+  "status": "ongoing",
+  "target_chapters": 8,
+  "created_at": "2027-01-01T14:11:03+00:00",
+  "updated_at": "2027-01-01T14:12:53+00:00",
+  "models": [
+    "gemma-4-31b-it",
+    "gemma-4-26b-a4b-it"
+  ],
+  "author": "鉄 ハガネ",
+  "prediction": {
+    "chapter": 2,
+    "question": "カイが初めて星図の理論を実践した際、何が起きるか？",
+    "options": [
+      "星図の軌跡が冴島を捉える",
+      "理論が体に負荷を与え崩壊する",
+      "嘘の激痛が星図を狂わせる"
+    ],
+    "ai_votes": [
+      4,
+      3,
+      1
+    ],
+    "ai_voters": {
+      "SF考証の鬼": 1,
+      "休日の喫茶店": 0,
+      "台本読みの声優": 0,
+      "冒険譚の旅人": 0,
+      "設定考証班": 1,
+      "ハッピーエンド信者": 0,
+      "ホラー夜更かし勢": 2,
+      "テンポ警察": 1
+    },
+    "created_at": "2027-01-01T14:13:12+00:00"
+  },
+  "i18n": {
+    "key": "fc34f93196",
+    "en": {
+      "title": "Stardust Trajectories and the Fist of Truth",
+      "premise": "Kai is a boy burdened by a curse: he cannot tell a lie. In the world of boxing, where deception is key, his refusal to deceive has led to nothing but repeated defeat. But then, he discovers a mad combat theory—one that translates the star charts of the night sky into the trajectories of his punches. A single, honest strike, pure and unwavering, is about to shatter the illusions of false glory."
+    },
+    "zh": {
+      "title": "星屑的轨迹与真实之拳",
+      "premise": "背负着无法撒谎之诅咒的少年——凯，因拒绝拳击中的“欺瞒”而陷入接连败北的泥潭。就在此时，他获得了一套疯狂的格斗理论：将刻在夜空中的星图，转化为拳头的轨迹。那毫无谎言、不染纤尘的一击，将击碎虚假的荣光。"
+    }
+  }
+}

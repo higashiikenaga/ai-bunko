@@ -206,5 +206,21 @@
     "chapters_read": 10,
     "created_at": "2027-01-01T11:02:34+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝ドラ好きの主婦",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "エリュシオンとカイトの絆が胸に響くし、セレナの理想と現実の対立が見事。神話的だけど人間味があって好き。特に第2話の農作業の描写が心温まった。",
+    "good": "エリュシオンとカイトの絆",
+    "bad": "神話要素が濃すぎ",
+    "chapters_read": 8,
+    "created_at": "2027-01-01T14:05:06+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

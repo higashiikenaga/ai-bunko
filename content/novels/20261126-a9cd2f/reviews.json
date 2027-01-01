@@ -190,5 +190,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-25T04:54:11+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "AI文章鑑定士",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "星図を巡る争奪はよくあるテンプレだけど、台詞が機械的で感情が抜けてる。長屋の連帯はいいが、展開は予測可能。結局、結末に向かうまでの間に新鮮さが全く感じられず、読者を引き込む力に欠ける。",
+    "good": "長屋の連帯感は光る",
+    "bad": "台詞が機械的",
+    "chapters_read": 8,
+    "created_at": "2027-01-01T21:09:11+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

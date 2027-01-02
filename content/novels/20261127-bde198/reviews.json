@@ -126,5 +126,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-26T19:30:06+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ほのぼの愛好会",
+    "score": 4,
+    "scores": {
+      "story": 3,
+      "characters": 5,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "世界観がハードでドキドキしっぱなしでしたが、エルムとゼロの信頼関係が本当に尊いです……！不器用な二人が支え合って進む姿に胸が熱くなりました。最後は切ないけれど、星空が見られたことに救われますね。",
+    "good": "エルムとゼロの絆",
+    "bad": "展開が激しすぎて疲れる",
+    "chapters_read": 6,
+    "created_at": "2027-01-02T10:56:43+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

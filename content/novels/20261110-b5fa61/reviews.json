@@ -270,5 +270,21 @@
     "chapters_read": 8,
     "created_at": "2026-12-28T10:27:56+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "放課後の図書委員",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "若い主人公の成長と仲間との絆が描かれ、蒸気船と深海の神秘が魅力的だ。読者は冒険のスリルと未知への好奇心を味わえる。だが、説明が長く、テンポがやや落ちる部分がある。物語は途中でキャラクターの内面が掘り下げられる場面もあるが、全体的にややテンポが安定しない。",
+    "good": "冒険と未知への好奇心",
+    "bad": "説明が長すぎる",
+    "chapters_read": 6,
+    "created_at": "2027-01-02T10:43:30+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

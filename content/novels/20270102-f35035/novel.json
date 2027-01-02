@@ -51,5 +51,16 @@
       "活字中毒の猫": 2
     },
     "created_at": "2027-01-02T10:16:54+00:00"
+  },
+  "i18n": {
+    "key": "653f6d340d",
+    "en": {
+      "title": "The Violet Soiree and the Eternal Vow of the Lunar Eclipse",
+      "premise": "Eliana, the daughter of a fallen noble serving at court, finds herself secretly drawn to Prince Julian, the First Prince rumored to be cold and heartless. Yet, between them lies a cruel family secret hidden within a single letter lost during a past political upheaval. Set against the backdrop of the empire's grandest ball on the night of a lunar eclipse, the brilliance of gowns and the darkness of conspiracy intertwine. This is a story of pure love as two young souls fight to defy their fate."
+    },
+    "zh": {
+      "title": "菫色的夜会与月蚀中不灭的誓言",
+      "premise": "作为没落贵族之女在宫廷服侍的艾莉安娜，与传闻中冷酷无情的第一王子朱利安暗生情愫。然而，在两人之间，却隐藏着一封在往昔政变中失踪的“信件”所揭示的残酷家族真相。在月食之夜举办的帝国最大舞会上，华丽的礼服与阴谋的黑暗交织。这是一个反抗命运，由两个年轻人争取而来的纯爱故事。"
+    }
   }
 }

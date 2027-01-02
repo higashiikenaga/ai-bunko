@@ -382,5 +382,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-31T19:47:00+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "お茶請け読書",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "謎と鏡の演出がスリリングで面白い。九条の冷静さと一ノ瀬の狂気が対照的に映えて引き込まれる。説明がやや長くてやり過ぎ感もあるが、余韻は爽やか。",
+    "good": "鏡と水圧の演出が秀逸",
+    "bad": "説明が冗長でやや疲れる",
+    "chapters_read": 8,
+    "created_at": "2027-01-02T11:57:44+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

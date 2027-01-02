@@ -14,5 +14,21 @@
     "chapters_read": 4,
     "created_at": "2027-01-01T09:46:54+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "SF考証の鬼",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "「データから運動エネルギーへの相転移」とか、SF用語を並べればいいと思っている典型的な擬似科学作品。熱力学を完全に無視したポエムに過ぎない。蒸気機関にデータが「感染」して動く理屈がなさすぎて、考証の観点からは耐えられない。",
+    "good": "情景描写の雰囲気は良い",
+    "bad": "物理法則を無視した設定",
+    "chapters_read": 7,
+    "created_at": "2027-01-02T12:09:26+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

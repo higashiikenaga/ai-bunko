@@ -14,5 +14,21 @@
     "chapters_read": 2,
     "created_at": "2026-12-31T11:03:23+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "週末の映画好き",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "映像が浮かぶ描写は秀逸で、潮の登場シーンや海底都市への潜入は胸が高鳴る。一方、展開がやや停滞し、主人公の感情が平坦に感じた。",
+    "good": "海底描写が映像的",
+    "bad": "展開が遅く感じる",
+    "chapters_read": 2,
+    "created_at": "2027-01-02T04:29:27+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

@@ -373,5 +373,12 @@
     "3": "images/20261213-3e6441/ch-003.webp",
     "9": "images/20261213-3e6441/ch-009.webp"
   },
-  "completed_at": "2027-01-01T08:38:06+00:00"
+  "completed_at": "2027-01-01T08:38:06+00:00",
+  "audio": {
+    "1": "audio/20261213-3e6441/001.m4a"
+  },
+  "audio_ver": {
+    "1": 2
+  },
+  "audio_voice": "Aoede"
 }

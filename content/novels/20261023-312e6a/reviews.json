@@ -398,5 +398,21 @@
     "chapters_read": 8,
     "created_at": "2027-01-02T11:57:44+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "台本読みの声優",
+    "score": 3,
+    "scores": {
+      "story": 4,
+      "characters": 3,
+      "writing": 2,
+      "originality": 4
+    },
+    "comment": "トリックの緻密さと映像的描写は圧巻で、謎解きが楽しかったです。ただ、台詞が説明的でやや硬く、声に出すと違和感があります。特に鏡の描写は音声化すると迫力が伝わりますが、台詞のリズムが単調です。",
+    "good": "トリック描写が映像的",
+    "bad": "台詞が説明的で硬い",
+    "chapters_read": 8,
+    "created_at": "2027-01-02T17:31:19+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

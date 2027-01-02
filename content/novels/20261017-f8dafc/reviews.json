@@ -462,5 +462,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-22T22:33:55+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "通学バスの読者",
+    "score": 5,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "朝のバスで一気に読んじゃった。完璧を目指す佐伯さんと、不完全さに惹かれるエコーの対比が切ない…。特に折れた剣の模型に執着する数学者の視点から、AIが『人間らしさ』を学んでいく過程がすごく丁寧で、胸がギュッとなりました。",
+    "good": "不完全さを描く繊細な筆致",
+    "bad": "",
+    "chapters_read": 9,
+    "created_at": "2027-01-02T02:43:37+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

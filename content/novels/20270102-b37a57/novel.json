@@ -37,5 +37,16 @@
     },
     "created_at": "2027-01-02T02:10:13+00:00"
   },
-  "cover": "images/20270102-b37a57/cover.webp"
+  "cover": "images/20270102-b37a57/cover.webp",
+  "i18n": {
+    "key": "0daa9df8bc",
+    "en": {
+      "title": "Rusted Gears and Crimson Memories Dancing on the Seabed",
+      "premise": "Lili, a scavenger of flying scrap metal, spends her days worrying about two things: the fuel levels of her rickety steamship and the emptiness of her stomach. One day, she comes into possession of the blueprints for the 'Steel Cherry Blossoms'—a legendary marvel said to bloom eternally regardless of the season, hidden within the 'Sunken Ruins' of a lost civilization at the bottom of the deep sea. To escape a military organization that has set its sights on their beauty and immense value, Lili makes the daring decision to dive to the bottom of the world alongside her rusted mechanical companion."
+    },
+    "zh": {
+      "title": "生锈的齿轮与海底舞动的绯红记忆",
+      "premise": "飞行的废铁收集者少女莉莉，每天都在为破旧蒸汽艇的剩余燃料以及自己空空如也的胃袋而发愁。直到有一天，她意外得到了“钢铁樱花”的设计图——据说这种樱花能在任何季节永恒绽放，沉睡在深海中昔日文明的残骸，即“海底遗迹”之中。为了躲避觊觎其美貌与价值的军事组织，莉莉决定与她那生锈的机械搭档一起，向着世界的尽头——深海潜行。"
+    }
+  }
 }

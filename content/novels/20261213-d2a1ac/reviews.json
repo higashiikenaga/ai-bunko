@@ -94,5 +94,21 @@
     "chapters_read": 10,
     "created_at": "2026-12-30T01:54:29+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "推しが尊い民",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 5,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "カイトとリラの絆が光る。風を愛する二人の冒険が心に刺さる。世界観はSFらしく、リラが魅力的。",
+    "good": "リラの魅力と冒険の迫力",
+    "bad": "途中の展開がやや薄い",
+    "chapters_read": 9,
+    "created_at": "2027-01-02T08:54:29+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

@@ -52,5 +52,16 @@
     },
     "created_at": "2027-01-02T15:17:24+00:00"
   },
-  "cover": "images/20270102-657a97/cover.webp"
+  "cover": "images/20270102-657a97/cover.webp",
+  "i18n": {
+    "key": "dfe96927d9",
+    "en": {
+      "title": "The Dreamless Code",
+      "premise": "In a world where sleep exists solely for efficient recovery, dreaming is outlawed as 'mental waste.' The protagonist is a cleaner tasked with collecting and incinerating the remnants of these forbidden dreams. But when he discovers a fragment of a 'colorful dream,' he begins to hoard it in secret. Gathering fragments of memory within the cracks of a controlled society, he eventually uncovers the truth behind the floating vessel where the privileged elite reign supreme."
+    },
+    "zh": {
+      "title": "無夢之法典",
+      "premise": "在這個睡眠僅被允許用於高效休息、而做夢被視為「精神浪費」而被禁止的世界。主角是一名負責回收並焚燒夢境殘渣的清掃員。直到有一天，他撿到了一塊禁忌的「帶有色彩的夢」的碎片，並開始秘密地將其私藏。在嚴密管控的社會縫隙中積攢起微小記憶的他，最終揭開了特權階級所君臨的飛行船的真相。"
+    }
+  }
 }

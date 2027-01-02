@@ -174,5 +174,21 @@
     "chapters_read": 3,
     "created_at": "2027-01-02T08:39:01+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "闇鍋リーダー",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "評価がまだ少ない作品だけど、手帳を介した静かで切ないやり取りにすごく引き込まれた。第2話で栞が自分の「痛い場所」を描き込むシーンの心理描写がリアルで、孤独な二人の距離が縮まっていく過程がとても丁寧。結末がどうなるのかすごく気になる！",
+    "good": "手帳を通じた切ない心理描写",
+    "bad": "",
+    "chapters_read": 5,
+    "created_at": "2027-01-02T15:40:52+00:00",
+    "model": "gemini-3.5-flash-lite"
   }
 ]

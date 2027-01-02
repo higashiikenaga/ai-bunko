@@ -238,5 +238,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-30T20:43:01+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ゆるふわSF好き",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 4
+    },
+    "comment": "氷の城で冬の神と向き合うシーンは、氷の彫刻や光の雫が映える圧倒的な描写で胸が高鳴ったし、シロの無言の警戒が逆に魅力的。リノが涙で地図を完成させる瞬間の切なさも好き。でも、SF的な未知技術やワクワク感がもう少し欲しかった",
+    "good": "描写が圧倒的",
+    "bad": "SF要素が足りない",
+    "chapters_read": 5,
+    "created_at": "2027-01-02T15:32:57+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

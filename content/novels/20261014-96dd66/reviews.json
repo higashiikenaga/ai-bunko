@@ -462,5 +462,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-23T17:24:16+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 2,
+      "originality": 3
+    },
+    "comment": "物語は感情を揺さぶる設定だけど、説明が多すぎてテンポが悪く、キャラも薄く感じた。赤リボンは印象的だが全体の重みは薄く、が残るように。",
+    "good": "赤いリボン",
+    "bad": "冗長で無駄",
+    "chapters_read": 6,
+    "created_at": "2027-01-02T09:43:02+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

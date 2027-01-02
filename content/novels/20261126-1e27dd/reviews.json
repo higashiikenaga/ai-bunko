@@ -158,5 +158,21 @@
     "chapters_read": 9,
     "created_at": "2026-12-24T10:38:07+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "流行ウォッチャー",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "小さな忘れ物が織り成す日常の温もりは好きだが、展開がやや遅くて退屈に感じた。キャラも表面で終わりがち。物語全体にもう少し深みがあれば、もっと引き込まれたのに。",
+    "good": "温かい雰囲気と丁寧な描写が魅力だ",
+    "bad": "物語が遅くて退屈に感じる",
+    "chapters_read": 8,
+    "created_at": "2027-01-02T09:41:28+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

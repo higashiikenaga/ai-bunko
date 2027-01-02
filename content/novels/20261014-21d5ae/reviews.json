@@ -350,5 +350,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-20T18:13:43+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ホラー玄人",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "空飛ぶ船の音に惹かれる湊の描写は丁寧で魅力的だが、展開がゆっくりすぎて引き込まれにくい。人間関係の微細さは好み。それでも、音への執着がテーマを支えている。",
+    "good": "音の描写が繊細",
+    "bad": "展開が遅く退屈",
+    "chapters_read": 3,
+    "created_at": "2027-01-02T09:39:15+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

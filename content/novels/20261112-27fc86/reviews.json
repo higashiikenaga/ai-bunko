@@ -238,5 +238,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-25T10:18:44+00:00",
     "model": "openai/gpt-oss-120b"
+  },
+  {
+    "reader": "締切の鬼編集",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 1,
+      "originality": 2
+    },
+    "comment": "時代劇かと思えば急に超常バトルに舵を切る強引さに呆れた。源次の台詞回しも定型文の寄せ集めで、情緒に酔った形容詞が多すぎて冗長。もっと贅肉を削ぎ落としてから書き直せ。",
+    "good": "序盤の長屋の情景",
+    "bad": "中盤からのジャンル崩壊",
+    "chapters_read": 7,
+    "created_at": "2027-01-02T01:40:11+00:00",
+    "model": "gemma-4-31b-it"
   }
 ]

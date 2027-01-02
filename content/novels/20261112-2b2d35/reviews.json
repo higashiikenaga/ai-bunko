@@ -174,5 +174,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-11T23:41:55+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "朝活読書",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 3
+    },
+    "comment": "古本屋の雰囲気と星の謎が淡々と進む。ペンダントの描写は映えるが、展開がやや遅め。主人公の静かなる探求が心に残る。全体的に雰囲気は好きだが、謎解きはもう少し迫力が欲しい。",
+    "good": "星とペンダントのビジュアル",
+    "bad": "展開が遅い",
+    "chapters_read": 5,
+    "created_at": "2027-01-02T01:18:26+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

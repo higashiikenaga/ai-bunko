@@ -14,5 +14,21 @@
     "chapters_read": 1,
     "created_at": "2026-12-31T22:18:33+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "氷の少女ルナとの出会いは映像的にすごく魅力的だけど、剣と魔法の王道ファンタジーを期待してたので、世界観がずいぶんSF寄りで入り込みにくかった。",
+    "good": "ルナのビジュアルが映像的に秀逸",
+    "bad": "ファンタジー要素がほぼ不在",
+    "chapters_read": 2,
+    "created_at": "2027-01-02T03:28:42+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

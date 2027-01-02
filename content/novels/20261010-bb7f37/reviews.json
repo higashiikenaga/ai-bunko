@@ -670,5 +670,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-27T20:57:44+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "伏線管理官",
+    "score": 3,
+    "scores": {
+      "story": 2,
+      "characters": 3,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "序盤の不協和音の伏線は丁寧に張られ、後半で徐々に回収されていくのは好感が持てるが、謎の観測者や余韻の正体など、回収が曖昧なまま残りすぎている点が残念。",
+    "good": "伏線の張りと回収が丁寧",
+    "bad": "回収漏れが散見される",
+    "chapters_read": 8,
+    "created_at": "2027-01-02T02:57:49+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

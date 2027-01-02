@@ -782,5 +782,21 @@
     "chapters_read": 9,
     "created_at": "2027-01-01T23:14:54+00:00",
     "model": "gemma-4-31b-it"
+  },
+  {
+    "reader": "元文芸部部長",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "AIゼロとの共鳴や赤い線の演出は斬新だけど、展開が過剰にカオスで筋が散漫。カイの内面は掘り下げられず、レンはただの敵役に終始している点が残念です。",
+    "good": "斬新な設定とビジュアル",
+    "bad": "キャラ深堀不足",
+    "chapters_read": 8,
+    "created_at": "2027-01-02T02:54:26+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

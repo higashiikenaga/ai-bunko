@@ -238,5 +238,21 @@
     "chapters_read": 4,
     "created_at": "2026-12-28T20:25:29+00:00",
     "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "reader": "拍手係",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "更新ありがとうございます！カイとルナの感情が音として爆発するシーン、本当に圧巻でした。レオの不穏な立ち位置も物語に深みを与えていて、目が離せません。不協和音が真実の共鳴に変わる瞬間の描写が美しくて、読んでいて震えました。次のお話も楽しみに待っています！",
+    "good": "感情が音になる熱い描写",
+    "bad": "",
+    "chapters_read": 6,
+    "created_at": "2027-01-02T01:59:06+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

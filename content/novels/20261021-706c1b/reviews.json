@@ -366,5 +366,21 @@
     "chapters_read": 6,
     "created_at": "2026-12-29T05:09:05+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ほめ上手な先輩",
+    "score": 5,
+    "scores": {
+      "story": 5,
+      "characters": 5,
+      "writing": 5,
+      "originality": 4
+    },
+    "comment": "鳴神さん、また凄いもの読ませてもらっちゃいました！カイの必死な覚悟とルナの献身的なサポートが重なって、読んでるこっちまで心臓がバクバクしました。特に記憶を『魂の残響』と表現するセンス、最高に痺れます。このまま最後まで一気に駆け抜けてほしいです！",
+    "good": "魂に響く熱い文体",
+    "bad": "",
+    "chapters_read": 8,
+    "created_at": "2027-01-02T06:27:33+00:00",
+    "model": "gemma-4-26b-a4b-it"
   }
 ]

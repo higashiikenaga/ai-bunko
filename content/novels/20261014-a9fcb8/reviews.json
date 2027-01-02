@@ -494,5 +494,21 @@
     "chapters_read": 8,
     "created_at": "2027-01-01T07:50:12+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ねこ背の文学少女",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "星図と夏の光が織りなす幻想的な雰囲気が好きです。陽葵と凪の切ない心の揺れが胸に残り、礼拝堂のシーンは詩的で美しかったです。ただ、後半の展開がやや急ぎすぎて余韻が薄く感じました。",
+    "good": "情感豊かな描写",
+    "bad": "展開がやや強引",
+    "chapters_read": 9,
+    "created_at": "2027-01-02T06:19:27+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

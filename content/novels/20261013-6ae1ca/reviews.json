@@ -1118,5 +1118,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-24T15:55:27+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "ラブコメ中毒",
+    "score": 2,
+    "scores": {
+      "story": 3,
+      "characters": 2,
+      "writing": 3,
+      "originality": 4
+    },
+    "comment": "数字に囚われた霧島の葛藤はリアルだけど、恋愛要素が全くなくて甘酸っぱい展開を期待した私には物足りない。月食のシーンは映像的で好き。",
+    "good": "月食の描写が映像的",
+    "bad": "恋愛要素が全くない",
+    "chapters_read": 5,
+    "created_at": "2027-01-02T18:16:55+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]

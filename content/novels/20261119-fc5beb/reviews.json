@@ -254,5 +254,21 @@
     "chapters_read": 5,
     "created_at": "2026-12-29T20:31:29+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "心理描写フェチ",
+    "score": 4,
+    "scores": {
+      "story": 4,
+      "characters": 4,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "カイルの記憶収集業務と、紙片を拾い上げる瞬間の心理がリアルに描かれ、動機が鮮明。だが物語全体のテンポがやや遅く、展開が予測しやすい。",
+    "good": "動機が明確で行動が説得力ある",
+    "bad": "説明が多くてテンポが落ちた",
+    "chapters_read": 7,
+    "created_at": "2027-01-02T18:19:31+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

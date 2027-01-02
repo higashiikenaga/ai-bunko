@@ -622,5 +622,21 @@
     "chapters_read": 7,
     "created_at": "2026-12-27T15:21:29+00:00",
     "model": "gemma-4-26b-a4b-it"
+  },
+  {
+    "reader": "ファンタジー古参勢",
+    "score": 3,
+    "scores": {
+      "story": 3,
+      "characters": 3,
+      "writing": 4,
+      "originality": 3
+    },
+    "comment": "仮想世界での魂の同期が切なくて心に刺さる。ルナとの絆描写は美しいが、剣と魔法のイメージが少し乏しい。全体的に心温まる展開。",
+    "good": "感動的な同期",
+    "bad": "魔法要素不足",
+    "chapters_read": 5,
+    "created_at": "2027-01-02T13:58:01+00:00",
+    "model": "openai/gpt-oss-20b"
   }
 ]

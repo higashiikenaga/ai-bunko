@@ -350,5 +350,21 @@
     "chapters_read": 5,
     "created_at": "2027-01-01T22:25:11+00:00",
     "model": "openai/gpt-oss-20b"
+  },
+  {
+    "reader": "設定考証班",
+    "score": 2,
+    "scores": {
+      "story": 2,
+      "characters": 2,
+      "writing": 3,
+      "originality": 2
+    },
+    "comment": "中央塔での『ゴースト・ダイブ』シーンは迫力あるけど、チップで都市全体を制御する設定が突飛すぎて納得できず、世界観の整合性が崩れます。キャラも薄くて感情移入しにくいです。",
+    "good": "迫力あるアクション",
+    "bad": "世界観の整合性が欠如",
+    "chapters_read": 7,
+    "created_at": "2027-01-02T19:06:47+00:00",
+    "model": "openai/gpt-oss-120b"
   }
 ]
